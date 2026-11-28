@@ -101,6 +101,13 @@ Pedido do Felipe: mostrar à dona, na segunda (30/11), como a Black Friday ficar
 - **Fotos de pacientes:** trocar as de exemplo por fotos do Instagram, com autorização dos tutores.
 - **Perfil no Google** com avaliações (o link já está no site).
 
+## Prévia publicada (28/11)
+
+A pedido do Felipe, para mostrar à clínica: **https://lipedubas-tech.github.io/site-mundo-animal/** (GitHub Pages, repositório público `lipedubas-tech/site-mundo-animal`, só com a pasta do site; o LEIAME, as prévias e `equipe-tamiris.jpg` não foram).
+- Diferenças em relação a esta pasta: `<meta name="robots" content="noindex, nofollow">` (não aparece no Google), `<html>` sem `class="revisao"` e, em `js/site.js`, `aplicarRevisao(revisaoSalva === "1")`, para abrir com as marcações escondidas (o botão no canto mostra).
+- Não é o site oficial: as fotos de pessoas ainda não têm autorização confirmada. Para tirar do ar, desligue o Pages ou apague o repositório `site-mundo-animal`.
+- Para atualizar: copie de novo os arquivos usados, refaça as três trocas acima e envie ao `main` daquele repositório.
+
 ## Para publicar (quando a clínica aprovar)
 
 O site é estático (HTML, CSS e JS, sem servidor). Dá para publicar de graça no GitHub Pages, Netlify ou Cloudflare Pages, com um domínio como `mundoanimalsombrio.com.br` (registro no Registro.br, cerca de R$ 40 por ano).
