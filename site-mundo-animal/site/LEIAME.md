@@ -22,7 +22,7 @@ Tudo o que ainda depende da clínica aparece **marcado em amarelo**. O botão "I
 | Globo com meridianos | O "mundo" do emblema | Desenhado em dourado atrás da foto da abertura (a linha se desenha ao abrir a página) |
 | Verde `#068d50` e ícones amarelos em círculo verde | Capas dos destaques do Instagram | Faixa de diferenciais e ícones dos serviços |
 | Verde vivo `#39be34` | Post "Nossos serviços" | Só no botão do WhatsApp sobre o verde-musgo, com texto verde-musgo |
-| Creme `#eee5cd` | Fundo do emblema | Seção "Desde 2005", a última da página |
+| Creme `#eee5cd` | Fundo do emblema | Arco atrás do casal na abertura e seção "Desde 2005", a última da página |
 | Patinhas verde-água | Fundo dos posts | Fundo da seção de serviços |
 | Painel xadrez verde e branco | Painel do "Pet do dia" | Fundo da seção "Pet do dia", em tom claro |
 | Marcellus (títulos) e Nunito (texto) | Serifada romana do emblema e sans arredondada dos posts | Google Fonts |
@@ -33,7 +33,7 @@ Cores e letras são aproximações (ver `../identidade-visual/identidade-visual.
 
 1. **Barra de contato:** WhatsApp, endereço e Instagram, sempre no topo (como em Criciúma).
 2. **Menu fixo:** Serviços, Estrutura, Equipe, Dúvidas, Contato e o botão **Agendar horário**. No celular vira o botão "Menu".
-3. **Abertura:** "Quem é da família é cuidado aqui.", botões **Chamar no WhatsApp** e **Agendar horário**, o telefone para quem prefere ligar e a foto do casal (trocada em 28/11; antes era a da Tamiris) com a etiqueta "Peça o seu cartão fidelidade". No celular, a foto aparece logo depois do título.
+3. **Abertura:** "Quem é da família é cuidado aqui.", botões **Chamar no WhatsApp** e **Agendar horário**, o telefone para quem prefere ligar e o casal recortado, sem fundo, na frente de um arco creme com contorno dourado, com as cabeças saindo do arco (trocado em 28/11; antes era a foto da Tamiris), e a etiqueta "Peça o seu cartão fidelidade". No celular, a foto aparece logo depois do título.
 4. **Diferenciais:** exames de sangue na clínica, raio-X e ultrassom, internação, banho e tosa, busca e entrega.
 5. **O que o seu pet precisa hoje?** O visitante toca na necessidade e sai com a mensagem de WhatsApp pronta (ou vai para o agendamento com o serviço já escolhido).
 6. **Serviços:** clínica veterinária e pet shop e estética, com os produtos e marcas que aparecem nos reels.
@@ -51,7 +51,7 @@ Cores e letras são aproximações (ver `../identidade-visual/identidade-visual.
 
 | Arquivo | Origem |
 |---|---|
-| `abertura.jpg` | Foto do casal enviada pelo Felipe por WhatsApp em 28/11, recortada em 4:5 para o arco da abertura (sem a marcação do story no canto) |
+| `abertura-recorte.png` | Foto do casal enviada pelo Felipe por WhatsApp em 28/11, **sem fundo** (PNG transparente). O fundo foi tirado no Chrome do Felipe com o modelo de recorte da IMG.LY (`@imgly/background-removal`), sem mandar a foto para fora do computador. Cortada na altura das coxas, que encostam no fim da abertura. Para publicar, vale converter para WebP (hoje são 830 KB) |
 | `bf-loja.jpg` | Recorte de `pet-shop.jpg` (arara de roupinhas e expositor de petiscos) para a seção da Black Friday |
 | `equipe-tamiris.jpg`, `equipe-tamiris-rosto.jpg` | Captura do reel do Cartão Fidelidade enviada pelo Felipe em 26/11 (recortada sem a barra do celular e sem a legenda). Desde 28/11 só o rosto aparece, na equipe; `equipe-tamiris.jpg` ficou guardada caso a abertura volte a ser ela |
 | `fachada.jpg` | Foto enviada pelo Felipe em 26/11 (866 px de largura). Mostra também a placa lateral com os telefones. Se veio do Google Maps, confirmar quem tirou antes de publicar |
