@@ -218,3 +218,48 @@ alternar.addEventListener("click", () => {
 document.querySelectorAll(".campanha[data-ate]").forEach(el => {
   if (new Date() >= new Date(el.dataset.ate + "T00:00")) el.hidden = true;
 });
+
+// ---------- foto que "revela" (data-revela) ----------
+// Como uma foto no revelador: começa cinza e lavada, os escuros chegam primeiro, a cor por último,
+// enquanto sai de um leve zoom. Uma vez, 1,6 s, quando um quarto da foto entra na tela.
+// Mesmo desenho do momento "picture-develops" da taste-skill, aqui sem módulos para abrir o site
+// direto do arquivo. Sem script, com movimento reduzido ou numa campanha escondida, a foto fica como é.
+document.querySelectorAll("[data-revela]").forEach(fig => {
+  const img = fig.querySelector("img");
+  if (!img || !img.animate) return;
+  if (fig.closest("[hidden]") || matchMedia("(prefers-reduced-motion: reduce)").matches) return;
+  let comecou = false, pedido = 0;
+  const parar = () => {
+    removeEventListener("scroll", agendar);
+    removeEventListener("resize", agendar);
+  };
+  const revelar = async () => {
+    comecou = true;
+    parar();
+    fig.classList.add("armada");
+    if (!img.complete) await new Promise(r => { img.addEventListener("load", r, { once: true }); img.addEventListener("error", r, { once: true }); });
+    const anim = img.animate([
+      { filter: "grayscale(1) contrast(.55) brightness(1.32)", transform: "scale(1.06)" },
+      { filter: "grayscale(.8) contrast(.82) brightness(1.14)", offset: 0.3 },
+      { filter: "grayscale(.35) contrast(.95) brightness(1.04)", offset: 0.62 },
+      { filter: "grayscale(0) contrast(1) brightness(1)", transform: "none" }
+    ], { duration: 1600, easing: "cubic-bezier(.3,.2,.3,1)", fill: "both" });
+    fig.classList.remove("armada");
+    const fim = () => anim.cancel();
+    anim.finished.then(fim, fim);
+  };
+  // fica cinza um pouco antes de entrar na tela e revela quando um quarto dela aparece
+  const ver = () => {
+    pedido = 0;
+    if (comecou) return;
+    const r = fig.getBoundingClientRect();
+    if (r.bottom <= 0 || r.top >= innerHeight * 1.25) { fig.classList.remove("armada"); return; }
+    fig.classList.add("armada");
+    const aparece = Math.min(r.bottom, innerHeight) - Math.max(r.top, 0);
+    if (aparece >= Math.min(r.height * 0.25, innerHeight * 0.4)) revelar();
+  };
+  const agendar = () => { if (!pedido) pedido = requestAnimationFrame(ver); };
+  addEventListener("scroll", agendar, { passive: true });
+  addEventListener("resize", agendar);
+  ver();
+});

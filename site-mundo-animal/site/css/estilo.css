@@ -370,29 +370,68 @@ input:focus,select:focus,textarea:focus{outline:none;border-color:var(--verde);b
   .abertura h1{font-size:2.55rem}
   .abertura-sub{font-size:1.06rem}
 }
-/* ---------- Black Friday (campanha temporária) ---------- */
-.faixa-bf{display:block;text-align:center;background:#0d0d0b;color:var(--creme-texto);text-decoration:none;font-size:.92rem;padding:9px 16px;border-bottom:1px solid rgba(176,151,89,.5)}
-.faixa-bf b{color:var(--dourado);font-family:var(--serifa);font-weight:400;font-size:1.05rem;letter-spacing:.04em}
+/* ---------- Black Friday (campanha temporária) ----------
+   Preto liso e o dourado do emblema, como o cartaz dos stories. O "70%" grande é o momento da seção;
+   a foto da loja revela do cinza para a cor uma vez ao entrar na tela (js/site.js, data-revela). */
+.faixa-bf{display:flex;justify-content:center;align-items:center;flex-wrap:wrap;gap:4px 16px;background:#0e0e0b;color:var(--creme-texto);text-decoration:none;font-size:.92rem;padding:9px 16px;border-bottom:1px solid rgba(176,151,89,.45)}
+.faixa-bf b{color:var(--dourado);font-family:var(--serifa);font-weight:400;font-size:1rem;letter-spacing:.1em;text-transform:uppercase}
+.faixa-bf-ir{display:inline-flex;align-items:center;gap:6px;color:#fff;font-weight:800}
+.faixa-bf-ir .ico{width:1.05em;height:1.05em;transition:transform .2s ease}
 .faixa-bf:hover{color:#fff}
-.black-friday{background:#0d0d0b radial-gradient(ellipse at 80% 40%,rgba(176,151,89,.18),transparent 60%);color:var(--creme-texto);padding:88px 0}
-.black-friday .wrap{display:grid;grid-template-columns:1.2fr .8fr;gap:56px;align-items:center}
+.faixa-bf:hover .faixa-bf-ir .ico{transform:translateX(3px)}
+
+.menu .menu-bf{display:inline-flex;align-items:center;gap:8px}
+.menu .menu-bf::before{content:"";flex:none;width:8px;height:8px;border-radius:50%;background:var(--dourado);box-shadow:0 0 0 3px rgba(176,151,89,.25)}
+
+.black-friday{--bf-fundo:#0e0e0b;--bf-ouro:#c9ad6a;background:var(--bf-fundo);color:var(--creme-texto);padding:84px 0;border-top:1px solid rgba(176,151,89,.35)}
+.black-friday .wrap{display:grid;grid-template-columns:minmax(0,1.15fr) minmax(0,.85fr);gap:64px;align-items:center}
 .black-friday :focus-visible{outline-color:var(--amarelo)}
-.black-friday h2{font-size:clamp(3.2rem,8vw,6.4rem);line-height:.95;color:#fff}
-.bf-friday{color:var(--dourado)}
-.bf-sub{font-size:1.2rem;margin:20px 0 30px;max-width:40ch}
-.bf-ofertas{list-style:none;margin:0 0 34px;padding:0;display:grid;gap:14px;max-width:460px}
-.bf-ofertas li{display:flex;align-items:center;gap:16px;padding:14px 18px;border:1px solid rgba(176,151,89,.45);border-radius:18px}
-.bf-ofertas b{display:block;color:#fff;font-size:1.08rem}
-.bf-ofertas .icone-circulo{background:#1c1a14;color:var(--dourado);box-shadow:inset 0 0 0 1.5px var(--dourado)}
-.btn-ouro{background:var(--dourado);color:#0d0d0b}
-.btn-ouro:hover{background:#c6ad6d;color:#0d0d0b}
-.bf-video{margin:0;justify-self:center;width:100%;max-width:300px}
-.bf-tela{aspect-ratio:9/16;border-radius:34px;border:8px solid #1c1a14;outline:1.5px solid var(--dourado);outline-offset:6px;background:#16150f;display:grid;place-items:center;text-align:center;padding:24px;overflow:hidden}
-.bf-tela video,.bf-tela iframe{width:100%;height:100%;object-fit:cover;border:0}
-.bf-tela p{margin:0;font-family:var(--serifa);font-size:1.3rem;color:var(--dourado)}
-.bf-tela small{font:600 .85rem var(--texto);color:#b9b096}
-@media (max-width:900px){.black-friday .wrap{grid-template-columns:1fr;gap:44px}.bf-video{max-width:260px}}
-@media (max-width:700px){.black-friday{padding:64px 0}.black-friday .btn{width:100%}}
+.black-friday h2{font-size:clamp(2.6rem,4.6vw,4rem);line-height:1;color:#fff;letter-spacing:.01em}
+.bf-friday{color:var(--bf-ouro)}
+.bf-primeira{display:flex;align-items:center;gap:14px;margin:16px 0 0;font-weight:800;font-size:.82rem;letter-spacing:.16em;text-transform:uppercase;color:var(--bf-ouro)}
+.bf-primeira::after{content:"";flex:0 0 56px;height:1px;background:currentColor;opacity:.6}
+
+.bf-oferta{display:grid;grid-template-columns:auto minmax(0,1fr);grid-template-areas:"ate ate" "num onde";align-items:end;column-gap:22px;row-gap:6px;margin:44px 0 40px}
+.bf-ate{grid-area:ate;font-family:var(--serifa);font-size:1.6rem;line-height:1;color:var(--creme-texto)}
+.bf-numero{grid-area:num;font-family:var(--serifa);font-weight:400;font-size:clamp(6rem,11.5vw,10.5rem);line-height:.8;letter-spacing:-.02em;color:var(--bf-ouro)}
+.bf-onde{grid-area:onde;font-size:1.2rem;line-height:1.35;color:#fff;max-width:17ch;padding-bottom:.35em}
+
+.bf-quando{margin:0 0 30px;display:grid;gap:12px;max-width:540px}
+.bf-quando div{display:grid;grid-template-columns:128px minmax(0,1fr);gap:14px;padding-top:12px;border-top:1px solid rgba(176,151,89,.25)}
+.bf-quando dt{display:flex;align-items:center;gap:10px;font-weight:800;color:var(--bf-ouro);align-self:start}
+.bf-quando dd{margin:0;color:#fff}
+
+.bf-setores{margin:0 0 38px}
+.bf-setores p{margin:0 0 10px;font-weight:800;font-size:.82rem;letter-spacing:.16em;text-transform:uppercase;color:#b9b096}
+.bf-setores ul{list-style:none;margin:0;padding:0;display:flex;flex-wrap:wrap;gap:8px}
+.bf-setores li{padding:6px 15px;border:1px solid rgba(176,151,89,.45);border-radius:999px;font-weight:700;font-size:.95rem;color:var(--creme-texto)}
+.revisao .bf-setores .conf{display:inline-block;margin-top:12px}
+
+.bf-acoes{display:flex;flex-wrap:wrap;align-items:center;gap:14px 28px}
+.btn-ouro{background:var(--bf-ouro,var(--dourado));color:#0e0e0b;transition:background-color .15s,transform .15s}
+.btn-ouro:hover{background:#dcc283;color:#0e0e0b;transform:translateY(-2px)}
+.btn-ouro:active{transform:translateY(0) scale(.98)}
+.bf-link{color:#fff;font-weight:800;text-decoration:none;padding:8px 0;background:linear-gradient(currentColor,currentColor) 0 100%/0 1.5px no-repeat;transition:background-size .25s ease,color .15s}
+.bf-link:hover{color:var(--bf-ouro);background-size:100% 1.5px}
+
+.bf-foto{position:relative;margin:0;aspect-ratio:4/5;border-radius:var(--raio-foto);overflow:hidden;outline:1.5px solid var(--dourado);outline-offset:10px;background:#1c1a14}
+.bf-foto img{width:100%;height:100%;object-fit:cover;transition:transform .6s cubic-bezier(.22,1,.36,1)}
+.bf-foto:hover img{transform:scale(1.025)}
+.bf-foto.armada img{filter:grayscale(1) contrast(.55) brightness(1.32);transform:scale(1.06)}
+
+/* o item do menu só cabe com a tela larga; entre 901 e 1180 px a faixa do topo leva à seção */
+@media (min-width:901px) and (max-width:1180px){.menu .menu-bf{display:none}}
+@media (max-width:900px){.black-friday .wrap{grid-template-columns:1fr;gap:56px}.bf-foto{width:100%;max-width:460px;justify-self:center}}
+@media (max-width:700px){
+  .black-friday{padding:64px 0}
+  .faixa-bf-oferta{display:none}
+  .bf-oferta{column-gap:14px;margin:34px 0 30px}
+  .bf-onde{font-size:1.02rem}
+  .bf-quando div{grid-template-columns:1fr;gap:4px}
+  .bf-foto{outline-offset:6px}
+  .bf-acoes{justify-content:center}
+  .bf-acoes .btn{width:100%}
+}
 
 @media (prefers-reduced-motion:reduce){
   html{scroll-behavior:auto}

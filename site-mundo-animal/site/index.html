@@ -54,6 +54,8 @@
     <symbol id="i-pin" viewBox="0 0 24 24"><path d="M12 21s-7-6.2-7-11.5a7 7 0 0 1 14 0C19 14.8 12 21 12 21Z"/><circle cx="12" cy="9.5" r="2.5"/></symbol>
     <symbol id="i-insta" viewBox="0 0 24 24"><rect x="3.5" y="3.5" width="17" height="17" rx="5"/><circle cx="12" cy="12" r="3.8"/><circle cx="17.2" cy="6.8" r=".6" fill="currentColor"/></symbol>
     <symbol id="i-relogio" viewBox="0 0 24 24"><circle cx="12" cy="12" r="8.5"/><path d="M12 7.5V12l3 2"/></symbol>
+    <symbol id="i-calendario" viewBox="0 0 24 24"><rect x="3.5" y="5" width="17" height="15.5" rx="2.5"/><path d="M3.5 10h17M8 3v4M16 3v4"/></symbol>
+    <symbol id="i-seta" viewBox="0 0 24 24"><path d="M5 12h14M13 6l6 6-6 6"/></symbol>
     <symbol id="i-lab" viewBox="0 0 24 24"><path d="M9 3.5h6M10 3.5v6l-5.4 9A1.7 1.7 0 0 0 6 21h12a1.7 1.7 0 0 0 1.4-2.5L14 9.5v-6"/><path d="M7.2 15h9.6"/></symbol>
     <symbol id="i-raiox" viewBox="0 0 24 24"><rect x="3.5" y="4" width="17" height="16" rx="2.5"/><path d="M12 6.5v11M8 9.5c1.6 0 2.6.5 4 1.5 1.4-1 2.4-1.5 4-1.5M8 13.5c1.6 0 2.6.5 4 1.5 1.4-1 2.4-1.5 4-1.5"/></symbol>
     <symbol id="i-soro" viewBox="0 0 24 24"><path d="M8 3h8v8.5a4 4 0 0 1-8 0Z"/><path d="M10.5 7h3M12 15.5V18c0 1.8 1.2 3 3 3h1.5"/></symbol>
@@ -81,7 +83,8 @@
   </div>
 </div>
 
-<a class="faixa-bf campanha" href="#black-friday" data-ate="2026-12-01"><b>Black Friday</b> na Mundo Animal: veja as ofertas</a>
+<!-- Campanhas: somem sozinhas no dia em data-ate (para a demonstração de 30/11, ficam até 07/12) -->
+<a class="faixa-bf campanha" href="#black-friday" data-ate="2026-12-08"><b>Black Friday</b><span class="faixa-bf-oferta">até 70% em itens selecionados, 27 e 28 de novembro</span><span class="faixa-bf-ir">Ver as ofertas<svg class="ico"><use href="#i-seta"/></svg></span></a>
 
 <div class="barra-contato">
   <div class="wrap">
@@ -100,6 +103,7 @@
     </a>
     <button class="botao-menu" type="button" aria-expanded="false" aria-controls="menu"><svg class="ico"><use href="#i-menu"/></svg><span>Menu</span></button>
     <nav class="menu" id="menu" aria-label="Seções do site">
+      <a class="menu-bf campanha" href="#black-friday" data-ate="2026-12-08">Black Friday</a>
       <a href="#servicos">Serviços</a>
       <a href="#estrutura">Estrutura</a>
       <a href="#equipe">Equipe</a>
@@ -112,7 +116,7 @@
 
 <main id="conteudo">
 
-<!-- Abertura: a profissional em primeiro plano, a loja ao fundo -->
+<!-- Abertura: a foto do casal enviada pelo Felipe em 28/11 (antes era a da Tamiris no pet shop) -->
 <section class="abertura" id="inicio" aria-labelledby="t-abertura">
   <div class="wrap">
     <div class="abertura-texto">
@@ -134,7 +138,7 @@
         </g>
       </svg>
       <div class="arco">
-        <img src="img/equipe-tamiris.jpg" alt="Tamiris, da equipe Mundo Animal, sorrindo no pet shop da clínica e mostrando o cartão fidelidade" width="1220" height="1632" fetchpriority="high">
+        <img src="img/abertura.jpg" alt="Casal da Mundo Animal sorrindo, abraçado diante de uma parede de tijolos e madeira" width="728" height="910" fetchpriority="high">
       </div>
       <a class="etiqueta-cartao" href="#fidelidade"><svg class="ico"><use href="#i-pata"/></svg>Peça o seu cartão fidelidade</a>
     </figure>
@@ -151,23 +155,36 @@
   </ul>
 </section>
 
-<!-- Campanha: some sozinha depois da data em data-ate -->
-<section class="black-friday campanha" id="black-friday" data-ate="2026-12-01" aria-labelledby="t-bf">
+<!-- Black Friday: dados do cartaz dos stories de 27 e 28/11 (../dados-instagram/black-friday-2026.md).
+     Some sozinha no dia em data-ate. A foto "revela" do cinza para a cor ao entrar na tela (data-revela, em js/site.js). -->
+<section class="black-friday campanha" id="black-friday" data-ate="2026-12-08" aria-labelledby="t-bf">
   <div class="wrap">
     <div class="bf-texto">
       <h2 id="t-bf"><span class="bf-black">Black</span> <span class="bf-friday">Friday</span></h2>
-      <p class="bf-sub">Ofertas na clínica e no pet shop, por poucos dias. <span class="conf" title="Até quando valem as ofertas">até 30/11? a confirmar</span></p>
-      <ul class="bf-ofertas">
-        <li><span class="icone-circulo"><svg class="ico"><use href="#i-tigela"/></svg></span><div><b>Rações e petiscos</b><span class="conf" title="Oferta real">oferta a confirmar</span></div></li>
-        <li><span class="icone-circulo"><svg class="ico"><use href="#i-escudo"/></svg></span><div><b>Medicações e antipulgas</b><span class="conf" title="Oferta real">oferta a confirmar</span></div></li>
-        <li><span class="icone-circulo"><svg class="ico"><use href="#i-tesoura"/></svg></span><div><b>Banho e tosa</b><span class="conf" title="Oferta real">oferta a confirmar</span></div></li>
-      </ul>
-      <a class="btn btn-ouro zap" href="#" data-msg="Olá! Vi a Black Friday no site e quero saber das ofertas."><svg class="ico"><use href="#i-zap"/></svg>Quero as ofertas</a>
-    </div>
-    <figure class="bf-video">
-      <div class="bf-tela">
-        <p>Vídeo da Black Friday<br><small>o reel gravado pela clínica entra aqui</small></p>
+      <p class="bf-primeira">A primeira da Mundo Animal</p>
+      <p class="bf-oferta"><span class="bf-ate">até</span><strong class="bf-numero">70%</strong><span class="bf-onde">de desconto em itens selecionados</span></p>
+      <dl class="bf-quando">
+        <div><dt><svg class="ico"><use href="#i-calendario"/></svg>Quando</dt><dd>Sexta e sábado, 27 e 28 de novembro</dd></div>
+        <div><dt><svg class="ico"><use href="#i-relogio"/></svg>Horário</dt><dd>Sexta, das 8h às 12h e das 13h às 18h. Sábado, das 8h às 12h.</dd></div>
+      </dl>
+      <div class="bf-setores">
+        <p>Na loja</p>
+        <ul>
+          <li>Roupinhas</li>
+          <li>Peitorais e coleiras</li>
+          <li>Brinquedos</li>
+          <li>Caminhas</li>
+          <li>Rações</li>
+        </ul>
+        <span class="conf" title="Os setores são os do pet shop; falta a clínica dizer quais itens entram e os preços">itens e preços a confirmar</span>
       </div>
+      <div class="bf-acoes">
+        <a class="btn btn-ouro zap" href="#" data-msg="Olá! Vi a Black Friday no site e quero saber das ofertas."><svg class="ico"><use href="#i-zap"/></svg>Ver as ofertas no WhatsApp</a>
+        <a class="bf-link" href="#contato">Como chegar à loja</a>
+      </div>
+    </div>
+    <figure class="bf-foto" data-revela>
+      <img src="img/bf-loja.jpg" alt="Pet shop da Mundo Animal: arara de roupinhas e expositor de petiscos" width="577" height="721" loading="lazy">
     </figure>
   </div>
 </section>
