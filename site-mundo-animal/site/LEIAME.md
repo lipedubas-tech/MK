@@ -51,7 +51,7 @@ Cores e letras são aproximações (ver `../identidade-visual/identidade-visual.
 
 | Arquivo | Origem |
 |---|---|
-| `abertura-recorte.png` | Foto do casal enviada pelo Felipe por WhatsApp em 28/11, **sem fundo** (PNG transparente). O fundo foi tirado no Chrome do Felipe com o modelo de recorte da IMG.LY (`@imgly/background-removal`), sem mandar a foto para fora do computador. Cortada na altura das coxas, que encostam no fim da abertura. Para publicar, vale converter para WebP (hoje são 830 KB) |
+| `abertura-recorte.png` | Foto do casal enviada pelo Felipe por WhatsApp em 28/11, **sem fundo** (PNG transparente). O fundo foi tirado no Chrome do Felipe com o modelo de recorte da IMG.LY (`@imgly/background-removal`), sem mandar a foto para fora do computador. Cortada na altura das coxas, que encostam no fim da abertura. Tratada em seguida: a borda perdeu a cor clara do tijolo (o contorno pega a cor do interior e fecha meio pixel), mais nitidez leve, contraste +7% e saturação +6%. A foto veio pelo WhatsApp (768 px); **se a clínica mandar o original como documento, o recorte fica mais nítido**. Para publicar, vale converter para WebP (hoje são 830 KB) |
 | `bf-loja.jpg` | Recorte de `pet-shop.jpg` (arara de roupinhas e expositor de petiscos) para a seção da Black Friday |
 | `equipe-tamiris.jpg`, `equipe-tamiris-rosto.jpg` | Captura do reel do Cartão Fidelidade enviada pelo Felipe em 26/11 (recortada sem a barra do celular e sem a legenda). Desde 28/11 só o rosto aparece, na equipe; `equipe-tamiris.jpg` ficou guardada caso a abertura volte a ser ela |
 | `fachada.jpg` | Foto enviada pelo Felipe em 26/11 (866 px de largura). Mostra também a placa lateral com os telefones. Se veio do Google Maps, confirmar quem tirou antes de publicar |
