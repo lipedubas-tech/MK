@@ -12,6 +12,13 @@
 
 ---
 
+## No Canva (desde 29/11)
+
+O Felipe passou a ver e apresentar a defesa no Canva, porque o PowerPoint deste notebook está sem licença.
+- **O design:** "Defesa-de-Estagio-Felipe-v2.pptx" (id `DAHcTytEGtc`), na conta Canva do Felipe. Foi importado do `.pptx` gerado por `montar.py`, pelo Chrome.
+- **O que veio na importação:** o modelo do IFC, as fotos e as notas da fala de cada slide.
+- **Os próximos blocos:** cada um é gerado e importado à parte e depois juntado a esse design. Assim, o que o Felipe ajustar à mão no Canva não se perde.
+
 ## Bloco A: Parte 1, a clínica (8 slides, cerca de 6 min)
 
 Fontes: `parte1-clinica/esboco.md`, `parte1-clinica/atividades-contagem.md` e as defesas orientadas pela Fran (pasta "Relatório de Estágio Curricular" do IFC, nº 83 e 85).
