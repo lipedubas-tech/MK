@@ -140,8 +140,12 @@ def _bullet(p, nivel_pol=0.28):
 
 
 def texto(slide, x, y, w, h, paras, tam=18, cor=TEXTO, negrito=False, alinh=PP_ALIGN.LEFT,
-          ancora=MSO_ANCHOR.TOP, fonte="Calibri", depois=6, nome=None):
-    """paras: lista de str, de listas de (texto, opções) ou de dicts {runs, bullet, depois}."""
+          ancora=MSO_ANCHOR.TOP, fonte="Calibri", depois=6, nome=None, entrelinhas=None):
+    """paras: lista de str, de listas de (texto, opções) ou de dicts {runs, bullet, depois}.
+
+    entrelinhas: espaçamento entre linhas (ex.: 1.5). O Canva ignora o espaço depois do
+    parágrafo ao importar, mas respeita o entrelinhas.
+    """
     tb = slide.shapes.add_textbox(Inches(x), Inches(y), Inches(w), Inches(h))
     if nome:
         tb.name = nome
@@ -163,6 +167,8 @@ def texto(slide, x, y, w, h, paras, tam=18, cor=TEXTO, negrito=False, alinh=PP_A
         runs = [(r, {}) if isinstance(r, str) else r for r in runs]
         p.alignment = opts.get("alinh", alinh)
         p.space_after = Pt(opts.get("depois", depois))
+        if entrelinhas:
+            p.line_spacing = entrelinhas
         if opts.get("bullet"):
             _bullet(p)
         for t, o in runs:

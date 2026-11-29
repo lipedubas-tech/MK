@@ -112,7 +112,7 @@ texto(s_info, L, 1.85, 5.25, 5.3, [
     [rot("Nome: "), ("Mundo Animal Clínica Veterinária", {})],
     [rot("Razão social: "), ("Comercial Agropecuária Rangel LTDA", {})],
     [rot("Responsável legal: "), ("Rangel Ramos Cardoso", {})],
-], tam=18, depois=8)
+], tam=18, depois=2, entrelinhas=1.6)
 texto(s_info, 6.0, 1.85, R - 6.0, 5.3, [
     [rot("Endereço: "), ("Avenida Antonio Sant'Helena, 165", {})],
     [rot("Bairro: "), ("Centro", {})],
@@ -120,7 +120,7 @@ texto(s_info, 6.0, 1.85, R - 6.0, 5.3, [
     [rot("Cidade/Estado: "), ("Sombrio/SC", {})],
     [rot("Telefone: "), ("(48) 99924-7977", {})],
     [rot("Site: "), ("não possui ", {}), pend()],
-], tam=18, depois=8)
+], tam=18, depois=2, entrelinhas=1.6)
 notas(s_info, """
 Só o essencial: a banca lê a ficha.
 Mundo Animal é o nome; a razão social leva o nome do fundador, o Rangel (por isso os laudos dizem "Clínica Veterinária Rangel").
@@ -139,7 +139,7 @@ texto(s_area, L, 1.85, 6.1, 5.2, [
     [rot("Setor: "), ("clínica médica e cirúrgica de pequenos animais ", {}), pend()],
     [rot("Supervisora de estágio: "), ("Cláudia Helena Bratti da Silva", {})],
     [rot("Formação da supervisora: "), ("Medicina Veterinária", {})],
-], tam=20, depois=12)
+], tam=20, depois=2, entrelinhas=1.6)
 caixa(s_area, 6.95, 1.95, 3.52, 2.3, "E8F4EC")
 texto(s_area, 7.2, 2.15, 3.02, 2.0, [
     [("28/10 a 07/12", {"tam": 34, "negrito": True, "cor": VERDE})],
