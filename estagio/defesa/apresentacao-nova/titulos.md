@@ -18,5 +18,9 @@
 | 12 | C2 | Katita: a cirurgia | 33 ⚠️ | 0:45 | 9:05 |
 | 13 | C3 | Katita: a cirurgia em 3D | 18 | 1:15 | 10:20 |
 | 14 | C4 | Katita: depois da cirurgia | 37 ⚠️ | 0:45 | 11:05 |
+| 15 | D1 | Criocirurgia | 35 ⚠️ | 1:00 | 12:05 |
+| 16 | D2 | Quimioterapia | 30 ⚠️ | 0:45 | 12:50 |
+| 17 | D3 | Quimioterapia: a aplicação | 31 ⚠️ | 0:45 | 13:35 |
+| 18 | D4 | Quimioterapia: por que 21 dias | 0 | 1:00 | 14:35 |
 
-**Total: 11 min 05 s em 14 slides.**
+**Total: 14 min 35 s em 18 slides.**

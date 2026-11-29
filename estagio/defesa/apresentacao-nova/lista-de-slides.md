@@ -104,3 +104,20 @@ Fontes: roteiro, bloco 4; `roteiro/fala-completa.md` (Katita, de a até e); `inf
 **Falta:** o vídeo de reserva da Katita (etapas 2, 3, 5 e 6), num slide oculto logo depois do C3. Entra na etapa dos vídeos.
 
 **No Canva:** o design "Defesa-bloco-C.pptx" (id `DAHcUAu1VTc`). Espera o Felipe aprovar para juntar ao principal.
+
+---
+
+## Bloco D: criocirurgia e quimioterapia (4 slides, cerca de 3 min 30 s)
+
+Fontes: roteiro, blocos 6 e 7; `roteiro/fala-completa.md`; `informacoes-do-estagio.md` 4.3 e 4.4; `estagio/quimioterapia/LEIAME.md`.
+
+| # | Título | Na tela | Tempo |
+|---|---|---|---|
+| D1 | Criocirurgia | O spray sobre a lesão e o criocautério (recortado sem o rosto de quem segura o cão); 05/11, melanoma pequeno na pele do traseiro, a técnica e o que esperar em casa | 1:00 |
+| D2 | Quimioterapia | O frasco de doxorrubicina e a contenção com proteção; 12/11, cão de 17 anos com sarcoma, a cada 21 dias, 7 meses com a oncologista | 0:45 |
+| D3 | Quimioterapia: a aplicação | A seringa no acesso; "seringa, e não bolsa" (ele arrancava o acesso), vesicante, proteção | 0:45 |
+| D4 | Quimioterapia: por que 21 dias | **Vídeo** da animação (37 s, `videos/quimio.mp4`): a abertura e a cena do intervalo | 1:00 |
+
+**O vídeo:** gravado por `gravar-videos.cjs` (`videos/quimio.mp4`, 0,7 MB). Na importação, o Canva trouxe o vídeo junto.
+
+**No Canva:** o design "Defesa-bloco-D.pptx" (id `DAHcUJjBTsk`). Espera o Felipe aprovar para juntar ao principal.

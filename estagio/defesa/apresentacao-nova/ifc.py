@@ -213,6 +213,12 @@ def caixa(slide, x, y, w, h, cor, raio=0.14):
     return s
 
 
+def video(slide, mp4, capa, x, y, w, h):
+    """Vídeo dentro do slide (mp4), com a imagem de capa. Gerado por gravar-videos.cjs."""
+    return slide.shapes.add_movie(mp4, Inches(x), Inches(y), Inches(w), Inches(h),
+                                  poster_frame_image=capa, mime_type="video/mp4")
+
+
 def notas(slide, t):
     slide.notes_slide.notes_text_frame.text = t.strip()
 

@@ -25,7 +25,7 @@ from pptx.util import Emu, Inches
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 from ifc import (AQUI, AZUL, CINZA, CW, ESTAGIO, NEUTRO, VERDE,  # noqa: E402
                  NOD, F, L, R, caixa, duplicar, escrever_titulos, fonte, foto, fotos_da_clinica,
-                 grade, legenda, notas, ordenar, pend, registrar, rot, texto, tirar_corpo, titulo)
+                 grade, legenda, notas, ordenar, pend, registrar, rot, texto, tirar_corpo, titulo, video)
 
 MODELO = os.path.join(ESTAGIO, "Modelo Defesa de estágio Técnico.pptx")
 FONTE = "Fonte: O autor, 2026."   # todas as fotos, inclusive as da Yasmin (decisão do Felipe, 29/11)
@@ -443,6 +443,99 @@ A CONFIRMAR com o Thiago: o que ele leu no raio-X de 30 dias.
 Cerca de 45 s.
 """)
 registrar(s, "C4", 45)
+
+
+# ======================================================================
+# Bloco D: criocirurgia (05/11) e quimioterapia (12/11), com o vídeo da quimio
+# ======================================================================
+VIDEOS = os.path.join(AQUI, "videos")
+
+# ---- D1. Criocirurgia
+s = novo("Criocirurgia")
+foto(s, F("dia06", "01-criocirurgia-spray.jpg"), L, 1.75, 3.0, 4.1, alt="Spray de nitrogênio líquido sobre a lesão")
+legenda(s, L, 5.9, 3.0, "O spray sobre a lesão")
+foto(s, F("dia06", "02-criocauterio.jpg"), L + 3.2, 1.75, 3.0, 4.1, caixa=(0.05, 0.12, 0.62, 1.0),
+     alt="O criocautério")
+legenda(s, L + 3.2, 5.9, 3.0, "O criocautério")
+caixa(s, L + 6.45, 1.75, CW - 6.45, 4.6, NEUTRO)
+texto(s, L + 6.7, 1.95, CW - 6.95, 4.3, [
+    [("05/11", {"tam": 30, "negrito": True, "cor": VERDE})],
+    [("melanoma pequeno na pele do traseiro", {})],
+    {"runs": [("", {})], "depois": 2},
+    [rot("Técnica: "), ("nitrogênio líquido em spray, a cerca de −196 °C", {})],
+    [rot("Em casa: "), ("inchaço e sangramento leve; a lesão cai em semanas", {})],
+], tam=18, depois=4, entrelinhas=1.2)
+fonte(s, FONTE)
+notas(s, """
+"Congelar a lesão para que ela caia sozinha. Era um melanoma pequeno na pele, na região do traseiro. A veterinária aplicou nitrogênio líquido em spray, a cerca de 196 graus negativos. O gelo rompe as células e fecha os vasos que alimentam a lesão.
+O tutor foi avisado do que esperar em casa: vai inchar, sangrar um pouco, escurecer, e a crosta cai em algumas semanas. Se doer, dipirona em gotas."
+Se perguntarem: melanoma de pele em cão costuma ser benigno (melanocitoma); os da boca e das unhas são os mais agressivos. A confirmação vem por citologia ou histopatologia. [a confirmar com a Cláudia]
+A animação da criocirurgia só existe online; por isso, as fotos.
+Cerca de 1 min.
+""")
+registrar(s, "D1", 60)
+
+# ---- D2. Quimioterapia: o paciente
+s = novo("Quimioterapia")
+foto(s, F("quimio", "01-doxorrubicina-frasco.jpg"), L, 1.75, 3.0, 4.1, foco=(0.5, 0.4), alt="Frasco de doxorrubicina")
+legenda(s, L, 5.9, 3.0, "A doxorrubicina")
+foto(s, F("quimio", "03-quimio-contencao.jpg"), L + 3.2, 1.75, 3.0, 4.1, alt="Contenção e paramentação")
+legenda(s, L + 3.2, 5.9, 3.0, "Contenção e proteção")
+caixa(s, L + 6.45, 1.75, CW - 6.45, 4.6, NEUTRO)
+texto(s, L + 6.7, 1.95, CW - 6.95, 4.3, [
+    [("12/11", {"tam": 30, "negrito": True, "cor": VERDE})],
+    [("cão de 17 anos, com sarcoma na cabeça e no pescoço", {})],
+    {"runs": [("", {})], "depois": 2},
+    [rot("Remédio: "), ("doxorrubicina, a cada 21 dias", {})],
+    [rot("Tratamento: "), ("há 7 meses, com uma oncologista", {})],
+], tam=18, depois=4, entrelinhas=1.2)
+fonte(s, FONTE)
+notas(s, """
+"Um cão de 17 anos, uma seringa vermelha a cada 21 dias. Ele tem um sarcoma na cabeça e no pescoço e está há sete meses em tratamento com uma oncologista. O remédio é a doxorrubicina, e o vermelho vem da própria molécula."
+NÃO dizer a dose: as unidades não estão confirmadas.
+A foto da contenção: o rosto da veterinária está coberto pelos EPIs; o cão usa focinheira. [a confirmar: autorização da foto]
+Cerca de 45 s.
+""")
+registrar(s, "D2", 45)
+
+# ---- D3. Quimioterapia: a aplicação
+s = novo("Quimioterapia: a aplicação")
+foto(s, F("quimio", "05-quimio-seringa-no-acesso.jpg"), L, 1.75, 6.1, 4.1, foco=(0.5, 0.45),
+     alt="A seringa vermelha no acesso venoso")
+legenda(s, L, 5.9, 6.1, "A seringa no acesso venoso")
+caixa(s, L + 6.35, 1.75, CW - 6.35, 4.6, NEUTRO)
+texto(s, L + 6.6, 1.95, CW - 6.85, 4.3, [
+    [("Seringa, e não bolsa", {"tam": 24, "negrito": True, "cor": AZUL})],
+    [("a dose é pequena, e ele arrancava o acesso mordendo", {})],
+    {"runs": [("", {})], "depois": 2},
+    [rot("Vesicante: "), ("aplicação lenta e acesso seguro", {})],
+    [rot("Proteção: "), ("avental, respirador e protetor facial", {})],
+], tam=18, depois=4, entrelinhas=1.2)
+fonte(s, FONTE)
+notas(s, """
+"Seringa, e não bolsa: ele arrancava o acesso. A dose é pequena, e ele mordia o acesso. E a doxorrubicina é vesicante: se vazar da veia, lesa o tecido. Por isso a aplicação é lenta, o acesso tem que estar seguro e quem aplica usa avental, respirador e protetor facial."
+Se perguntarem da bolsa de soro (NaCl 0,9%, 250 mL): provavelmente para lavar o acesso. [a confirmar]
+Cerca de 45 s.
+""")
+registrar(s, "D3", 45)
+
+# ---- D4. Quimioterapia: por que 21 dias (vídeo da animação)
+s = novo("Quimioterapia: por que 21 dias")
+vw = CW
+vh = vw * 9 / 16
+if os.path.exists(os.path.join(VIDEOS, "quimio.mp4")):
+    video(s, os.path.join(VIDEOS, "quimio.mp4"), os.path.join(VIDEOS, "quimio.jpg"), L, 1.7, vw, vh)
+else:
+    caixa(s, L, 1.7, vw, vh, NEUTRO)
+    texto(s, L, 1.7 + vh / 2 - 0.3, vw, 0.6, [[pend("vídeo da quimio a gravar")]], alinh=PP_ALIGN.CENTER)
+fonte(s, "Fonte: animação feita pelo autor, 2026.")
+notas(s, """
+O vídeo toca sozinho (cerca de 40 s): a seringa enchendo de vermelho e a cena "por que 21 dias".
+"E por que 21 dias? Porque é o tempo de a medula voltar: o remédio derruba as células do sangue, e o intervalo deixa que elas se recuperem antes da próxima dose." [confirmar com a oncologista]
+Plano B: a animação inteira abre sem internet em estagio/quimioterapia/dist/quimio-offline.html (teclas 1 e 4 pulam para as cenas).
+Cerca de 1 min.
+""")
+registrar(s, "D4", 60)
 
 
 # ======================================================================
