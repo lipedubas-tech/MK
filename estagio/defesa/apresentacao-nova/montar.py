@@ -160,7 +160,7 @@ registrar(s_area, "A4", 30, modelo=True)
 # ---- A5. Serviços da clínica
 s = novo("Serviços da clínica")
 grade(s, [
-    (F("dia-25-11", "12-filhote-parvovirose-colo-2.jpg"), "Consulta", {"caixa": (0, 0.2, 1, 0.75)}),
+    (F("consulta-filhote", "01-filhote-na-mesa-de-exame.jpg"), "Consulta", {}),
     (NOD("foto3-mesa-instrumentais.jpg"), "Cirurgia", {}),
     (F("geral", "01-analisador-hematologico.jpg"), "Exame de sangue", {"foco": (0.5, 0.4)}),
     (F("dia-23-11", "01-rx-lateral-esquerda-14h38.jpg"), "Exame de imagem", {"caixa": (0, 0.2, 1, 0.78)}),
@@ -171,8 +171,7 @@ fonte(s, FONTE)
 notas(s, """
 "Na Mundo Animal, tudo acontece no mesmo prédio: a consulta, a cirurgia, os exames de sangue e de imagem, a vacina e o banho e tosa, além do pet shop."
 Um serviço por foto, uma frase cada. Os casos vão mostrar cada um de perto.
-Consulta: o Felipe no consultório com o filhote de 25/11 no colo (troca pedida pelo Felipe em 29/11; o rosto é dele).
-Se a banca perguntar: é o filhote que deu positivo para parvovirose e foi para o isolamento. Ter pronta a resposta sobre biossegurança (colo sem luva, fora do isolamento) [a confirmar com a Cláudia].
+Consulta: filhote na mesa de exame do consultório (foto enviada pelo Felipe em 29/11; data e paciente a confirmar).
 Exame de imagem: raio-X de 23/11, recortado sem o nome da paciente e da tutora.
 Foto do banho e tosa: da defesa da Yasmin (2025); o ambiente continua igual (Felipe, 24/11).
 Cerca de 60 s.
@@ -234,7 +233,7 @@ tirar_corpo(s_ativ)
 texto(s_ativ, L, 1.6, CW, 0.4, [[("Acompanhamento e auxílio na rotina, sempre sob supervisão da médica veterinária",
                                   {"italico": True, "cor": CINZA})]], tam=18)
 cards = [
-    (F("geral", "15-exame-fisico-cao.jpg"), "Clínica médica",
+    (F("consulta-filhote", "01-filhote-na-mesa-de-exame.jpg"), "Clínica médica",
      "Consultas, exame físico, internamento, fluidoterapia e eutanásias"),
     (NOD("foto3-mesa-instrumentais.jpg"), "Cirurgia",
      "Ortopedia, castrações, nodulectomias, criocirurgia e odontologia"),
@@ -252,7 +251,8 @@ for i, (src, cab, desc) in enumerate(cards):
     x = L + (i % 3) * (cw_ + g)
     y = 2.15 + (i // 3) * (ch_ + g)
     caixa(s_ativ, x, y, cw_, ch_, NEUTRO)
-    foto(s_ativ, src, x + 0.2, y + 0.2, 0.95, 0.95, forma="ellipse", alt=cab)
+    kw = {"caixa": (0.33, 0.1, 0.67, 0.7)} if "consulta-filhote" in src else {}
+    foto(s_ativ, src, x + 0.2, y + 0.2, 0.95, 0.95, forma="ellipse", alt=cab, **kw)
     texto(s_ativ, x + 1.3, y + 0.2, cw_ - 1.45, 0.95, [cab], tam=19, cor=AZUL, negrito=True,
           ancora=MSO_ANCHOR.MIDDLE)
     texto(s_ativ, x + 0.2, y + 1.3, cw_ - 0.4, 1.0, [desc], tam=16)
