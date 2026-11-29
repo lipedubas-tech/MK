@@ -4,28 +4,32 @@ Uso:  python estagio/defesa/apresentacao-nova/montar.py
 
 Gera, nesta pasta:
 - Defesa-de-Estagio-Felipe-v2.pptx (fora do git até a versão final);
-- titulos.md, o teste dos títulos (a defesa contada só pelos títulos).
+- titulos.md, os títulos em sequência, com palavras e tempo.
 
 Cada bloco segue estagio/defesa/apresentacao-nova/lista-de-slides.md, aprovada
 pelo Felipe antes de entrar aqui. Não toca em estagio/apresentacao/.
+
+Estilo (decisão do Felipe, 29/11): títulos curtos de tema, como nas defesas
+orientadas pela Fran (pasta "Relatório de Estágio Curricular" do IFC). A frase
+que resume cada slide vai para a fala, nas notas.
 """
 import copy
 import os
 import sys
 
 from pptx import Presentation
-from pptx.enum.text import PP_ALIGN
+from pptx.enum.text import MSO_ANCHOR, PP_ALIGN
 from pptx.oxml.ns import qn
 from pptx.util import Emu, Inches
 
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
-from ifc import (AQUI, AZUL, AZUL_CLARO, CINZA, CW, ESTAGIO, NEUTRO, TEXTO, VERDE,  # noqa: E402
-                 VERDE_CLARO, F, L, NOD, R, caixa, duplicar, escrever_titulos, fonte, foto,
-                 fotos_da_clinica, grade, legenda, notas, ordenar, pend, registrar, rot, texto,
-                 tirar_corpo, titulo)
+from ifc import (AQUI, AZUL, CINZA, CW, ESTAGIO, NEUTRO, VERDE,  # noqa: E402
+                 NOD, F, L, R, caixa, duplicar, escrever_titulos, fonte, foto, fotos_da_clinica,
+                 grade, legenda, notas, ordenar, pend, registrar, rot, texto, tirar_corpo, titulo)
 
 MODELO = os.path.join(ESTAGIO, "Modelo Defesa de estágio Técnico.pptx")
 SAIDA = os.path.join(AQUI, "Defesa-de-Estagio-Felipe-v2.pptx")
+FONTE = "Fonte: O autor, 2026."   # todas as fotos, inclusive as da Yasmin (decisão do Felipe, 29/11)
 
 prs = Presentation(MODELO)
 s_capa, s_orient, s_info, s_area, s_ativ, s_dific, s_consid, s_refs = list(prs.slides)
@@ -35,27 +39,17 @@ base = duplicar(prs, s_ativ)
 AMB = fotos_da_clinica()
 
 
-def novo(t, tam=None):
-    """Slide em branco do modelo com um título em frase.
-
-    Títulos longos (2 linhas) descem para 26 pt, para não encostar na linha verde.
-    """
+def novo(t, tam=30):
+    """Slide em branco do modelo, com um título curto de tema."""
     s = duplicar(prs, base)
-    longo = len(t) > 55
-    sh = titulo(s, t, tam or (26 if longo else 28))
-    if longo:   # a caixa do título é centrada; sobe 0,17" para a 2ª linha não tocar a linha verde
-        sh.top = Inches(0.30)
+    titulo(s, t, tam)
     tirar_corpo(s)
     return s
 
 
-def frase_do_modelo(slide, t, y=1.55):
-    """Nos slides do modelo, a frase-afirmação entra logo abaixo do título do IFC."""
-    return texto(slide, L, y, CW, 0.5, [[(t, {"negrito": True, "cor": AZUL})]], tam=22)
-
-
 # ======================================================================
-# Bloco A: Parte 1, a clínica (aprovado em 29/11; o Rangel antes das fichas)
+# Bloco A: Parte 1, a clínica (revisto em 29/11: títulos curtos, fachada na
+# história, atividades sem números)
 # ======================================================================
 
 # ---- A1. Capa (modelo)
@@ -68,9 +62,10 @@ _p._p.find(qn("a:endParaRPr")).addprevious(_r)
 _t.width = Inches(9.1)   # termina antes da faixa vermelha da capa
 for sh in s_capa.shapes:
     if sh.shape_type == 13 and Emu(sh.width).inches > 5:   # logo do curso
-        sh.left, sh.top, sh.width, sh.height = Inches(2.75), Inches(1.7), Inches(4.9), Inches(3.47)
-texto(s_capa, 0.8, 5.35, 8.8, 1.8, [
-    [rot("Orientadora: "), ("Franciele Oliveira", {})],
+        sh.left, sh.top, sh.width, sh.height = Inches(2.75), Inches(1.6), Inches(4.9), Inches(3.47)
+texto(s_capa, 0.8, 5.15, 8.8, 2.0, [
+    [rot("Orientadora: "), ("Profa. Dra. Franciele de Oliveira", {})],
+    [rot("Banca: "), pend()],
     [rot("Supervisora: "), ("Cláudia Helena Bratti da Silva", {})],
     [rot("Local: "), ("Mundo Animal Clínica Veterinária, Sombrio (SC)", {})],
     [("Santa Rosa do Sul, dezembro de 2026 ", {"cor": CINZA}), pend("data")],
@@ -78,62 +73,58 @@ texto(s_capa, 0.8, 5.35, 8.8, 1.8, [
 notas(s_capa, """
 Apresentar-se: Felipe de Oliveira Dubas Pires, Técnico em Agropecuária integrado ao Ensino Médio, IFC Campus Santa Rosa do Sul.
 Estágio na Mundo Animal Clínica Veterinária, em Sombrio, de 28/10 a 07/12/2026.
-Orientadora: Franciele Oliveira. Supervisora na clínica: Cláudia Helena Bratti da Silva.
-A CONFIRMAR: a data da defesa e a banca (pendência 2).
+Orientadora: Profa. Dra. Franciele de Oliveira. Supervisora na clínica: Cláudia Helena Bratti da Silva.
+A CONFIRMAR: a data da defesa e a banca (pendência 2). As defesas orientadas pela Fran trazem a banca na capa.
 """)
 registrar(s_capa, "A1", 15, modelo=True)
 
-# ---- A2. O Rangel (a história vem antes da clínica: pedido do Felipe, 29/11)
-s = novo("O Rangel queria bois; a região pediu cães e gatos.")
-foto(s, F("cirurgia-felino", "01-equipe-paramentada-anestesia.jpg"), L, 1.75, 6.2, 5.0,
-     alt="O Rangel opera e a Cláudia faz a anestesia, 18/11")
+# ---- A2. Histórico da clínica (vem antes das fichas: pedido do Felipe, 29/11)
+s = novo("Histórico da clínica")
+foto(s, AMB["fachada"], L, 1.75, 6.2, 5.0, caixa=(0.03, 0.05, 0.97, 0.93), alt="Fachada da Mundo Animal")
+legenda(s, L, 6.82, 6.2, "Fachada da Mundo Animal, em Sombrio.")
 caixa(s, 7.0, 1.75, R - 7.0, 5.0, NEUTRO)
 texto(s, 7.25, 2.05, R - 7.5, 4.6, [
     [("2005", {"tam": 40, "negrito": True, "cor": VERDE})],
-    ["abriu um consultório de pequenos animais"],
+    ["o Rangel abre um consultório de pequenos animais"],
     {"runs": [("", {})], "depois": 4},
     [("hoje", {"tam": 40, "negrito": True, "cor": VERDE})],
     ["deixou as consultas, mas ainda opera"],
 ], tam=21, depois=6)
-legenda(s, L, 6.82, 6.2, "18/11: o Rangel opera; a Cláudia anestesia.")
-fonte(s)
+fonte(s, FONTE)
 notas(s, """
-[Frase-afirmação. A história da clínica contada pelo fundador.]
-"O Rangel se formou em 2005 e queria trabalhar com grande porte, mas a demanda daqui era de pet. Então abriu um consultório para pequenos animais.
-Vinte anos depois, se afastou das consultas pelo peso de ter a vida dos animais nas mãos todos os dias. Hoje ele só vem para operar. Eu vi ele operar um gato no dia 18."
-Camadas: tese (a clínica é feita de pessoas) e caráter (o desgaste da profissão).
+"A Mundo Animal começou com o Rangel. Ele se formou em 2005 e queria trabalhar com grande porte, com bois e cavalos, mas a demanda daqui era de pet. Então abriu um consultório para pequenos animais."
+"Vinte anos depois, ele se afastou das consultas pelo peso de ter a vida dos animais nas mãos todos os dias. Hoje ele só vem para operar. Eu vi ele operar um gato no dia 18."
 A CONFIRMAR: o ano em que ele deixou as consultas (o diário diz "há 2 anos"; a reflexão, "cerca de 20 anos" de profissão).
-A CONFIRMAR com o Rangel e a Cláudia: a foto de 18/11 pode ir para a banca? (pendência 14; o uso no estágio foi autorizado).
-Fonte da fala: conversa de 18/11, contada com autorização do Rangel. Cerca de 60 s.
+Fonte da fala: conversa de 18/11, contada com autorização do Rangel.
+Foto da fachada: da defesa da Yasmin (2025), com "Fonte: O autor" por decisão do Felipe em 29/11. Se ele tirar uma foto nova até 07/12, ela entra no lugar.
+Cerca de 60 s.
 """)
 registrar(s, "A2", 60)
 
 # ---- A3. Informações do estagiário (modelo)
 titulo(s_info, "Informações do estagiário")
 tirar_corpo(s_info)
-texto(s_info, L, 1.85, 6.0, 5.3, [
+texto(s_info, L, 1.85, 5.25, 5.3, [
     [rot("Nome do estagiário: "), ("Felipe de Oliveira Dubas Pires", {})],
-    [rot("Nome da orientadora: "), ("Franciele Oliveira", {})],
+    [rot("Nome da orientadora: "), ("Franciele de Oliveira", {})],
     {"runs": [("", {})], "depois": 2},
-    [("Identificação da empresa", {"cor": AZUL, "negrito": True, "tam": 18})],
-    [rot("Razão social: "), ("Comercial Agropecuária Rangel LTDA", {})],
+    [("Identificação da empresa", {"cor": AZUL, "negrito": True, "tam": 20})],
     [rot("Nome: "), ("Mundo Animal Clínica Veterinária", {})],
+    [rot("Razão social: "), ("Comercial Agropecuária Rangel LTDA", {})],
     [rot("Responsável legal: "), ("Rangel Ramos Cardoso", {})],
+], tam=18, depois=8)
+texto(s_info, 6.0, 1.85, R - 6.0, 5.3, [
     [rot("Endereço: "), ("Avenida Antonio Sant'Helena, 165", {})],
     [rot("Bairro: "), ("Centro", {})],
     [rot("CEP: "), ("88960-000", {})],
     [rot("Cidade/Estado: "), ("Sombrio/SC", {})],
     [rot("Telefone: "), ("(48) 99924-7977", {})],
     [rot("Site: "), ("não possui ", {}), pend()],
-], tam=17, depois=5)
-foto(s_info, AMB["fachada"], 6.85, 1.95, 3.62, 3.25, caixa=(0.03, 0.05, 0.97, 0.93), alt="Fachada da clínica")
-legenda(s_info, 6.85, 5.28, 3.62, "Fachada da clínica")
-fonte(s_info)
+], tam=18, depois=8)
 notas(s_info, """
 Só o essencial: a banca lê a ficha.
 Mundo Animal é o nome; a razão social leva o nome do fundador, o Rangel (por isso os laudos dizem "Clínica Veterinária Rangel").
 A CONFIRMAR com a clínica: endereço, telefone e responsável legal continuam iguais? Há site?
-Foto da fachada: da defesa da Yasmin (2025), com "Fonte: O autor" por decisão do Felipe em 29/11. Se ele tirar uma foto nova até 07/12, ela entra no lugar.
 """)
 registrar(s_info, "A3", 30, modelo=True)
 
@@ -149,27 +140,25 @@ texto(s_area, L, 1.85, 6.1, 5.2, [
     [rot("Supervisora de estágio: "), ("Cláudia Helena Bratti da Silva", {})],
     [rot("Formação da supervisora: "), ("Medicina Veterinária", {})],
 ], tam=20, depois=12)
-caixa(s_area, 6.95, 1.95, 3.52, 2.3, VERDE_CLARO)
+caixa(s_area, 6.95, 1.95, 3.52, 2.3, "E8F4EC")
 texto(s_area, 7.2, 2.15, 3.02, 2.0, [
     [("28/10 a 07/12", {"tam": 34, "negrito": True, "cor": VERDE})],
     [("período do estágio", {"tam": 18})],
-    [("2026", {"tam": 16, "cor": CINZA})],
 ], depois=2)
-caixa(s_area, 6.95, 4.5, 3.52, 2.3, AZUL_CLARO)
+caixa(s_area, 6.95, 4.5, 3.52, 2.3, "E9F0F8")
 texto(s_area, 7.2, 4.7, 3.02, 2.0, [
     [("8h às 18h", {"tam": 40, "negrito": True, "cor": AZUL})],
     [("horário no estágio", {"tam": 18})],
-    [("manhã e tarde no mesmo dia", {"tam": 16, "cor": CINZA})],
 ], depois=2)
 notas(s_area, """
 Período: 28/10 a 07/12/2026. Horário: 08:00–13:00 e 13:00–18:00.
-A CONFIRMAR: a carga horária semanal e total (quantas horas contam por dia) e o nome do setor (pendência 3).
+A CONFIRMAR: a carga horária semanal e total (quantas horas contam por dia) e o nome do setor (pendência 3). Nas defesas de referência: 40 h por semana, 210 a 216 h no total.
 LEMBRETE do modelo do IFC: entregar em separado, no dia da defesa, o plano de atividades de estágio (estagiário/orientador e empresa).
 """)
 registrar(s_area, "A4", 30, modelo=True)
 
-# ---- A5. Serviços
-s = novo("Num mesmo prédio: consulta, cirurgia, exame, vacina, banho e tosa.")
+# ---- A5. Serviços da clínica
+s = novo("Serviços da clínica")
 grade(s, [
     (F("geral", "15-exame-fisico-cao.jpg"), "Consulta", {"caixa": (0, 0.14, 1, 1), "foco": (0.5, 0.4)}),
     (NOD("foto3-mesa-instrumentais.jpg"), "Cirurgia", {}),
@@ -178,19 +167,18 @@ grade(s, [
     (F("geral", "19-vacina-vanguard-plus.jpg"), "Vacina", {"foco": (0.5, 0.45)}),
     (AMB["banho"], "Banho e tosa", {}),
 ])
-fonte(s)
+fonte(s, FONTE)
 notas(s, """
-[Frase-afirmação + mosaico: uma foto por serviço.]
-Um serviço por foto, uma frase cada. Não descrever cada um: os casos da Parte 2 vão mostrar.
 "Na Mundo Animal, tudo acontece no mesmo prédio: a consulta, a cirurgia, os exames de sangue e de imagem, a vacina e o banho e tosa, além do pet shop."
+Um serviço por foto, uma frase cada. Os casos vão mostrar cada um de perto.
 Exame de imagem: raio-X de 23/11, recortado sem o nome da paciente e da tutora.
-Foto do banho e tosa: da defesa da Yasmin (2025); o ambiente continua igual (Felipe, 24/11). "Fonte: O autor" por decisão do Felipe em 29/11.
+Foto do banho e tosa: da defesa da Yasmin (2025); o ambiente continua igual (Felipe, 24/11).
 Cerca de 60 s.
 """)
 registrar(s, "A5", 60)
 
-# ---- A6. Ambientes
-s = novo("Do balcão à sala de cirurgia, a clínica tem 12 ambientes.")
+# ---- A6. Infraestrutura
+s = novo("Infraestrutura")
 grade(s, [
     (AMB["recepcao"], "Recepção", {}),
     (F("dia-24-11", "03-consultorio.jpg"), "Consultório", {}),
@@ -199,26 +187,23 @@ grade(s, [
     (AMB["petshop"], "Pet shop", {}),
     (AMB["cirurgia"], "Sala de cirurgia", {}),
 ])
-fonte(s)
+fonte(s, FONTE)
 notas(s, """
-[Frase-afirmação + os ambientes.]
-Percorrer rápido: recepção, consultório, internamento, espera e pesagem, pet shop, sala de cirurgia.
-Fotos do consultório e do internamento: suas, de 24/11. As outras: da defesa da Yasmin (2025); os ambientes continuam iguais (Felipe, 24/11). "Fonte: O autor" por decisão do Felipe em 29/11.
-A CONFIRMAR: o número de ambientes (12 vem do esboço da Parte 1).
+"Do balcão à sala de cirurgia": percorrer rápido a recepção, o consultório, o internamento, a espera e pesagem, o pet shop e a sala de cirurgia.
+Fotos do consultório e do internamento: suas, de 24/11. As outras: da defesa da Yasmin (2025); os ambientes continuam iguais (Felipe, 24/11).
 Cerca de 50 s.
 """)
 registrar(s, "A6", 50)
 
 # ---- A7. Equipamentos
-s = novo("O que não se vê a olho nu, a clínica vê com raio-X, ultrassom, analisador e microscópio.")
+s = novo("Equipamentos")
 fw, fh, g = 2.3, 3.0, 0.22
-fotos = [
+for i, (src, leg, kw) in enumerate([
     (F("dia02", "13-gerador-de-raio-x.jpg"), "Raio-X digital", {"foco": (0.5, 0.3)}),
     (F("dia07", "01-ultrassom-gato-paraplegico.jpg"), "Ultrassom", {"caixa": (0.28, 0.12, 0.56, 0.72)}),
     (F("geral", "05-vetscan-vs2.jpg"), "Analisador", {"foco": (0.5, 0.35)}),
     (F("geral", "06-microscopio.jpg"), "Microscópio", {"foco": (0.5, 0.3)}),
-]
-for i, (src, leg, kw) in enumerate(fotos):
+]):
     x = L + i * (fw + g)
     foto(s, src, x, 1.95, fw, fh, alt=leg, **kw)
     legenda(s, x, 1.95 + fh + 0.06, fw, leg)
@@ -229,10 +214,9 @@ foto(s, F("geral", "26-geladeira-de-vacinas.jpg"), L + 1.9, 5.72, 1.6, 1.3, foco
 texto(s, L + 3.75, 5.75, CW - 3.95, 1.3, [
     [rot("Biossegurança: "), ("autoclaves para os instrumentos e geladeira de vacinas a 6 °C.", {})],
 ], tam=18)
-fonte(s)
+fonte(s, FONTE)
 notas(s, """
-[Frase-afirmação + 4 equipamentos. Camada: tornar visível o oculto.]
-"Esses equipamentos vão aparecer nos casos: o raio-X da Katita, o ultrassom do gato paraplégico, a cistocentese guiada por ultrassom."
+"O que não se vê a olho nu, a clínica vê com raio-X, ultrassom, analisador e microscópio. Esses equipamentos vão aparecer nos casos: o raio-X da Katita, o ultrassom do gato paraplégico, a cistocentese guiada por ultrassom."
 Raio-X digital: gerador portátil no suporte de teto e detector na mesa; a imagem sai no notebook.
 Analisador bioquímico VetScan VS2: o rotor de reagentes gira e cada câmara é lida por fotometria.
 Autoclaves (Cristófoli Vitale 21 e Bioex, 18/11): esterilizam os instrumentos com vapor sob pressão.
@@ -242,32 +226,40 @@ Cerca de 60 s.
 """)
 registrar(s, "A7", 60)
 
-# ---- A8. Atividades realizadas (modelo)
+# ---- A8. Atividades realizadas (modelo), sem números (pedido do Felipe, 29/11)
 titulo(s_ativ, "Atividades realizadas")
 tirar_corpo(s_ativ)
-frase_do_modelo(s_ativ, "Acompanhei e auxiliei, sob supervisão, a rotina inteira da clínica.")
-numeros = [
-    ("11", "procedimentos sob anestesia"), ("2", "castrações"), ("3", "nodulectomias"),
-    ("5", "ultrassons"), ("4", "pacientes no raio-X"), ("1", "quimioterapia"),
-    ("1", "criocirurgia"), ("1", "transfusão de sangue"), ("2", "eutanásias acompanhadas"),
+texto(s_ativ, L, 1.6, CW, 0.4, [[("Acompanhamento e auxílio na rotina, sempre sob supervisão da médica veterinária",
+                                  {"italico": True, "cor": CINZA})]], tam=18)
+cards = [
+    (F("geral", "15-exame-fisico-cao.jpg"), "Clínica médica",
+     "Consultas, exame físico, internamento, fluidoterapia e eutanásias"),
+    (NOD("foto3-mesa-instrumentais.jpg"), "Cirurgia",
+     "Ortopedia, castrações, nodulectomias, criocirurgia e odontologia"),
+    (F("geral", "04-rotor-de-reagentes.jpg"), "Diagnóstico",
+     "Hemograma, bioquímico, testes rápidos, raio-X e ultrassom"),
+    (F("quimio", "01-doxorrubicina-frasco.jpg"), "Terapias",
+     "Quimioterapia e transfusão de sangue"),
+    (F("geral", "19-vacina-vanguard-plus.jpg"), "Prevenção",
+     "Vacinas e antiparasitários"),
+    (F("dia-18-11", "01-autoclave-cristofoli-vitale-21.jpg"), "Rotina da clínica",
+     "Esterilização de instrumentos, banho e tosa"),
 ]
-cw_, ch_, gx, gy = (CW - 2 * 0.25) / 3, 1.32, 0.25, 0.2
-for i, (n, rotulo) in enumerate(numeros):
-    x = L + (i % 3) * (cw_ + gx)
-    y = 2.25 + (i // 3) * (ch_ + gy)
-    caixa(s_ativ, x, y, cw_, ch_, VERDE_CLARO if i % 2 == 0 else AZUL_CLARO)
-    texto(s_ativ, x + 0.2, y + 0.12, 1.1, ch_ - 0.24, [[(n, {"tam": 44, "negrito": True,
-                                                             "cor": VERDE if i % 2 == 0 else AZUL})]],
-          alinh=PP_ALIGN.CENTER)
-    texto(s_ativ, x + 1.35, y + 0.2, cw_ - 1.5, ch_ - 0.3, [rotulo], tam=19)
-texto(s_ativ, L, 6.85, CW, 0.45, [[("Também: vacinas, consultas, testes rápidos, banho e tosa.",
-                                    {"italico": True, "cor": CINZA})]], tam=18)
-fonte(s_ativ, "Contagem do diário, de 28/10 a 26/11.")
+cw_, ch_, g = (CW - 0.5) / 3, 2.4, 0.25
+for i, (src, cab, desc) in enumerate(cards):
+    x = L + (i % 3) * (cw_ + g)
+    y = 2.15 + (i // 3) * (ch_ + g)
+    caixa(s_ativ, x, y, cw_, ch_, NEUTRO)
+    foto(s_ativ, src, x + 0.2, y + 0.2, 0.95, 0.95, forma="ellipse", alt=cab)
+    texto(s_ativ, x + 1.3, y + 0.2, cw_ - 1.45, 0.95, [cab], tam=19, cor=AZUL, negrito=True,
+          ancora=MSO_ANCHOR.MIDDLE)
+    texto(s_ativ, x + 0.2, y + 1.3, cw_ - 0.4, 1.0, [desc], tam=16)
+fonte(s_ativ, FONTE)
 notas(s_ativ, """
 Visão geral do que foi acompanhado. Usar sempre "acompanhei" e "auxiliei sob supervisão": incisão, ligadura, sutura e eutanásia são atos do médico veterinário (Lei 5.517/68; a confirmar com a Fran).
-Os 11 procedimentos sob anestesia: odontologia em cão (28/10); Katita (29/10); Barão, extrações (04/11); nodulectomia da pálpebra (05/11); castração de cadela (11/11, com o meu auxílio); castração de gata (17/11); nodulectomia da axila (17/11); fecaloma (18/11); nodulectomia (24/11); 2 profilaxias com extração (25/11).
-Transfusão: Mel Serafina (06/11). Eutanásias: 28/10 e 19/11 (na grade por decisão do Felipe, 29/11).
-ATUALIZAR até 07/12: os números são um mínimo (atividades-contagem.md).
+Para a fala (sem números na tela, pedido do Felipe em 29/11), até 26/11:
+- 11 procedimentos sob anestesia: odontologia em cão (28/10); Katita (29/10); Barão, extrações (04/11); nodulectomia da pálpebra (05/11); castração de cadela (11/11, com o meu auxílio); castração de gata (17/11); nodulectomia da axila (17/11); fecaloma (18/11); nodulectomia (24/11); 2 profilaxias com extração (25/11).
+- 5 ultrassons; 4 pacientes no raio-X; 1 quimioterapia; 1 criocirurgia; 1 transfusão (Mel Serafina, 06/11); 2 eutanásias (28/10 e 19/11).
 Fala de saída: "Desses, escolhi os casos que mais me ensinaram."
 Cerca de 60 s.
 """)

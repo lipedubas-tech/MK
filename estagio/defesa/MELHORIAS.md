@@ -24,7 +24,10 @@ uma entrada no fim deste arquivo (nunca apaga as anteriores).
   - **A Katita:** fica ao vivo no navegador, com Alt+Tab.
   - **As outras animações:** entram como vídeo dentro do slide.
 - **29/11 — As fotos da Yasmin levam "Fonte: O autor".** O Felipe decidiu depois de ver o risco (a defesa dela é do mesmo campus). Isso substitui a proposta de 24/11 ("Fotos cedidas" ou sem linha de fonte).
-- **29/11 — Parte 1:** a história (o Rangel) vem logo depois da capa, antes das fichas da clínica. As 2 eutanásias entram na grade de "Atividades realizadas".
+- **29/11 — Parte 1:**
+  - **O histórico (o Rangel)** vem logo depois da capa, antes das fichas da clínica, com a foto da fachada no lugar da foto da cirurgia.
+  - **"Atividades realizadas"** fica sem números na tela. As 2 eutanásias entram no quadro "Clínica médica".
+- **29/11 — Títulos curtos, de tema, em toda a apresentação.** Os títulos em frase ficaram longos demais. O estilo segue as defesas orientadas pela Fran, na pasta "Relatório de Estágio Curricular" do IFC no Google Drive (nº 83 e 85). A frase de cada slide vai para a fala, nas notas.
 - **26/11 — A defesa é em 15/12/2026.** É uma terça-feira, 8 dias depois do fim do estágio (07/12). Ainda faltam a banca, o tempo exato e a sala. Até lá: fechar os casos, montar a apresentação final, ensaiar com cronômetro e fazer o teste offline na véspera.
 - **26/11 — Na banca: a professora Talita, de história.** Ainda falta saber quem mais está na banca. Ter alguém de fora da veterinária muda o tom: os termos técnicos precisam ser explicados em uma frase, e a parte humana e histórica da defesa (Odisseu e Argos, São Francisco, a história do Rangel e da clínica) ganha peso. Perguntas prováveis dela estão na seção 12 de `simulado-banca/simulado.md`.
 - **26/11 — A ordem até a montagem.** Primeiro termina a animação do coelho, depois o site da Mundo Animal, e o acompanhamento do filhote com parvovirose segue junto. **Só depois disso começa a montagem dos slides definitivos** (em PR em rascunho, com a aprovação do Felipe).
