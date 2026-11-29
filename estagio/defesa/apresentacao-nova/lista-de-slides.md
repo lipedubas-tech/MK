@@ -87,3 +87,20 @@ Fontes: roteiro, blocos 2 e 3; `corpo-do-estagio/`; o slide extra 1 do protótip
 
   **O Bob sai.**
 - **Atenção ao tempo:** sem o Bob e com os três casos novos, a conta do roteiro passa de 26 para cerca de 29 min. O ensaio diz o que corta (a lista de corte do roteiro continua valendo).
+
+---
+
+## Bloco C: a Katita (4 slides, cerca de 3 min 30 s)
+
+Fontes: roteiro, bloco 4; `roteiro/fala-completa.md` (Katita, de a até e); `informacoes-do-estagio.md` 4.1; `fotos/dia-26-11/LEIAME.md`. As imagens vêm de `katita-3d/img/`, já recortadas sem nomes.
+
+| # | Título | Na tela | Tempo |
+|---|---|---|---|
+| C1 | Katita: a fratura | Raio-X de antes (26/10) e o desenho da fratura em Y; embaixo, paciente (cadela SRD, 7 anos, 35 kg, atropelada) e lesão | 0:45 |
+| C2 | Katita: a cirurgia | O acesso ao cotovelo e a placa no osso; ao lado, "mais de 4 h" com o Thiago, o acesso e a fixação | 0:45 |
+| C3 | Katita: a cirurgia em 3D | **Ao vivo:** Alt+Tab para o navegador (`abrir-katita.cmd`), nas etapas 2, 3, 5 e 6. Na tela do slide ficam as 4 capturas, como plano B | 1:15 |
+| C4 | Katita: depois da cirurgia | Raio-X de depois (29/10), raio-X de 30 dias (26/11) e a Katita em 26/11; "ainda não apoia a pata; fisioterapia recomendada" | 0:45 |
+
+**Falta:** o vídeo de reserva da Katita (etapas 2, 3, 5 e 6), num slide oculto logo depois do C3. Entra na etapa dos vídeos.
+
+**No Canva:** o design "Defesa-bloco-C.pptx" (id `DAHcUAu1VTc`). Espera o Felipe aprovar para juntar ao principal.

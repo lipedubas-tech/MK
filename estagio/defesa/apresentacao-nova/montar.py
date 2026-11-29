@@ -346,6 +346,106 @@ registrar(s, "B2", 45)
 
 
 # ======================================================================
+# Bloco C: a Katita (29/10), com o 3D ao vivo no navegador
+# ======================================================================
+KAT = os.path.join(os.path.dirname(ESTAGIO), "katita-3d", "img")   # já recortadas sem nomes
+C3D = os.path.join(ESTAGIO, "apresentacao", "capturas-3d")
+
+# ---- C1. A fratura
+s = novo("Katita: a fratura")
+foto(s, os.path.join(KAT, "rx_pre_lat.jpg"), L, 1.75, 4.85, 3.55, alt="Raio-X antes da cirurgia")
+legenda(s, L, 5.35, 4.85, "Raio-X antes, 26/10")
+foto(s, F("dia02", "05-desenho-fratura-em-Y.jpg"), L + 5.07, 1.75, 4.85, 3.55, alt="Desenho da fratura em Y")
+legenda(s, L + 5.07, 5.35, 4.85, "O desenho da fratura em Y")
+caixa(s, L, 5.9, CW, 1.25, NEUTRO)
+texto(s, L + 0.3, 6.05, CW - 0.6, 1.0, [
+    [rot("Paciente: "), ("cadela SRD, 7 anos, 35 kg, atropelada", {})],
+    [rot("Lesão: "), ("fratura em Y no úmero distal, junto ao cotovelo esquerdo", {})],
+], tam=19, depois=2, entrelinhas=1.3)
+fonte(s, FONTE)
+notas(s, """
+"Uma fratura em Y no cotovelo de uma cadela de 35 quilos. A Katita, de 7 anos, foi atropelada. No raio-X, o úmero se partiu em três: o corpo do osso e os dois côndilos, como um Y. Este é o desenho de como o osso rachou."
+O raio-X é de 26/10, dois dias antes de eu começar o estágio. O marcador "E" indica o lado esquerdo.
+A CONFIRMAR com o Thiago: o lado, o número de pinos e a duração.
+Cerca de 45 s.
+""")
+registrar(s, "C1", 45)
+
+# ---- C2. A cirurgia
+s = novo("Katita: a cirurgia")
+foto(s, os.path.join(KAT, "foto_acesso.jpg"), L, 1.75, 2.95, 4.1, alt="Acesso ao cotovelo")
+legenda(s, L, 5.9, 2.95, "O acesso ao cotovelo")
+foto(s, os.path.join(KAT, "foto_placa.jpg"), L + 3.15, 1.75, 2.95, 4.1, alt="A placa no úmero")
+legenda(s, L + 3.15, 5.9, 2.95, "A placa no osso")
+caixa(s, L + 6.35, 1.75, CW - 6.35, 4.6, NEUTRO)
+texto(s, L + 6.6, 1.95, CW - 6.85, 4.3, [
+    [("mais de 4 h", {"tam": 38, "negrito": True, "cor": VERDE})],
+    [("de cirurgia, com o Thiago, ortopedista", {})],
+    {"runs": [("", {})], "depois": 2},
+    [rot("Acesso: "), ("osteotomia do olécrano", {})],
+    [rot("Fixação: "), ("2 placas, parafuso entre os côndilos e banda de tensão", {})],
+], tam=18, depois=4, entrelinhas=1.2)
+fonte(s, FONTE)
+notas(s, """
+"Foram mais de quatro horas de cirurgia, com o Thiago, que é ortopedista. Eu pulei o almoço para acompanhar, porque queria sentir como é a rotina. O veterinário brincou que, depois dessa, eu ia desistir da veterinária. O papel do anestesista foi garantir que ela sobrevivesse até o fim."
+Acesso: osteotomia do olécrano, "para não precisar cortar mais". Fixação: 2 placas, parafuso intercondilar e banda de tensão com pino. Fechamento: músculo com fio absorvível e pele com nylon.
+Meu papel: acompanhar (a cirurgia é ato do médico veterinário).
+A CONFIRMAR com o Thiago: o número de pinos e a duração.
+Cerca de 45 s.
+""")
+registrar(s, "C2", 45)
+
+# ---- C3. A cirurgia em 3D (ao vivo no navegador; as capturas são o plano B)
+s = novo("Katita: a cirurgia em 3D")
+for i, (arq, leg) in enumerate([
+    ("etapa2-lesao-em-Y.jpg", "A lesão em Y"),
+    ("etapa4-reducao-parafuso.jpg", "Os côndilos unidos pelo parafuso"),
+    ("etapa6-banda-de-tensao.jpg", "A banda de tensão no olécrano"),
+    ("etapa6-modo-raio-x.jpg", "O modo raio-X"),
+]):
+    x = L + (i % 2) * (CW / 2 + 0.1)
+    y = 1.72 + (i // 2) * 2.72
+    foto(s, os.path.join(C3D, arq), x, y, CW / 2 - 0.1, 2.25, alt=leg)
+    legenda(s, x, y + 2.29, CW / 2 - 0.1, leg)
+fonte(s, "Fonte: animação 3D feita pelo autor, 2026.")
+notas(s, """
+AO VIVO: Alt+Tab para o navegador, onde a Katita 3D já está aberta (katita-3d/dist/katita-offline.html#cirurgia), em tela cheia (F) e parada na etapa 2.
+Teclas: → ou PageDown avança uma etapa (o passador também); ← volta; espaço pausa; X liga o raio-X; o mouse gira e aproxima.
+Trecho: etapas 2, 3, 5 e 6 (cerca de 48 s). Se der tempo, a etapa 8, o controle de 30 dias. Depois, Alt+Tab de volta.
+Se o 3D falhar: mostrar este slide e contar em uma frase. Não perder mais de 10 s.
+"Para alcançar a articulação, foi preciso cortar o osso. O Thiago fez uma osteotomia do olécrano: cortou a ponta da ulna para abrir o cotovelo, sem precisar cortar mais.
+Aqui os côndilos são juntados e presos por um parafuso. Depois, duas placas prendem os côndilos ao corpo do úmero. E no fim o olécrano volta para o lugar, preso com pinos e fio: a banda de tensão, que transforma a força do músculo em compressão."
+Cerca de 1 min 15 s.
+""")
+registrar(s, "C3", 75)
+
+# ---- C4. Depois da cirurgia
+s = novo("Katita: depois da cirurgia")
+foto(s, os.path.join(KAT, "rx_pos_anot.jpg"), L, 1.75, 2.55, 3.4, caixa=(0.04, 0.03, 0.96, 0.62),
+     alt="Raio-X depois, anotado")
+legenda(s, L, 5.2, 2.55, "29/10: raio-X depois")
+foto(s, os.path.join(KAT, "rx_30d_lat.jpg"), L + 2.72, 1.75, 4.45, 3.4, alt="Raio-X de 30 dias")
+legenda(s, L + 2.72, 5.2, 4.45, "26/11: controle de 30 dias")
+foto(s, os.path.join(KAT, "foto_katita_30d.jpg"), L + 7.34, 1.75, CW - 7.34, 3.4, foco=(0.5, 0.3),
+     alt="A Katita 30 dias depois")
+legenda(s, L + 7.34, 5.2, CW - 7.34, "A Katita em 26/11")
+caixa(s, L, 5.85, CW, 1.3, NEUTRO)
+texto(s, L + 0.3, 6.0, CW - 0.6, 1.0, [
+    [("Ela ainda não apoia a pata no chão. O Thiago recomendou fisioterapia.", {})],
+    [("Verde: as placas e o parafuso. Vermelho: o pino da banda de tensão.", {"cor": CINZA})],
+], tam=19, depois=2, entrelinhas=1.3)
+fonte(s, FONTE)
+notas(s, """
+"Duas placas e um parafuso uniram o cotovelo partido. No raio-X de depois: em verde, as duas placas e o parafuso entre os côndilos; em vermelho, o pino da banda de tensão."
+"A cirurgia não é o fim da história. No controle de 30 dias, em 26 de novembro, ela fez raio-X de novo. Mas ela ainda não apoia a pata no chão, e o Thiago recomendou fisioterapia. A placa segura o osso; quem devolve o movimento é a recuperação, e ela leva tempo."
+"O resultado da fisioterapia vai vir depois do fim do meu estágio. A Katita continua em tratamento."
+A CONFIRMAR com o Thiago: o que ele leu no raio-X de 30 dias.
+Cerca de 45 s.
+""")
+registrar(s, "C4", 45)
+
+
+# ======================================================================
 if SO:   # só os blocos pedidos, para importar no Canva
     import ifc
     ifc.REGISTRO[:] = [r for r in ifc.REGISTRO if r[1][0] in SO]

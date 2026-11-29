@@ -14,5 +14,9 @@
 | 8 | A8 | Atividades realizadas | 54 (modelo) | 1:00 | 6:05 |
 | 9 | B1 | Casos acompanhados | 37 ⚠️ | 0:45 | 6:50 |
 | 10 | B2 | O primeiro dia (28/10) | 48 ⚠️ | 0:45 | 7:35 |
+| 11 | C1 | Katita: a fratura | 28 ⚠️ | 0:45 | 8:20 |
+| 12 | C2 | Katita: a cirurgia | 33 ⚠️ | 0:45 | 9:05 |
+| 13 | C3 | Katita: a cirurgia em 3D | 18 | 1:15 | 10:20 |
+| 14 | C4 | Katita: depois da cirurgia | 37 ⚠️ | 0:45 | 11:05 |
 
-**Total: 7 min 35 s em 10 slides.**
+**Total: 11 min 05 s em 14 slides.**
