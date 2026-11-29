@@ -28,8 +28,12 @@ from ifc import (AQUI, AZUL, CINZA, CW, ESTAGIO, NEUTRO, VERDE,  # noqa: E402
                  grade, legenda, notas, ordenar, pend, registrar, rot, texto, tirar_corpo, titulo)
 
 MODELO = os.path.join(ESTAGIO, "Modelo Defesa de estágio Técnico.pptx")
-SAIDA = os.path.join(AQUI, "Defesa-de-Estagio-Felipe-v2.pptx")
 FONTE = "Fonte: O autor, 2026."   # todas as fotos, inclusive as da Yasmin (decisão do Felipe, 29/11)
+
+# --so B  (ou --so BC): gera só os blocos pedidos, num arquivo à parte, para importar
+# no Canva e juntar ao design principal sem refazer o que o Felipe ajustou à mão.
+SO = sys.argv[sys.argv.index("--so") + 1].upper() if "--so" in sys.argv else ""
+SAIDA = os.path.join(AQUI, f"Defesa-bloco-{SO}.pptx" if SO else "Defesa-de-Estagio-Felipe-v2.pptx")
 
 prs = Presentation(MODELO)
 s_capa, s_orient, s_info, s_area, s_ativ, s_dific, s_consid, s_refs = list(prs.slides)
@@ -269,9 +273,88 @@ registrar(s_ativ, "A8", 60, modelo=True)
 
 
 # ======================================================================
+# Bloco B: a abertura dos casos (aprovado em 29/11: lista simples, sem o Bob)
+# ======================================================================
+
+# ---- B1. Casos acompanhados: os casos da defesa, em ordem de data
+s = novo("Casos acompanhados")
+casos = [
+    (F("legendas", "04-katita-sentada.jpg"), "29/10", "Katita", {"caixa": (0.0, 0.05, 1, 0.5)}),
+    (F("dia06", "01-criocirurgia-spray.jpg"), "05/11", "Criocirurgia", {"foco": (0.5, 0.3)}),
+    (F("quimio", "05-quimio-seringa-no-acesso.jpg"), "12/11", "Quimioterapia", {"foco": (0.5, 0.45)}),
+    (os.path.join(ESTAGIO, "animacao-osh", "referencias", "foto3-pos-operatorio.jpg"), "11 e 17/11", "Castrações",
+     {"foco": (0.5, 0.3)}),
+    (NOD("foto4-pos-operatorio.jpg"), "17/11", "Nodulectomia", {"foco": (0.5, 0.45)}),
+    (F("dia-18-11", "07-esporotricose-lesao-olho.jpg"), "28/10 e 18/11", "Esporotricose",
+     {"caixa": (0.0, 0.35, 0.75, 0.8)}),
+    (F("cirurgia-felino", "09-pos-operatorio-intubado.jpg"), "18/11", "Fecaloma", {"foco": (0.5, 0.5)}),
+    (F("dia-19-11", "02-tres-filhotes-comendo.jpg"), "19/11", "Filhotes e eutanásia", {"caixa": (0.2, 0, 1, 1)}),
+    (F("dia-26-11", "03-filhote-parvovirose-internado.jpg"), "25/11", "Filhote com parvovirose", {"foco": (0.5, 0.3)}),
+    (F("dia-25-11", "10-coelho-internado-soro-na-orelha.jpg"), "25/11", "Coelho com miíase", {"foco": (0.5, 0.5)}),
+    (F("dia-25-11", "02-fluidoterapia-cadela-17-anos.jpg"), "29/10 a 25/11", "Cadela de 17 anos",
+     {"caixa": (0.25, 0.22, 0.9, 0.72)}),
+]
+cols, gx, gy = 4, 0.2, 0.12
+cw_ = (CW - gx * (cols - 1)) / cols
+fh_, lh_ = 1.05, 0.62
+for i, (src, data, nome, kw) in enumerate(casos):
+    x = L + (i % cols) * (cw_ + gx)
+    y = 1.72 + (i // cols) * (fh_ + lh_ + gy)
+    foto(s, src, x, y, cw_, fh_, alt=nome, **kw)
+    texto(s, x, y + fh_ + 0.04, cw_, lh_, [
+        [(data, {"cor": VERDE, "negrito": True})],
+        [nome],
+    ], tam=16, depois=0, entrelinhas=1.0)
+fonte(s, FONTE)
+notas(s, """
+"Desses, escolhi os casos que mais me ensinaram. Vou seguir a ordem em que eles apareceram, do primeiro dia até a última semana."
+Ler só os nomes, sem explicar: cada um tem o seu slide.
+A cadela de 17 anos fica por último: é a única paciente que acompanhei do começo ao fim do estágio (29/10 a 25/11).
+Fotos: os recortes tiram as mãos sem luva da esporotricose e a maior parte da mão na foto dos filhotes (checklist de privacidade).
+Cerca de 45 s.
+""")
+registrar(s, "B1", 45)
+
+# ---- B2. O primeiro dia (28/10)
+s = novo("O primeiro dia (28/10)")
+quadros = [
+    ("Pastora alemã", "já estava morta quando eu cheguei"),
+    ("Golden retriever", "morreu durante o ultrassom, com a família presente"),
+    ("Cão idoso", "eutanásia, depois de uma longa conversa com a dona"),
+]
+qw = (CW - 2 * 0.3) / 3
+for i, (cab, desc) in enumerate(quadros):
+    x = L + i * (qw + 0.3)
+    caixa(s, x, 1.85, qw, 2.1, NEUTRO)
+    texto(s, x + 0.25, 2.05, qw - 0.5, 1.8, [
+        [(cab, {"negrito": True, "cor": AZUL, "tam": 22})],
+        [desc],
+    ], tam=19, depois=6, entrelinhas=1.15)
+caixa(s, L, 4.35, CW, 2.2, "E8F4EC")
+texto(s, L + 0.5, 4.65, CW - 1.0, 1.7, [
+    {"runs": [("“O trabalho do veterinário é quase mais com humanos do que com animais.”",
+               {"italico": True, "tam": 26})], "alinh": PP_ALIGN.CENTER, "depois": 10},
+    {"runs": [("minha anotação do dia 1, 28/10", {"cor": CINZA, "tam": 17})], "alinh": PP_ALIGN.CENTER},
+], entrelinhas=1.15)
+notas(s, """
+"No primeiro dia, a morte apareceu três vezes. Quando cheguei, já havia uma pastora alemã morta. Depois, um golden retriever morreu durante o ultrassom, com a família presente. E acompanhei uma eutanásia de um cão idoso, depois de uma longa conversa com a dona.
+Naquele dia eu escrevi que o trabalho do veterinário é quase mais com humanos do que com animais."
+De propósito, sem foto de animal morto.
+Fonte: diário, 28/10 (informacoes-do-estagio.md). Cerca de 45 s.
+""")
+registrar(s, "B2", 45)
+
+
+# ======================================================================
+if SO:   # só os blocos pedidos, para importar no Canva
+    import ifc
+    ifc.REGISTRO[:] = [r for r in ifc.REGISTRO if r[1][0] in SO]
 ordenar(prs)
 prs.core_properties.title = "Defesa de Estágio - Felipe de Oliveira Dubas Pires"
 prs.core_properties.author = "Felipe de Oliveira Dubas Pires"
 prs.save(SAIDA)
-total = escrever_titulos(os.path.join(AQUI, "titulos.md"))
-print("salvo:", SAIDA, "-", len(prs.slides), "slides,", f"{total // 60} min {total % 60:02d} s")
+if not SO:
+    total = escrever_titulos(os.path.join(AQUI, "titulos.md"))
+    print("salvo:", SAIDA, "-", len(prs.slides), "slides,", f"{total // 60} min {total % 60:02d} s")
+else:
+    print("salvo:", SAIDA, "-", len(prs.slides), "slides (blocos", SO + ")")

@@ -12,5 +12,7 @@
 | 6 | A6 | Infraestrutura | 11 | 0:50 | 4:05 |
 | 7 | A7 | Equipamentos | 17 | 1:00 | 5:05 |
 | 8 | A8 | Atividades realizadas | 54 (modelo) | 1:00 | 6:05 |
+| 9 | B1 | Casos acompanhados | 37 ⚠️ | 0:45 | 6:50 |
+| 10 | B2 | O primeiro dia (28/10) | 48 ⚠️ | 0:45 | 7:35 |
 
-**Total: 6 min 05 s em 8 slides.**
+**Total: 7 min 35 s em 10 slides.**
