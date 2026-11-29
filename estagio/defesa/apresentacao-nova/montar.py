@@ -160,7 +160,7 @@ registrar(s_area, "A4", 30, modelo=True)
 # ---- A5. Serviços da clínica
 s = novo("Serviços da clínica")
 grade(s, [
-    (F("geral", "15-exame-fisico-cao.jpg"), "Consulta", {"caixa": (0, 0.14, 1, 1), "foco": (0.5, 0.4)}),
+    (F("dia-25-11", "12-filhote-parvovirose-colo-2.jpg"), "Consulta", {"caixa": (0, 0.2, 1, 0.75)}),
     (NOD("foto3-mesa-instrumentais.jpg"), "Cirurgia", {}),
     (F("geral", "01-analisador-hematologico.jpg"), "Exame de sangue", {"foco": (0.5, 0.4)}),
     (F("dia-23-11", "01-rx-lateral-esquerda-14h38.jpg"), "Exame de imagem", {"caixa": (0, 0.2, 1, 0.78)}),
@@ -171,6 +171,8 @@ fonte(s, FONTE)
 notas(s, """
 "Na Mundo Animal, tudo acontece no mesmo prédio: a consulta, a cirurgia, os exames de sangue e de imagem, a vacina e o banho e tosa, além do pet shop."
 Um serviço por foto, uma frase cada. Os casos vão mostrar cada um de perto.
+Consulta: o Felipe no consultório com o filhote de 25/11 no colo (troca pedida pelo Felipe em 29/11; o rosto é dele).
+Se a banca perguntar: é o filhote que deu positivo para parvovirose e foi para o isolamento. Ter pronta a resposta sobre biossegurança (colo sem luva, fora do isolamento) [a confirmar com a Cláudia].
 Exame de imagem: raio-X de 23/11, recortado sem o nome da paciente e da tutora.
 Foto do banho e tosa: da defesa da Yasmin (2025); o ambiente continua igual (Felipe, 24/11).
 Cerca de 60 s.

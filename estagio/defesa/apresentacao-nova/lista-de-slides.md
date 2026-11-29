@@ -27,7 +27,7 @@ Fontes: `parte1-clinica/esboco.md`, `parte1-clinica/atividades-contagem.md` e as
 | A2 | Histórico da clínica | A fachada (foto da Yasmin) e duas marcas: "2005: o Rangel abre um consultório de pequenos animais" e "hoje: deixou as consultas, mas ainda opera" | 1:00 |
 | A3 | Informações do estagiário (modelo) | A ficha do modelo, em duas colunas, sem foto. O site fica `[a confirmar]` | 0:30 |
 | A4 | Área na empresa onde foi realizado o estágio (modelo) | A ficha, com a carga horária e o setor `[a confirmar]`, e os quadros "28/10 a 07/12" e "8h às 18h" | 0:30 |
-| A5 | Serviços da clínica | 6 fotos: consulta, cirurgia, exame de sangue, exame de imagem (raio-X de 23/11 sem nomes), vacina, banho e tosa | 1:00 |
+| A5 | Serviços da clínica | 6 fotos: consulta (você com o filhote de 25/11 no consultório), cirurgia, exame de sangue, exame de imagem (raio-X de 23/11 sem nomes), vacina, banho e tosa | 1:00 |
 | A6 | Infraestrutura | 6 fotos: recepção, consultório, internamento, espera e pesagem, pet shop, sala de cirurgia | 0:50 |
 | A7 | Equipamentos | Raio-X, ultrassom (sem rostos), analisador e microscópio. Embaixo: as autoclaves e a geladeira de vacinas | 1:00 |
 | A8 | Atividades realizadas (modelo) | "Sempre sob supervisão" e 6 quadros sem números: clínica médica (com as eutanásias), cirurgia, diagnóstico, terapias, prevenção e rotina. As contagens ficam nas notas | 1:00 |

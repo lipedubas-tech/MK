@@ -28,7 +28,14 @@ if ($LASTEXITCODE -ne 0) { throw "montar.py falhou" }
 New-Item -ItemType Directory -Force $previas | Out-Null
 Get-ChildItem $previas -Filter "slide-*.png" | Remove-Item
 # Abre sem janela, só para exportar (somente leitura, sem título, sem janela).
-$pres = $app.Presentations.Open($pptx, -1, 0, 0)
+# Logo depois de fechar o arquivo, o PowerPoint às vezes recusa abrir (0x80048240):
+# tenta de novo algumas vezes.
+$pres = $null
+for ($t = 1; $t -le 6 -and -not $pres; $t++) {
+    try { $pres = $app.Presentations.Open($pptx, -1, 0, 0) }
+    catch { Start-Sleep -Seconds 2 }
+}
+if (-not $pres) { throw "o PowerPoint não abriu o arquivo para exportar as prévias" }
 $n = $pres.Slides.Count
 for ($i = 1; $i -le $n; $i++) {
     $arq = Join-Path $previas ("slide-{0:D2}.png" -f $i)
