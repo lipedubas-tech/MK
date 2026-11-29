@@ -13,7 +13,7 @@
 - **Uma prova por slide:** uma foto, um raio-X, um esquema ou um trecho de animação. O resto vai para a fala, nas notas do apresentador.
 - **Slides de reserva para a banca:** montados a partir de `estagio/defesa/simulado-banca/simulado.md`, depois do fim, para abrir só se perguntarem.
 - **Tempo:** no máximo um slide por minuto. Ensaiar para terminar de 1 a 2 minutos antes do limite e marcar quais slides cortar se o tempo apertar.
-- **Leitura:** texto com 20 pt ou mais e bom contraste.
+- **Leitura:** nenhum texto abaixo de 16 pt (regra do slide "Orientações" do modelo do IFC, que também pede título em Arial e texto em Calibri). No corpo, de preferência 20 pt. Bom contraste.
 
 ## O que muda
 
