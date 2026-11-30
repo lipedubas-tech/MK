@@ -53,7 +53,7 @@ Cores e letras são aproximações (ver `../identidade-visual/identidade-visual.
 |---|---|
 | `abertura-recorte.png` | Foto do casal enviada pelo Felipe por WhatsApp em 28/11, **sem fundo** (PNG transparente). O fundo foi tirado no Chrome do Felipe com o modelo de recorte da IMG.LY (`@imgly/background-removal`), sem mandar a foto para fora do computador. Cortada na altura das coxas, que encostam no fim da abertura. Tratada em seguida: a borda perdeu a cor clara do tijolo (o contorno pega a cor do interior e fecha meio pixel), mais nitidez leve, contraste +7% e saturação +6%. A foto veio pelo WhatsApp (768 px); **se a clínica mandar o original como documento, o recorte fica mais nítido**. Para publicar, vale converter para WebP (hoje são 830 KB) |
 | `bf-loja.jpg` | Recorte de `pet-shop.jpg` (arara de roupinhas e expositor de petiscos) para a seção da Black Friday |
-| `equipe-tamiris.jpg`, `equipe-tamiris-rosto.jpg` | Captura do reel do Cartão Fidelidade enviada pelo Felipe em 26/11 (recortada sem a barra do celular e sem a legenda). Desde 28/11 só o rosto aparece, na equipe; `equipe-tamiris.jpg` ficou guardada caso a abertura volte a ser ela |
+| `equipe-tamiris.jpg` | Captura do reel do Cartão Fidelidade enviada pelo Felipe em 26/11 (recortada sem a barra do celular e sem a legenda). Desde 28/11 só o rosto aparece, na equipe; `equipe-tamiris.jpg` ficou guardada caso a abertura volte a ser ela |
 | `fachada.jpg` | Foto enviada pelo Felipe em 26/11 (866 px de largura). Mostra também a placa lateral com os telefones. Se veio do Google Maps, confirmar quem tirou antes de publicar |
 | `recepcao.jpg`, `pet-shop.jpg`, `sala-de-espera.jpg`, `raio-x.jpg`, `centro-cirurgico.jpg`, `banho-e-tosa.jpg` | Fotos cedidas, tiradas da defesa da Yasmin (2025), que dispensou o crédito |
 | `consultorio.jpg`, `laboratorio.jpg` | Fotos do Felipe no estágio (`estagio/fotos/dia-24-11/`, `geral/`) |
@@ -80,7 +80,7 @@ Pedido do Felipe: mostrar à dona, na segunda (30/11), como a Black Friday ficar
 - **Fluidoterapia é o soro:** ficou só "soro" na internação.
 - **Especialistas:** novo item, "vários especialistas cadastrados na clínica", com quimioterapia e ortopedia.
 - **Banho e tosa, rações e medicações:** textos novos ("os melhores shampoos e condicionadores", "todas as linhas de ração", "medicações para todas as situações, em opções que cabem no seu bolso"). Os nomes de marcas saíram.
-- **Equipe:** a Cláudia ficou só como clínica geral, e o Thiago saiu.
+- **Equipe:** a Cláudia ficou só como clínica geral, e o Thiago saiu. Em 28/11, a foto da Tamiris saiu da equipe (ficou a inicial, como os outros).
 - **Horário:** de segunda a sexta, das 8h às 12h e das 13h às 18h; sábado, das 8h às 12h; domingo fechado. Está no contato, na barra do topo, nos horários do agendamento e nos dados para o Google.
 
 ## Antes de publicar: o que a clínica precisa confirmar
