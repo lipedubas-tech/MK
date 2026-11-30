@@ -1,0 +1,27 @@
+<!doctype html>
+<html lang="pt-BR"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>Modelos da defesa de estágio</title>
+<style>html,body,iframe{width:100%;height:100%;margin:0;border:0}body{font:18px system-ui}p{padding:1em}iframe{display:block}</style></head>
+<body><p role="status">Carregando o modelo…</p>
+<script>
+(async function () {
+  const models = {
+    katita: ['Katita em 3D', 'katita-3d/dist/katita-offline.html'],
+    castracao: ['Castração em gata', 'castracao-osh/osh-3d.html'],
+    nodulectomia: ['Nodulectomia', 'estagio/animacao-nodulectomia/dist/nodulectomia.html']
+  };
+  const model = models[location.hash.slice(1)];
+  const status = document.querySelector('[role=status]');
+  if (!Array.isArray(model)) { status.textContent = 'Abra o modelo pelo slide do caso.'; return; }
+  try {
+    const url = 'https://raw.githubusercontent.com/lipedubas-tech/MK/c8cc38b6b5610c21a41ba9b975e84e0ed779b6f4/' + model[1];
+    const response = await fetch(url);
+    if (!response.ok) throw new Error();
+    const frame = document.createElement('iframe');
+    frame.title = document.title = model[0];
+    frame.allowFullscreen = true;
+    frame.sandbox = 'allow-scripts allow-presentation';
+    frame.srcdoc = (await response.text()).replace(/<head>/i, '<head><base href="' + url + '">');
+    document.body.replaceChildren(frame);
+  } catch { status.textContent = 'Falha ao carregar o modelo. Confira a conexão e atualize a página.'; }
+})();
+</script></body></html>
