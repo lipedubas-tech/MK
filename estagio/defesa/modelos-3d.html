@@ -20,7 +20,7 @@
     frame.title = document.title = model[0];
     frame.allowFullscreen = true;
     frame.sandbox = 'allow-scripts allow-presentation';
-    frame.srcdoc = (await response.text()).replace(/<head>/i, '<head><base href="' + url + '">');
+    frame.srcdoc = await response.text();
     document.body.replaceChildren(frame);
   } catch { status.textContent = 'Falha ao carregar o modelo. Confira a conexão e atualize a página.'; }
 })();
