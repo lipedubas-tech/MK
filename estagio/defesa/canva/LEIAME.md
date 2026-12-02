@@ -27,3 +27,14 @@ Exportada do Canva em 02/12, depois das alterações do Felipe. O que mudou em r
 - Os links da Katita e dos modelos 3D dependem de internet no dia: ter o plano B offline aberto (`../plano-b/teste-offline.md`).
 - A colagem do slide 29 mostra muitos rostos: confirmar que todos topam aparecer.
 - A gata da cesariana + castração (30/11) não está na seleção de casos: decisão do Felipe.
+
+## Versão 3 (02/12/2026, [`defesa-canva-v3-2026-12-02.pdf`](defesa-canva-v3-2026-12-02.pdf))
+
+Cópia de trabalho no Canva: **"Defesa — v3 (layout do coelho nos casos)"** (id `DAHcl1wLeiQ`). A v2 continua intacta.
+Feita a pedido do Felipe em 02/12:
+
+- **Slides 5 a 8** (serviços e infraestrutura): as 3 fotos de cada slide ficaram bem maiores (300 × 380), recortadas para centralizar o assunto.
+- **Casos no layout do coelho** (foto ocupando a metade esquerda, de cima a baixo; título, data e texto descritivo à direita; sem frases de efeito): Katita (13), criocirurgia (14), quimioterapia (15 e 16), castração (17), nodulectomia (18), esporotricose (19), fecaloma (20), filhotes (21), parvovirose (22), coelho (23) e cadela de 17 anos (24).
+- Slides com duas fotos: uma em cima e outra embaixo, com a legenda "Em cima: … Embaixo: …" à direita. A esporotricose manteve a montagem das 3 fotos inteira, sobre fundo escuro.
+- **Links preservados** nos títulos: Katita (3D), castração e nodulectomia (modelos 3D).
+- **Katita:** a imagem de baixo deixou de ser o desenho em 3D e passou a ser o raio-X depois da cirurgia (29/10), recortado sem o nome do tutor ([`katita-rx-pos-lateral-recortado.jpg`](katita-rx-pos-lateral-recortado.jpg)). A anotação do apresentador do slide 13 ainda cita "o desenho" e precisa ser atualizada.
