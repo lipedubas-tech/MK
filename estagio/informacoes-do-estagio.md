@@ -96,6 +96,7 @@ Estas são as suas reflexões, com as suas palavras sempre que estavam registrad
 - **O sentido da defesa:** você quer usar a defesa para explorar a sua curiosidade e as suas "megalomanias", pensando primeiro no sentido dela ("metafísica da defesa") antes de fechar o formato. O que mais agradou ao ortopedista e a quem assistiu foi a animação da cirurgia da Katita.
 - **"Ela é minha vida!" (registrado em 24/11):** é uma frase que você escuta muito dos tutores, falando da cachorra ou da gata. Pela sua impressão, quem diz é quase sempre uma mulher idosa ("acho que 100%"). É uma percepção sua, não uma contagem.
 - **Pessoas com um propósito maior (registrado em 26/11):** "Eu conheci muita gente com propósito maior de vida." As meninas do Gatil dos resgatados se esforçam muito pelo bem dos animais. O estágio me fez conhecer pessoas que buscam fazer o bem. (Ideia para lembrar.)
+- **A gata da cesárea de emergência (30/11):** "Me afetou bastante, era uma gata tão linda." Enquanto a Cláudia terminava de costurar a barriga da gata, o Felipe tentava reanimar um dos filhotes: "Fiz o máximo possível pra aquecer e limpar. Fiquei nervoso e ansioso. Mas no final senti ele esfriando e parou de bater o coração e morreu." É a primeira vez no estágio que o Felipe tem a vida de um paciente nas próprias mãos; conversa com a fala do Rangel (o estresse de ter a vida dos animais nas mãos) e com a reflexão sobre o sofrimento desnecessário (19/11).
 
 **Eixos temáticos propostos (nenhum decidido):**
 1. Tornar visível o oculto
@@ -221,6 +222,24 @@ Estes casos estão descritos nos briefings das animações ([`animacao-osh/`](an
   - **Complemento (Felipe, 25/11):** foram retiradas **muitas larvas**. É o **primeiro coelho do estágio**. A Cláudia normalmente nem atende coelhos; atendeu porque o bichinho sofria muito. Outros remédios e prognóstico ainda a confirmar.
   - **Complemento (Felipe, 25/11, questionário da animação):** antes de vir à clínica, a tutora foi a uma agropecuária e lá passaram um **spray prata**, que não alcançou várias feridas com larvas (foi ineficaz; produto a confirmar). Na clínica, a **Cláudia passava álcool e ia tirando** as larvas, e as que ficavam mais acima o **Felipe retirou com luva**, com o dedo. Sem sedação, só contenção física. Tricotomia com máquina. Feridas no **dorso**, na **garupa e base da cauda** e na **região genital e perineal**. A depilação e a limpeza vieram antes do soro; a rifamicina, depois.
   - **Por que a tutora não viu antes (Felipe, 25/11):** o coelho tem pelo longo e denso; por fora, parecia um coelho normal e fofo, e as feridas e as larvas estavam por baixo, no dorso, na garupa e na região genital, cobertas pelo pelo. Para o Felipe, o pelo provavelmente escondeu as feridas, e a tutora só percebeu quando o quadro já estava grave, e também segurou umidade e sujeira perto da pele, sobretudo na região perineal, o que atrai a mosca **[interpretação, a confirmar com a Cláudia]**. Só na clínica, quando a máquina tirou o pelo, apareceu o tamanho real das lesões: pele avermelhada, crostas e muitas larvas. Frase para o slide: "O pelo escondia. A tricotomia mostrou."
+  - **Retorno final (Felipe, 30/11):** "Tive o retorno final do coelho, ele está bem." Foto do mesmo dia (10h50) em [`fotos/dia-30-11/`](fotos/dia-30-11/) (seção 10.13). Tratamento recebido nesses dias e data da alta a confirmar com a Cláudia.
+
+### 30/11/2026 (segunda)
+- **Retorno final do coelho com miíase** (o da emergência de 25/11): "ele está bem". Foto às 10h50 (seção 10.13).
+- **Gata em trabalho de parto que não conseguiu concluir.** O filhote que estava saindo dela já estava todo contaminado com miíase. Foi feita uma cirurgia de emergência para tentar salvá-la. Foto da gata no soro, ainda viva, às 17h22 (seção 10.13).
+  - Já na anestesia, ela teve uma **convulsão e parada respiratória**.
+  - A equipe concluiu "a bariátrica de emergência e castração", nas palavras do Felipe. Observação: provavelmente o Felipe quis dizer **cesariana** (abrir o útero para tirar os filhotes) junto com a castração (OSH) **[a confirmar]**.
+  - A **Cláudia abriu o útero** para tentar salvar **dois filhotes** que ainda estavam lá. Os dois saíram **com o coração batendo**.
+  - Enquanto a Cláudia terminava de costurar a barriga da gata, o **Felipe tentava reanimar um filhote**, e uma moça do banho e tosa, o outro. "Fiz o máximo possível pra aquecer e limpar." O Felipe sentiu o filhote esfriando, o coração parou e ele morreu. O outro também morreu.
+  - A gata **terminou a cirurgia viva, mas não voltou a respirar**, e morreu também.
+  - A confirmar com a Cláudia: há quanto tempo ela estava em trabalho de parto, de onde veio (tutor ou resgate), o protocolo anestésico, a causa provável da convulsão e da parada, o que foi feito na reanimação (da gata e dos filhotes) e quantos filhotes eram ao todo.
+  - Reflexão do Felipe na seção 2.
+
+### 01/12/2026 (terça)
+- Nada de muito relevante (Felipe, 02/12).
+
+### 02/12/2026 (quarta)
+- **Duas castrações:** uma gata e um cachorro. Técnica, quem operou, quem anestesiou e qual foi o papel do Felipe a registrar.
 
 ---
 
@@ -541,6 +560,8 @@ As referências estão ilegíveis na foto.
 - [ ] O resultado do teste FeLV/FIV da foto 24 e de qual paciente era
 - [ ] O protocolo da eutanásia: anestesia profunda e depois cloreto de potássio
 - [ ] Abdominocentese da cadela caramelo (17/11): causa do líquido, tipo de líquido, se foi para análise e nome da paciente; data do óbito; se era macho ou fêmea (as fotos foram nomeadas como "cadela")
+- [ ] Gata da cirurgia de emergência (30/11): se foi cesariana + OSH, tempo de trabalho de parto, protocolo anestésico, causa provável da convulsão e da parada, reanimação, número de filhotes, tutor ou resgate
+- [ ] Coelho com miíase: tratamento nos dias de internamento e data da alta (retorno final em 30/11)
 - [ ] O procedimento sob anestesia das fotos 10 a 14: o diário fala em procedimento odontológico e as legendas falam em lesão na face e material removido
 
 **Organizar:**
@@ -784,6 +805,13 @@ Achados a confirmar com a Cláudia ou o Thiago; as imagens têm nomes no canto (
 | 10 | ![](fotos/dia-25-11/10-coelho-internado-soro-na-orelha.jpg) | O coelho internado, com o soro na orelha (18h45) |
 | 11 | ![](fotos/dia-25-11/11-filhote-parvovirose-colo.jpg) | Filhote com parvovirose no colo, de olhos fechados, no laboratório da clínica (16h31) |
 | 12 | ![](fotos/dia-25-11/12-filhote-parvovirose-colo-2.jpg) | O mesmo filhote, de olhos abertos (azuis), olhando para a câmera (16h32) |
+
+### 10.13 Coelho e gata — 30/11/2026 ([`fotos/dia-30-11/`](fotos/dia-30-11/))
+
+| # | Foto | Legenda |
+|---|---|---|
+| 1 | ![](fotos/dia-30-11/01-coelho-retorno-internamento.jpg) | O coelho da miíase no dia do retorno final (10h50), visto de costas através do vidro da baia: dorso e garupa depilados, já com o pelo voltando, sobre um pano branco. Identificação pela foto, a confirmar |
+| 2 | ![](fotos/dia-30-11/02-gata-prenhe-no-soro-antes-da-cirurgia.jpg) | A gata em trabalho de parto, deitada no internamento, com o soro no membro anterior, a barriga grande e as mamas desenvolvidas (17h22). Ainda acordada, de olhos abertos. Foi a última foto dela |
 
 ---
 

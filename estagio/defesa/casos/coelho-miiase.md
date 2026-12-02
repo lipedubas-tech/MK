@@ -57,3 +57,7 @@ Três coisas que nenhum outro caso tem:
 As perguntas para a Cláudia estão em `perguntas/perguntas-por-pessoa.md`. Os cuidados com as fotos estão em `privacidade/checklist-fotos.md`.
 
 **Animação:** o projeto da animação 3D deste caso está em `estagio/animacao-miiase-coelho/` (briefing de 25/11, ainda sem a animação).
+
+## Desfecho (Felipe, 30/11)
+
+"Tive o retorno final do coelho, ele está bem." Foto do retorno (10h50) em `estagio/fotos/dia-30-11/`. Isso responde em parte à pergunta 5 da banca ("Como ele ficou?"): ele se recuperou. O tratamento nos dias de internamento e a data da alta ficam **a confirmar** com a Cláudia.
