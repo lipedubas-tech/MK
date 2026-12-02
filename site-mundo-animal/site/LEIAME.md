@@ -104,3 +104,12 @@ Pedido do Felipe: mostrar à dona, na segunda (30/11), como a Black Friday ficar
 ## Para publicar (quando a clínica aprovar)
 
 O site é estático (HTML, CSS e JS, sem servidor). Dá para publicar de graça no GitHub Pages, Netlify ou Cloudflare Pages, com um domínio como `mundoanimalsombrio.com.br` (registro no Registro.br, cerca de R$ 40 por ano).
+
+### GitHub Pages (preparado em 29/11)
+
+O workflow `.github/workflows/site-mundo-animal.yml` publica esta pasta (só `index.html`, `css/`, `js/` e `img/`; as prévias e este LEIAME ficam de fora) toda vez que ela muda no branch principal, ou à mão pela aba **Actions > Publicar site Mundo Animal > Run workflow**.
+
+- **Ligar uma vez:** no GitHub, **Settings > Pages > Build and deployment > Source: GitHub Actions**.
+- **Endereço:** `https://lipedubas-tech.github.io/MK/` (aparece também no resultado do workflow).
+- **O link é público**, mesmo com o repositório privado (e Pages em repositório privado só funciona em plano pago). Enquanto a clínica não confirmar os itens acima, quem tiver o link vê as fotos e os nomes.
+- **As marcações amarelas aparecem** enquanto o `index.html` tiver `class="revisao"`; para a versão limpa, siga o passo de "Itens a confirmar".

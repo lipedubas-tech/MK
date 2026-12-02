@@ -1,0 +1,45 @@
+# Publica o site da Mundo Animal (site-mundo-animal/site/) no GitHub Pages.
+# Roda quando o site muda no branch principal, ou à mão (aba Actions > Run workflow).
+# Antes da primeira vez: Settings > Pages > Source = "GitHub Actions".
+name: Publicar site Mundo Animal
+
+on:
+  push:
+    branches: [claude/cirurgia-katita-rbgcmx]
+    paths:
+      - "site-mundo-animal/site/**"
+      - ".github/workflows/site-mundo-animal.yml"
+  workflow_dispatch:
+
+permissions:
+  contents: read
+  pages: write
+  id-token: write
+
+concurrency:
+  group: pages
+  cancel-in-progress: true
+
+jobs:
+  publicar:
+    runs-on: ubuntu-latest
+    environment:
+      name: github-pages
+      url: ${{ steps.deploy.outputs.page_url }}
+    steps:
+      - uses: actions/checkout@v4
+
+      # Só o que o navegador precisa: tira as prévias e o LEIAME.
+      - name: Montar a pasta publicada
+        run: |
+          mkdir _site
+          cp -r site-mundo-animal/site/index.html site-mundo-animal/site/css \
+                site-mundo-animal/site/js site-mundo-animal/site/img _site/
+          touch _site/.nojekyll
+
+      - uses: actions/configure-pages@v5
+      - uses: actions/upload-pages-artifact@v3
+        with:
+          path: _site
+      - id: deploy
+        uses: actions/deploy-pages@v4
