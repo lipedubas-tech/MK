@@ -10,7 +10,7 @@ enviadas em 02/12/2026 junto com o relato da segunda-feira.
 
 Relato do Felipe sobre a gata: estava em trabalho de parto e não conseguiu concluir; o filhote
 que estava saindo já estava contaminado com miíase. Na anestesia, teve convulsão e parada
-respiratória. A Cláudia fez a cirurgia de emergência, com a castração, e abriu o útero: dois filhotes
+respiratória. A Cláudia fez a cesariana de emergência com a castração (OSH), abrindo o útero: dois filhotes
 saíram com o coração batendo, mas morreram apesar da reanimação. A gata terminou a cirurgia viva,
 mas não voltou a respirar, e morreu. Detalhes no diário (`informacoes-do-estagio.md`, 30/11).
 

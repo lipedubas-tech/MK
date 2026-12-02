@@ -228,7 +228,7 @@ Estes casos estão descritos nos briefings das animações ([`animacao-osh/`](an
 - **Retorno final do coelho com miíase** (o da emergência de 25/11): "ele está bem". Foto às 10h50 (seção 10.13).
 - **Gata em trabalho de parto que não conseguiu concluir.** O filhote que estava saindo dela já estava todo contaminado com miíase. Foi feita uma cirurgia de emergência para tentar salvá-la. Foto da gata no soro, ainda viva, às 17h22 (seção 10.13).
   - Já na anestesia, ela teve uma **convulsão e parada respiratória**.
-  - A equipe concluiu "a bariátrica de emergência e castração", nas palavras do Felipe. Observação: provavelmente o Felipe quis dizer **cesariana** (abrir o útero para tirar os filhotes) junto com a castração (OSH) **[a confirmar]**.
+  - A equipe concluiu a **cesariana de emergência e a castração** (OSH). (No primeiro relato, o Felipe escreveu "bariátrica"; corrigido por ele em 02/12: "confundi".)
   - A **Cláudia abriu o útero** para tentar salvar **dois filhotes** que ainda estavam lá. Os dois saíram **com o coração batendo**.
   - Enquanto a Cláudia terminava de costurar a barriga da gata, o **Felipe tentava reanimar um filhote**, e uma moça do banho e tosa, o outro. "Fiz o máximo possível pra aquecer e limpar." O Felipe sentiu o filhote esfriando, o coração parou e ele morreu. O outro também morreu.
   - A gata **terminou a cirurgia viva, mas não voltou a respirar**, e morreu também.
@@ -560,7 +560,7 @@ As referências estão ilegíveis na foto.
 - [ ] O resultado do teste FeLV/FIV da foto 24 e de qual paciente era
 - [ ] O protocolo da eutanásia: anestesia profunda e depois cloreto de potássio
 - [ ] Abdominocentese da cadela caramelo (17/11): causa do líquido, tipo de líquido, se foi para análise e nome da paciente; data do óbito; se era macho ou fêmea (as fotos foram nomeadas como "cadela")
-- [ ] Gata da cirurgia de emergência (30/11): se foi cesariana + OSH, tempo de trabalho de parto, protocolo anestésico, causa provável da convulsão e da parada, reanimação, número de filhotes, tutor ou resgate
+- [ ] Gata da cesariana + castração de emergência (30/11): tempo de trabalho de parto, protocolo anestésico, causa provável da convulsão e da parada, reanimação, número de filhotes, tutor ou resgate
 - [ ] Coelho com miíase: tratamento nos dias de internamento e data da alta (retorno final em 30/11)
 - [ ] O procedimento sob anestesia das fotos 10 a 14: o diário fala em procedimento odontológico e as legendas falam em lesão na face e material removido
 
