@@ -2,8 +2,8 @@
 
 Uso:  python3 estagio/defesa/homenagem-gatito/gerar_slide.py
 
-Gera homenagem-gatito.pptx nesta pasta, sobre o modelo do IFC, com duas
-variantes (A: homenagem simples; B: ligada a Odisseu e Argos). Não toca na
+Gera homenagem-gatito.pptx nesta pasta, sobre o modelo do IFC: um slide só
+com as fotos dele. O texto da homenagem o Felipe escreve depois. Não toca na
 apresentação de estagio/apresentacao/. As funções de desenho são uma cópia das
 de estagio/defesa/prototipo/gerar_prototipo.py.
 """
@@ -201,61 +201,23 @@ def novo(t, tam=30):
     return s
 
 
-# ---- A. Homenagem: três momentos, do vidro ao colo
-s = novo("Foi um gato de rua que me ensinou a gostar de gatos.", tam=28)
-y, h = 1.75, 3.85
-w = (CW - 2 * 0.25) / 3
+# ---- Slide só com as fotos do Gatito (o Felipe monta a homenagem depois)
+s = novo("Gatito", tam=30)
 fotos = [
-    (G("01-internado-acesso-venoso-1.jpg"), (0.5, 0.35), "29/10 · internado",
-     "Eu punha a mão por baixo do vidro, e ele vinha se esfregar."),
-    (G("04-gatil-04-11-story.jpg"), (0.5, 0.45), "04/11 · no gatil",
-     "Ele me reconheceu e veio direto aos meus pés."),
-    (G("07-gatil-no-colo-3.jpg"), (0.5, 0.5), "no gatil",
-     "Fui visitá-lo umas três vezes."),
+    ("01-internado-acesso-venoso-1.jpg", (0.5, 0.35)),
+    ("02-internado-acesso-venoso-2.jpg", (0.5, 0.35)),
+    ("04-gatil-04-11-story.jpg", (0.5, 0.45)),
+    ("05-gatil-no-colo-1.jpg", (0.4, 0.5)),
+    ("06-gatil-no-colo-2.jpg", (0.4, 0.5)),
+    ("07-gatil-no-colo-3.jpg", (0.4, 0.5)),
 ]
-for i, (src, foco, quando, frase) in enumerate(fotos):
-    x = L + i * (w + 0.25)
-    foto(s, src, x, y, w, h, foco=foco, alt=frase)
-    texto(s, x, y + h + 0.12, w, 0.32, [[(quando, {"negrito": True, "cor": AZUL})]], tam=14)
-    texto(s, x, y + h + 0.44, w, 0.7, [frase], tam=14, cor=TEXTO)
-caixa(s, L, 6.62, CW, 0.62, VERDE_CLARO)
-texto(s, L + 0.25, 6.62, CW - 0.5, 0.62, [[
-    ("Gatito", {"negrito": True, "cor": VERDE}),
-    ("  ·  29/10 – 03/12/2026  ·  ", {"cor": CINZA}),
-    ("Ele era muito carinhoso.", {"italico": True}),
-]], tam=18, ancora=MSO_ANCHOR.MIDDLE, depois=0)
-notas(s, """
-[Homenagem. Fala curta, cerca de 30 s. Sugestão: no fim, antes do agradecimento.]
-"Eu cheguei ao estágio sem nunca ter tido gato. No segundo dia, havia um gato de rua branco internado, que ainda não tinha nome. Eu punha a mão por baixo do vidro da baia, e ele vinha se esfregar.
-Ele teve alta e voltou para o gatil. Na primeira vez que fui visitá-lo, ele me reconheceu e veio até os meus pés. Eu o chamava de Gatito.
-No dia 3 de dezembro ele voltou à clínica com parada cardíaca e não resistiu. Ele era muito carinhoso."
-Fotos 05 a 08 do gatil mostram o rosto do Felipe; a 07 foi a escolhida. Não há outra pessoa nas fotos deste slide.
-""")
-
-# ---- B. Variante ligada a Odisseu e Argos (fechamento)
-s = novo("Argos reconheceu Odisseu. O Gatito me reconheceu.", tam=28)
-wA = 5.7
-y, h = 1.85, 5.7 * 0.75
-foto(s, os.path.join(ESTAGIO, "defesa", "odisseu-argos", "flaxman-ulisses-e-seu-cao.jpg"),
-     L, y, wA, h, alt="John Flaxman, Ulisses e seu cão")
-xG = L + wA + 0.3
-foto(s, G("04-gatil-04-11-story.jpg"), xG, y, R - xG, h, foco=(0.5, 0.42),
-     alt="O Gatito encosta a cabeça na mão do Felipe, no gatil, 04/11")
-legenda(s, L, y + h + 0.08, wA,
-        "John Flaxman, Ulisses e seu cão (Odisseia, canto XVII). Domínio público.", tam=12)
-legenda(s, xG, y + h + 0.08, R - xG, "Gatito, no gatil, 04/11/2026", tam=12)
-caixa(s, L, 6.62, CW, 0.55, VERDE_CLARO)
-texto(s, L + 0.25, 6.62, CW - 0.5, 0.55, [[
-    ("Gatito", {"negrito": True, "cor": VERDE}),
-    ("  ·  29/10 – 03/12/2026  ·  ", {"cor": CINZA}),
-    ("Ele era muito carinhoso.", {"italico": True}),
-]], tam=17, ancora=MSO_ANCHOR.MIDDLE, depois=0)
-notas(s, """
-[Variante para o fechamento, se o slide de Odisseu e Argos entrar na abertura: a defesa começa e termina com um animal que reconhece alguém.]
-"Comecei com Argos, o cão que reconheceu Odisseu depois de vinte anos. Termino com o Gatito, um gato de rua branco que estava internado no segundo dia do meu estágio. Eu nunca tinha tido gato. Punha a mão por baixo do vidro da baia, e ele vinha se esfregar. Depois da alta, fui visitá-lo no gatil, e ele me reconheceu.
-No dia 3 de dezembro ele voltou com parada cardíaca e não resistiu. Ele era muito carinhoso."
-Cerca de 40 s.
-""")
+cols, gap = 3, 0.2
+w = (CW - (cols - 1) * gap) / cols
+h = (7.25 - 1.75 - gap) / 2
+for k, (nome, foco) in enumerate(fotos):
+    x = L + (k % cols) * (w + gap)
+    y = 1.75 + (k // cols) * (h + gap)
+    foto(s, G(nome), x, y, w, h, foco=foco, alt="Gatito")
 
 for sl in orig + [base]:
     apagar(prs, sl)
