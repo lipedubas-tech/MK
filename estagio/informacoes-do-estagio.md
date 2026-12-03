@@ -97,6 +97,7 @@ Estas são as suas reflexões, com as suas palavras sempre que estavam registrad
 - **"Ela é minha vida!" (registrado em 24/11):** é uma frase que você escuta muito dos tutores, falando da cachorra ou da gata. Pela sua impressão, quem diz é quase sempre uma mulher idosa ("acho que 100%"). É uma percepção sua, não uma contagem.
 - **Pessoas com um propósito maior (registrado em 26/11):** "Eu conheci muita gente com propósito maior de vida." As meninas do Gatil dos resgatados se esforçam muito pelo bem dos animais. O estágio me fez conhecer pessoas que buscam fazer o bem. (Ideia para lembrar.)
 - **A gata da cesárea de emergência (30/11):** "Me afetou bastante, era uma gata tão linda." Enquanto a Cláudia terminava de costurar a barriga da gata, o Felipe tentava reanimar um dos filhotes: "Fiz o máximo possível pra aquecer e limpar. Fiquei nervoso e ansioso. Mas no final senti ele esfriando e parou de bater o coração e morreu." É a primeira vez no estágio que o Felipe tem a vida de um paciente nas próprias mãos; conversa com a fala do Rangel (o estresse de ter a vida dos animais nas mãos) e com a reflexão sobre o sofrimento desnecessário (19/11).
+- **O Gatito (03/12):** o gato de rua branco do dia 02, a quem o Felipe chamava de "Gatito". Foi o gato com quem ele começou a gostar de gatos. "Eu botava a mão debaixo da baia dele e ele ia se esfregar, e quando eu fui no gatil a primeira vez ele me reconheceu e foi nos meus pés." Ele teve alta e "estava muito bem". O Felipe foi visitá-lo no gatil umas três vezes. Em 03/12 voltou com parada cardíaca e morreu. "Ele era muito carinhoso." Fotos e vídeo na seção 10.14. Homenagem em `defesa/homenagem-gatito.md`.
 
 **Eixos temáticos propostos (nenhum decidido):**
 1. Tornar visível o oculto
@@ -240,6 +241,12 @@ Estes casos estão descritos nos briefings das animações ([`animacao-osh/`](an
 
 ### 02/12/2026 (quarta)
 - **Duas castrações:** uma gata e um cachorro. Técnica, quem operou, quem anestesiou e qual foi o papel do Felipe a registrar.
+
+### 03/12/2026 (quinta)
+- **Morte do Gatito**, o gato de rua branco internado no dia 02 (29/10). Depois do internamento, ele tinha tido alta e voltado para o Gatil dos resgatados, e "estava muito bem". O Felipe foi visitá-lo lá umas três vezes. Na primeira, ele o reconheceu e foi direto aos pés dele.
+  - Em 03/12 ele **voltou com parada cardíaca**, com acesso venoso, e **morreu** no mesmo dia. Foto dele deitado na manta, com o soro, nesse dia (seção 10.14).
+  - A confirmar com a Cláudia: por que ele voltou (o que aconteceu no gatil), o que foi feito, a causa provável da parada e se houve diagnóstico (o teste de FeLV não tinha sido feito no internamento de 29/10).
+  - Reflexão do Felipe na seção 2.
 
 ---
 
@@ -562,6 +569,7 @@ As referências estão ilegíveis na foto.
 - [ ] Abdominocentese da cadela caramelo (17/11): causa do líquido, tipo de líquido, se foi para análise e nome da paciente; data do óbito; se era macho ou fêmea (as fotos foram nomeadas como "cadela")
 - [ ] Gata da cesariana + castração de emergência (30/11): tempo de trabalho de parto, protocolo anestésico, causa provável da convulsão e da parada, reanimação, número de filhotes, tutor ou resgate
 - [ ] Coelho com miíase: tratamento nos dias de internamento e data da alta (retorno final em 30/11)
+- [ ] Gatito (gato de rua do dia 02): data da alta, motivo da volta em 03/12, conduta, causa provável da parada cardíaca, resultado de FeLV/FIV se foi feito; datas das fotos do internamento e do gatil (à Cláudia ou ao gatil)
 - [ ] O procedimento sob anestesia das fotos 10 a 14: o diário fala em procedimento odontológico e as legendas falam em lesão na face e material removido
 
 **Organizar:**
@@ -812,6 +820,21 @@ Achados a confirmar com a Cláudia ou o Thiago; as imagens têm nomes no canto (
 |---|---|---|
 | 1 | ![](fotos/dia-30-11/01-coelho-retorno-internamento.jpg) | O coelho da miíase no dia do retorno final (10h50), visto de costas através do vidro da baia: dorso e garupa depilados, já com o pelo voltando, sobre um pano branco. Identificação pela foto, a confirmar |
 | 2 | ![](fotos/dia-30-11/02-gata-prenhe-no-soro-antes-da-cirurgia.jpg) | A gata em trabalho de parto, deitada no internamento, com o soro no membro anterior, a barriga grande e as mamas desenvolvidas (17h22). Ainda acordada, de olhos abertos. Foi a última foto dela |
+
+### 10.14 Gatito, o gato de rua do dia 02 — 29/10 a 03/12/2026 ([`fotos/gatito/`](fotos/gatito/))
+
+| # | Foto | Legenda |
+|---|---|---|
+| 1 | ![](fotos/gatito/01-internado-acesso-venoso-1.jpg) | O Gatito na baia do internamento, com o acesso venoso no membro anterior (data a confirmar) |
+| 2 | ![](fotos/gatito/02-internado-acesso-venoso-2.jpg) | A mesma cena, de frente; no vidro, o reflexo do celular do Felipe |
+| 3 | [vídeo](fotos/gatito/03-video-mao-sob-o-vidro.mp4) | Story do Felipe: a mão por baixo do vidro e o Gatito vindo se esfregar. "Ele não tem nome ainda. Ele era de rua e é muito manso." |
+| 4 | ![](fotos/gatito/04-gatil-04-11-story.jpg) | No gatil, 04/11: o Gatito encosta a cabeça na mão do Felipe, de olhos fechados |
+| 5 | ![](fotos/gatito/05-gatil-no-colo-1.jpg) | No colo do Felipe, no gatil (rosto do Felipe) |
+| 6 | ![](fotos/gatito/06-gatil-no-colo-2.jpg) | No colo do Felipe, outro ângulo |
+| 7 | ![](fotos/gatito/07-gatil-no-colo-3.jpg) | Deitado no colo, com a mão do Felipe nas costas |
+| 8 | ![](fotos/gatito/08-gatil-no-colo-4.jpg) | Bem perto da câmera; à direita, parte do rosto de uma moça |
+| 9 | ![](fotos/gatito/09-ultimo-dia-03-12-1.jpg) | 03/12: deitado na manta, com a pata sobre o focinho e o soro |
+| 10 | ![](fotos/gatito/10-ultimo-dia-03-12-2.jpg) | 03/12: a mesma cena. Foi a última foto dele |
 
 ---
 
