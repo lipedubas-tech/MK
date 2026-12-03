@@ -211,13 +211,25 @@ fotos = [
     ("06-gatil-no-colo-2.jpg", (0.4, 0.5)),
     ("07-gatil-no-colo-3.jpg", (0.4, 0.5)),
 ]
-cols, gap = 3, 0.2
-w = (CW - (cols - 1) * gap) / cols
-h = (7.25 - 1.75 - gap) / 2
+gap, topo, fundo = 0.2, 1.75, 7.25
+wd = 3.1                                  # coluna da direita: vídeo e última foto
+xd = R - wd
+cols = 3
+w = (xd - gap - L - (cols - 1) * gap) / cols
+h = (fundo - topo - gap) / 2
 for k, (nome, foco) in enumerate(fotos):
     x = L + (k % cols) * (w + gap)
-    y = 1.75 + (k // cols) * (h + gap)
+    y = topo + (k // cols) * (h + gap)
     foto(s, G(nome), x, y, w, h, foco=foco, alt="Gatito")
+
+# o vídeo (recortado na parte do gato; o original com o texto do story está em fotos/gatito/)
+hv = wd * 402 / 720
+s.shapes.add_movie(os.path.join(AQUI, "video-gatito-recorte.mp4"), Inches(xd), Inches(topo),
+                   Inches(wd), Inches(hv), poster_frame_image=os.path.join(AQUI, "video-gatito-capa.jpg"),
+                   mime_type="video/mp4")
+# a última foto, de 03/12
+yu = topo + hv + gap
+foto(s, G("10-ultimo-dia-03-12-2.jpg"), xd, yu, wd, fundo - yu, foco=(0.5, 0.45), alt="Gatito, 03/12")
 
 for sl in orig + [base]:
     apagar(prs, sl)
