@@ -20,5 +20,6 @@ castramos hoje." As fotos chegaram sem metadados (sem hora nem modelo do celular
   cicatriz" é a observação do Felipe.
 - Dos gatos: sexo de cada um (castração de macho ou OSH em fêmea), técnica, quem operou, quem
   anestesiou e o papel do Felipe.
+  **Informado pelo Felipe em 04/12: os dois eram machos, e a Cláudia operou.**
 
 Nenhuma pessoa aparece nas fotos, só o reflexo do Felipe no vidro das fotos 01 a 03.
