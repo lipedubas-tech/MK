@@ -1,0 +1,23 @@
+# 04/12/2026 (sexta): a cadela da nodulectomia e os dois gatos castrados
+
+Fotos tiradas pelo Felipe no internamento da clínica, enviadas em 04/12/2026 com o relato:
+"Essa é a cadela da nodulectomia, está bem, já está crescendo pelo na cicatriz; e os dois gatos
+castramos hoje." As fotos chegaram sem metadados (sem hora nem modelo do celular).
+
+| Arquivo | Conteúdo |
+|---|---|
+| `01-cadela-nodulectomia-roupa-cirurgica-1.jpg` | Cadela preta, de focinho grisalho, em pé na baia, vista de lado através do vidro, com uma roupa cirúrgica branca cobrindo o tórax e o abdômen. A cabeça saiu tremida. No vidro, o reflexo do Felipe segurando o celular |
+| `02-cadela-nodulectomia-roupa-cirurgica-2.jpg` | A mesma cadela, de perfil, de boca aberta e língua para fora. A roupa cirúrgica tem uma mancha amarelada na lateral do tórax |
+| `03-cadela-nodulectomia-roupa-cirurgica-3.jpg` | A mesma cadela, mais de perto (foto vertical): cabeça, pescoço e roupa cirúrgica. Reflexos fortes no vidro |
+| `04-gato-castrado-manta-azul.jpg` | Gato branco com manchas cinza-amarronzadas (no flanco e no rosto), dormindo de lado sobre uma manta azul. Acesso venoso com esparadrapo no membro anterior |
+| `05-gato-castrado-manta-cinza.jpg` | Gato branco e cinza-claro, com listras tigradas nos membros e no rosto, dormindo de lado sobre mantas cinza. Acesso venoso com esparadrapo e tampa amarela no membro anterior |
+
+**A confirmar:**
+- Qual nodulectomia é esta. Pela descrição do diário, a cadela preta idosa de 17/11 (nódulo na axila)
+  combina com as fotos, mas a de 24/11 ainda não tem animal registrado. Perguntar ao Felipe.
+- A cicatriz não aparece nas fotos: fica por baixo da roupa cirúrgica. "Já está crescendo pelo na
+  cicatriz" é a observação do Felipe.
+- Dos gatos: sexo de cada um (castração de macho ou OSH em fêmea), técnica, quem operou, quem
+  anestesiou e o papel do Felipe.
+
+Nenhuma pessoa aparece nas fotos, só o reflexo do Felipe no vidro das fotos 01 a 03.
