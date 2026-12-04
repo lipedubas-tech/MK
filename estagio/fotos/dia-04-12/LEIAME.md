@@ -11,6 +11,8 @@ castramos hoje." As fotos chegaram sem metadados (sem hora nem modelo do celular
 | `03-cadela-nodulectomia-roupa-cirurgica-3.jpg` | A mesma cadela, mais de perto (foto vertical): cabeça, pescoço e roupa cirúrgica. Reflexos fortes no vidro |
 | `04-gato-castrado-manta-azul.jpg` | Gato branco com manchas cinza-amarronzadas (no flanco e no rosto), dormindo de lado sobre uma manta azul. Acesso venoso com esparadrapo no membro anterior |
 | `05-gato-castrado-manta-cinza.jpg` | Gato branco e cinza-claro, com listras tigradas nos membros e no rosto, dormindo de lado sobre mantas cinza. Acesso venoso com esparadrapo e tampa amarela no membro anterior |
+| `06-cadela-nodulectomia-cicatriz-1.jpg` | Enviada depois. A mão do Felipe levanta a roupa cirúrgica da cadela e mostra a pele da região da cirurgia (axila/lateral do tórax): pelo preto curto crescendo, a linha fina da cicatriz com algumas crostinhas e, logo abaixo, uma área rosada de pele ainda sem pelo |
+| `07-cadela-nodulectomia-cicatriz-2.jpg` | A mesma cena, um pouco mais de perto |
 
 **A confirmar:**
 - Qual nodulectomia é esta. Pela descrição do diário, a cadela preta idosa de 17/11 (nódulo na axila)
@@ -18,6 +20,7 @@ castramos hoje." As fotos chegaram sem metadados (sem hora nem modelo do celular
   **Confirmado pelo Felipe em 04/12: é a cadela de 17/11, a do nódulo na axila.**
 - A cicatriz não aparece nas fotos: fica por baixo da roupa cirúrgica. "Já está crescendo pelo na
   cicatriz" é a observação do Felipe.
+  **Atualização (04/12):** a cicatriz aparece nas fotos 06 e 07, que o Felipe mandou depois. Se a área rosada é normal na cicatrização, a confirmar com a Cláudia.
 - Dos gatos: sexo de cada um (castração de macho ou OSH em fêmea), técnica, quem operou, quem
   anestesiou e o papel do Felipe.
   **Informado pelo Felipe em 04/12: os dois eram machos, e a Cláudia operou.**

@@ -855,6 +855,8 @@ Achados a confirmar com a Cláudia ou o Thiago; as imagens têm nomes no canto (
 | 3 | ![](fotos/dia-04-12/03-cadela-nodulectomia-roupa-cirurgica-3.jpg) | A mesma cadela, mais de perto |
 | 4 | ![](fotos/dia-04-12/04-gato-castrado-manta-azul.jpg) | Um dos gatos castrados no dia, dormindo na manta azul, com acesso venoso no membro anterior |
 | 5 | ![](fotos/dia-04-12/05-gato-castrado-manta-cinza.jpg) | O outro gato castrado, dormindo nas mantas cinza, com acesso venoso de tampa amarela |
+| 6 | ![](fotos/dia-04-12/06-cadela-nodulectomia-cicatriz-1.jpg) | A cicatriz da nodulectomia, com a roupa cirúrgica levantada: pelo curto crescendo, a linha da cicatriz com crostinhas e uma área rosada logo abaixo (avaliação da cicatrização a confirmar com a Cláudia) |
+| 7 | ![](fotos/dia-04-12/07-cadela-nodulectomia-cicatriz-2.jpg) | A mesma cicatriz, um pouco mais de perto |
 
 ---
 
