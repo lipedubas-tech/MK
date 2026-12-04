@@ -182,6 +182,7 @@ Estas são as suas reflexões, com as suas palavras sempre que estavam registrad
 Estes casos estão descritos nos briefings das animações ([`animacao-osh/`](animacao-osh/) e [`animacao-nodulectomia/`](animacao-nodulectomia/)).
 - **Castração (OSH) de uma gata colorpoint:** incisão na linha média, retirada de ovários e útero e sutura em três planos. Havia fetos mumificados no útero.
 - **Nodulectomia em uma cadela preta idosa:** nódulo na região da axila, retirado inteiro junto com a pele por cima; sutura contínua de náilon.
+  - **Retorno em 04/12:** está bem, com o pelo já crescendo na cicatriz (confirmado pelo Felipe em 04/12; fotos na seção 10.15).
 - **Abdominocentese terapêutica em uma cadela caramelo:** abdômen muito distendido; drenados cerca de 3 L de líquido avermelhado. Causa a confirmar com a Cláudia ou o Thiago. Fotos e nota em [`fotos/abdominocentese-cao/`](fotos/abdominocentese-cao/).
   - **Desfecho:** o animal morreu depois (registrado em 23/11/2026; data do óbito e sexo a confirmar).
 
@@ -250,6 +251,7 @@ Estes casos estão descritos nos briefings das animações ([`animacao-osh/`](an
 
 ### 04/12/2026 (sexta)
 - **Retorno da cadela da nodulectomia:** "está bem, já está crescendo pelo na cicatriz". Ela estava no internamento com uma roupa cirúrgica branca. Qual das nodulectomias é (provavelmente a da cadela preta idosa de 17/11, na axila) a confirmar. Fotos na seção 10.15.
+  - **É a cadela de 17/11, a do nódulo na axila** (confirmado pelo Felipe em 04/12).
 - **Castração de dois gatos.** Os dois ficaram dormindo no internamento depois da cirurgia, com acesso venoso (seção 10.15). Sexo de cada um, técnica, quem operou, quem anestesiou e o papel do Felipe a registrar.
 - **Medicações subcutâneas:** "A Cláudia tava de bom humor e me deixou dar umas medicações subcutâneas em animais anestesiados." Quais medicamentos, em quais animais (se nos gatos castrados) e para quê, a confirmar com a Cláudia.
 
@@ -575,7 +577,7 @@ As referências estão ilegíveis na foto.
 - [ ] Gata da cesariana + castração de emergência (30/11): tempo de trabalho de parto, protocolo anestésico, causa provável da convulsão e da parada, reanimação, número de filhotes, tutor ou resgate
 - [ ] Coelho com miíase: tratamento nos dias de internamento e data da alta (retorno final em 30/11)
 - [ ] Gatito (gato de rua do dia 02): data da alta, motivo da volta em 03/12, conduta, causa provável da parada cardíaca, resultado de FeLV/FIV se foi feito; datas das fotos do internamento e do gatil (à Cláudia ou ao gatil)
-- [ ] Cadela da nodulectomia que voltou em 04/12: se é a de 17/11 (axila) ou a de 24/11
+- [x] Cadela da nodulectomia que voltou em 04/12: se é a de 17/11 (axila) ou a de 24/11 (é a de 17/11, confirmado em 04/12)
 - [ ] Dois gatos castrados em 04/12: sexo, técnica, quem operou e anestesiou, papel do Felipe
 - [ ] O procedimento sob anestesia das fotos 10 a 14: o diário fala em procedimento odontológico e as legendas falam em lesão na face e material removido
 
@@ -847,7 +849,7 @@ Achados a confirmar com a Cláudia ou o Thiago; as imagens têm nomes no canto (
 
 | # | Foto | Legenda |
 |---|---|---|
-| 1 | ![](fotos/dia-04-12/01-cadela-nodulectomia-roupa-cirurgica-1.jpg) | A cadela da nodulectomia no internamento, com a roupa cirúrgica branca (cabeça tremida). Qual nodulectomia, a confirmar |
+| 1 | ![](fotos/dia-04-12/01-cadela-nodulectomia-roupa-cirurgica-1.jpg) | A cadela da nodulectomia no internamento, com a roupa cirúrgica branca (cabeça tremida). É a cadela preta idosa da nodulectomia na axila de 17/11 |
 | 2 | ![](fotos/dia-04-12/02-cadela-nodulectomia-roupa-cirurgica-2.jpg) | A mesma cadela, de perfil e de boca aberta. "Está bem, já está crescendo pelo na cicatriz" |
 | 3 | ![](fotos/dia-04-12/03-cadela-nodulectomia-roupa-cirurgica-3.jpg) | A mesma cadela, mais de perto |
 | 4 | ![](fotos/dia-04-12/04-gato-castrado-manta-azul.jpg) | Um dos gatos castrados no dia, dormindo na manta azul, com acesso venoso no membro anterior |

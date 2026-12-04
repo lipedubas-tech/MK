@@ -15,6 +15,7 @@ castramos hoje." As fotos chegaram sem metadados (sem hora nem modelo do celular
 **A confirmar:**
 - Qual nodulectomia é esta. Pela descrição do diário, a cadela preta idosa de 17/11 (nódulo na axila)
   combina com as fotos, mas a de 24/11 ainda não tem animal registrado. Perguntar ao Felipe.
+  **Confirmado pelo Felipe em 04/12: é a cadela de 17/11, a do nódulo na axila.**
 - A cicatriz não aparece nas fotos: fica por baixo da roupa cirúrgica. "Já está crescendo pelo na
   cicatriz" é a observação do Felipe.
 - Dos gatos: sexo de cada um (castração de macho ou OSH em fêmea), técnica, quem operou, quem
