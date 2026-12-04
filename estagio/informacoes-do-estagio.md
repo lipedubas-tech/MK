@@ -251,6 +251,7 @@ Estes casos estão descritos nos briefings das animações ([`animacao-osh/`](an
 ### 04/12/2026 (sexta)
 - **Retorno da cadela da nodulectomia:** "está bem, já está crescendo pelo na cicatriz". Ela estava no internamento com uma roupa cirúrgica branca. Qual das nodulectomias é (provavelmente a da cadela preta idosa de 17/11, na axila) a confirmar. Fotos na seção 10.15.
 - **Castração de dois gatos.** Os dois ficaram dormindo no internamento depois da cirurgia, com acesso venoso (seção 10.15). Sexo de cada um, técnica, quem operou, quem anestesiou e o papel do Felipe a registrar.
+- **Medicações subcutâneas:** "A Cláudia tava de bom humor e me deixou dar umas medicações subcutâneas em animais anestesiados." Quais medicamentos, em quais animais (se nos gatos castrados) e para quê, a confirmar com a Cláudia.
 
 ---
 
