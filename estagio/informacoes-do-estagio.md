@@ -248,6 +248,10 @@ Estes casos estão descritos nos briefings das animações ([`animacao-osh/`](an
   - A confirmar com a Cláudia: por que ele voltou (o que aconteceu no gatil), o que foi feito, a causa provável da parada e se houve diagnóstico (o teste de FeLV não tinha sido feito no internamento de 29/10).
   - Reflexão do Felipe na seção 2.
 
+### 04/12/2026 (sexta)
+- **Retorno da cadela da nodulectomia:** "está bem, já está crescendo pelo na cicatriz". Ela estava no internamento com uma roupa cirúrgica branca. Qual das nodulectomias é (provavelmente a da cadela preta idosa de 17/11, na axila) a confirmar. Fotos na seção 10.15.
+- **Castração de dois gatos.** Os dois ficaram dormindo no internamento depois da cirurgia, com acesso venoso (seção 10.15). Sexo de cada um, técnica, quem operou, quem anestesiou e o papel do Felipe a registrar.
+
 ---
 
 ## 4. Casos em detalhe
@@ -570,6 +574,8 @@ As referências estão ilegíveis na foto.
 - [ ] Gata da cesariana + castração de emergência (30/11): tempo de trabalho de parto, protocolo anestésico, causa provável da convulsão e da parada, reanimação, número de filhotes, tutor ou resgate
 - [ ] Coelho com miíase: tratamento nos dias de internamento e data da alta (retorno final em 30/11)
 - [ ] Gatito (gato de rua do dia 02): data da alta, motivo da volta em 03/12, conduta, causa provável da parada cardíaca, resultado de FeLV/FIV se foi feito; datas das fotos do internamento e do gatil (à Cláudia ou ao gatil)
+- [ ] Cadela da nodulectomia que voltou em 04/12: se é a de 17/11 (axila) ou a de 24/11
+- [ ] Dois gatos castrados em 04/12: sexo, técnica, quem operou e anestesiou, papel do Felipe
 - [ ] O procedimento sob anestesia das fotos 10 a 14: o diário fala em procedimento odontológico e as legendas falam em lesão na face e material removido
 
 **Organizar:**
@@ -835,6 +841,16 @@ Achados a confirmar com a Cláudia ou o Thiago; as imagens têm nomes no canto (
 | 8 | ![](fotos/gatito/08-gatil-no-colo-4.jpg) | Bem perto da câmera; à direita, parte do rosto de uma moça |
 | 9 | ![](fotos/gatito/09-ultimo-dia-03-12-1.jpg) | 03/12: deitado na manta, com a pata sobre o focinho e o soro |
 | 10 | ![](fotos/gatito/10-ultimo-dia-03-12-2.jpg) | 03/12: a mesma cena. Foi a última foto dele |
+
+### 10.15 Cadela da nodulectomia e gatos castrados — 04/12/2026 ([`fotos/dia-04-12/`](fotos/dia-04-12/))
+
+| # | Foto | Legenda |
+|---|---|---|
+| 1 | ![](fotos/dia-04-12/01-cadela-nodulectomia-roupa-cirurgica-1.jpg) | A cadela da nodulectomia no internamento, com a roupa cirúrgica branca (cabeça tremida). Qual nodulectomia, a confirmar |
+| 2 | ![](fotos/dia-04-12/02-cadela-nodulectomia-roupa-cirurgica-2.jpg) | A mesma cadela, de perfil e de boca aberta. "Está bem, já está crescendo pelo na cicatriz" |
+| 3 | ![](fotos/dia-04-12/03-cadela-nodulectomia-roupa-cirurgica-3.jpg) | A mesma cadela, mais de perto |
+| 4 | ![](fotos/dia-04-12/04-gato-castrado-manta-azul.jpg) | Um dos gatos castrados no dia, dormindo na manta azul, com acesso venoso no membro anterior |
+| 5 | ![](fotos/dia-04-12/05-gato-castrado-manta-cinza.jpg) | O outro gato castrado, dormindo nas mantas cinza, com acesso venoso de tampa amarela |
 
 ---
 
