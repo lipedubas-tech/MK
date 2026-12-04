@@ -253,6 +253,7 @@ Estes casos estão descritos nos briefings das animações ([`animacao-osh/`](an
 - **Retorno da cadela da nodulectomia:** "está bem, já está crescendo pelo na cicatriz". Ela estava no internamento com uma roupa cirúrgica branca. Qual das nodulectomias é (provavelmente a da cadela preta idosa de 17/11, na axila) a confirmar. Fotos na seção 10.15.
   - **É a cadela de 17/11, a do nódulo na axila** (confirmado pelo Felipe em 04/12).
 - **Castração de dois gatos.** Os dois ficaram dormindo no internamento depois da cirurgia, com acesso venoso (seção 10.15). Sexo de cada um, técnica, quem operou, quem anestesiou e o papel do Felipe a registrar.
+  - **Os dois eram machos (orquiectomia), e a Cláudia operou** (informado pelo Felipe em 04/12). Técnica, quem anestesiou e o papel do Felipe ainda a registrar.
 - **Medicações subcutâneas:** "A Cláudia tava de bom humor e me deixou dar umas medicações subcutâneas em animais anestesiados." Quais medicamentos, em quais animais (se nos gatos castrados) e para quê, a confirmar com a Cláudia.
 
 ---
@@ -578,7 +579,7 @@ As referências estão ilegíveis na foto.
 - [ ] Coelho com miíase: tratamento nos dias de internamento e data da alta (retorno final em 30/11)
 - [ ] Gatito (gato de rua do dia 02): data da alta, motivo da volta em 03/12, conduta, causa provável da parada cardíaca, resultado de FeLV/FIV se foi feito; datas das fotos do internamento e do gatil (à Cláudia ou ao gatil)
 - [x] Cadela da nodulectomia que voltou em 04/12: se é a de 17/11 (axila) ou a de 24/11 (é a de 17/11, confirmado em 04/12)
-- [ ] Dois gatos castrados em 04/12: sexo, técnica, quem operou e anestesiou, papel do Felipe
+- [ ] Dois gatos castrados em 04/12: técnica, quem anestesiou, papel do Felipe (já informado: dois machos, operados pela Cláudia)
 - [ ] O procedimento sob anestesia das fotos 10 a 14: o diário fala em procedimento odontológico e as legendas falam em lesão na face e material removido
 
 **Organizar:**
