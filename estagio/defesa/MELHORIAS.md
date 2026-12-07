@@ -66,6 +66,7 @@ uma entrada no fim deste arquivo (nunca apaga as anteriores).
 - [ ] **Ensaio com cronômetro e teste offline da véspera (14/12),** a partir da versão do Canva (decisão de 02/12, PR #127): checklist de links (Katita 3D, modelos 3D) e dos vídeos do plano B.
   - *07/12 13h41: folha do ensaio slide a slide da v3 (`ensaio/ensaio-canva-v3.md`) e checklist da véspera com o teste dos links e dos vídeos (`ensaio/checklist-vespera.md`). Falta: os tempos reais dos ensaios de 12 e 13/12, para refazer a conta.*
   - *07/12 16h41: a v3 no Canva passou a ter 30 slides (cesariana no 25; dificuldades em lista). Notas do apresentador que não batem com os slides, com o texto proposto para colar, e a conta nova (cerca de 20 min) em `ensaio/notas-apresentador-v3.md`.*
+  - *07/12 19h41: o slide 25 (cesariana) no simulado, com os três jeitos de passar por ele (seção 13, no fim), e a legenda da pintura do slide 27 conferida (1885 ou 1873, em `ensaio/notas-apresentador-v3.md`).*
 - [ ] **Montar os slides definitivos (depois do coelho, do site e do filhote, decisão de 26/11).** Um bloco por execução, em PR em rascunho, seguindo o roteiro e o protótipo. Não começar antes de o Felipe liberar.
 
 ## Registro das execuções
@@ -907,3 +908,27 @@ Sem commit novo no branch principal desde as 13h41 (o último é o merge do PR l
 
 **Próxima sugestão:** se as respostas da Cláudia chegarem, registrá-las (item das confirmações). Se não, atualizar a seção 13 do simulado para a cesariana como slide próprio (o que dizer se ele passar o slide sem contar) e conferir a data da pintura de Briton Riviere no arquivo da imagem.
 
+
+### 07/12/2026 — 19h41
+
+Sem commit novo no branch principal desde as 16h41 (o último é o merge do PR lipedubas-tech/MK#138), e a v3 do Canva continua salva às 16h42, com 30 slides. Os PRs abertos são os mesmos (#1, #125, #127, #129). As respostas da Cláudia ainda não chegaram, então esta execução fez a sugestão anterior.
+
+**Feito:**
+- **`simulado-banca/simulado.md`, fim da seção 13 (novo bloco):** a cesariana agora é o slide 25, então as perguntas 13.1 a 13.9 valem sempre, porque a banca vê o slide mesmo que você não conte.
+  - Os três jeitos de passar pelo slide, com o tempo de cada um: contar (cerca de 40 s, texto de 62 palavras tirado da nota do slide e do diário), uma frase (cerca de 10 s) ou passar em silêncio.
+  - As perguntas mais prováveis se você não contar, em ordem.
+  - "A foto é de antes ou de depois?": respondida pelo LEIAME das fotos de 30/11. É de antes, das 17h22, no soro, a última foto dela.
+- **`ensaio/notas-apresentador-v3.md`, slide 27:** a legenda "BRITON RIVIERE - ULISSES E ARGOS, 1885" foi conferida.
+  - A Wikipédia em inglês registra a pintura como **"Argus", 1873**.
+  - O "1885" só aparece em sites de reproduções em papel e numa gravura de leilão.
+  - O nome se escreve **Rivière**.
+  - Nenhum acervo confirmou a data nesta busca. Ficaram três opções de legenda para você escolher.
+- **`LEIAME.md`:** pendências 33 (a data da pintura) e 34 (como passar pelo slide 25).
+- Nada foi alterado no Canva, nos slides ou no código.
+
+**Perguntas para o Felipe:**
+- A legenda da pintura: fica "1885", passa para "1873" ou fica sem o ano? Com acento em "Rivière"? (pendência 33)
+- No slide 25: vai contar, dizer uma frase ou passar em silêncio? (pendência 34)
+- Continuam abertas: a OSH da cesariana conta como castração (31)? O horário do estágio, o link "Site" e as duas ou três sessões da cadela de 17 anos (32)? Pode juntar os PRs #127 e #129?
+
+**Próxima sugestão (22h41):** se as respostas da Cláudia chegarem, registrá-las. Se não, uma versão para imprimir de uma página só com as respostas de emergência da defesa: as frases "sob supervisão", "não sei, a conduta foi da Cláudia" e os pontos frágeis de cada caso, para ler na véspera.

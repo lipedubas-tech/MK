@@ -366,3 +366,26 @@ A lista completa de perguntas para cada pessoa é o próximo item da fila (9h41)
 | 13.5 | Como chamar a reanimação e as aplicações na defesa | Fran |
 
 Estas perguntas já estão, em parte, no bloco "Acrescentadas em 07/12" de `perguntas/perguntas-por-pessoa.md`; as que faltavam lá (roupa cirúrgica, técnica nos gatos, reanimação sob supervisão) foram acrescentadas nesta execução.
+
+### A cesariana como slide 25 (atualização de 07/12/2026, 19h41)
+
+> **O que mudou:** na v3 do Canva (30 slides, salva às 16h42 de 07/12) a gata entrou como **slide 25, "Cesariana de emergência"**, só com a foto da gata e o título. A nota do slide diz que contar ou não fica a seu critério na hora. Então as perguntas 13.1 a 13.9 deixam de ser "só se ela entrar": **a banca vê o slide mesmo que você não conte**, e um slide com foto e sem fala costuma virar pergunta.
+
+**Os três jeitos de passar pelo slide** (a escolha é sua, na hora):
+
+| Jeito | O que dizer | Tempo |
+|---|---|---|
+| **A. Contar** | O texto abaixo, com o aviso antes. | cerca de 40 s |
+| **B. Uma frase** | "Uma cesariana de emergência, em 30/11. Foi um caso difícil, e a paciente não sobreviveu; se a banca quiser, eu conto depois." | cerca de 10 s |
+| **C. Passar em silêncio** | Nada. | cerca de 5 s |
+
+**Texto do jeito A** (das suas palavras na nota do slide e no diário de 30/11; 62 palavras):
+> "Antes, um aviso: é um caso em que a paciente morreu. Em 30/11, uma gata chegou sem conseguir concluir o parto. Na anestesia, ela teve convulsão e parada respiratória. Na cesariana, dois filhotes saíram com o coração batendo, e eu tentei reanimar um deles. Os dois morreram, e a gata não voltou a respirar. Me afetou bastante; era uma gata tão linda."
+
+**Se escolher B ou C, as perguntas mais prováveis** são, nesta ordem: **13.1** ("o que aconteceu com essa gata?"; responda com o texto do jeito A), **13.3** (a causa da parada; não arrisque), **13.5** ("estagiário pode reanimar?"; sob supervisão) e **13.9** (como você lidou). No jeito C, a 13.1 é quase certa.
+
+**Perguntas que o slide sozinho pode puxar:**
+- **"Essa foto é de antes ou de depois da cirurgia?"** ✅ Antes. Pela nota de `fotos/dia-30-11/LEIAME.md`, é a foto 02, das 17h22: a gata em trabalho de parto, no internamento, com o cateter e o soro no membro anterior, ainda acordada e de olhos abertos. Foi a última foto dela. Resposta: "Ela está no soro, no internamento, antes de ir para a cirurgia."
+- **"Por que um slide para um caso que não deu certo?"** É uma pergunta sobre a sua escolha; a resposta é sua. O que o material já tem: a sua reflexão de 30/11 (13.9) e a ligação com o par 17/11 → 19/11 em `casos/gata-cesariana.md`.
+
+**Tempo:** com o jeito A, o slide 25 fica no marco de cerca de 18 min 20 s da conta de `ensaio/notas-apresentador-v3.md`; com B ou C, a defesa termina cerca de 30 s antes.
