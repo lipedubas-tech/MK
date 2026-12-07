@@ -1,0 +1,202 @@
+# Ensaio com cronômetro: a versão 3 do Canva, slide a slide
+
+> **Execução de 07/12/2026, às 13h41.** A `roteiro/fala-completa.md` foi escrita em 21/11 para o roteiro antigo (com o Bob, o corpo do estágio e a eutanásia de 19/11). A versão de trabalho agora é a do Canva (decisão de 02/12, PR lipedubas-tech/MK#127): **"Defesa — v3 (layout do coelho nos casos)"**, com 29 slides (PDF em `canva/defesa-canva-v3-2026-12-02.pdf`, no PR #127).
+>
+> Esta folha refaz a fala **na ordem dos 29 slides da v3**, usando só os textos que já existiam (`fala-completa.md`, `casos/*.md`) e o que está escrito em cada slide. Nada novo foi inventado. Onde falta uma decisão sua, aparece **[entre colchetes]**. A interpretação clínica continua **a confirmar** com a Cláudia ou o Thiago.
+>
+> **Os tempos são uma estimativa**: 100 palavras por minuto (ritmo de apresentação, com pausas), mais 5 s por troca de slide e o tempo dos modelos 3D. O seu tempo real, anotado no ensaio, vale mais do que esta conta.
+
+## Como ensaiar (12/12 e 13/12, pelo cronograma)
+
+1. Abra a v3 no Canva em modo apresentação, o cronômetro do celular e esta folha impressa (ou no celular).
+2. **Na primeira passada, não pare.** Se errar, siga em frente, como no dia.
+3. Ao passar por cada **marco** (a tabela abaixo), anote o tempo real na coluna "Seu tempo".
+4. Abra **de verdade** os links dos slides 13, 17 e 18. Abrir um site, esperar carregar e voltar ao Canva custa tempo, e esse tempo só aparece no ensaio.
+5. No fim, compare com a coluna "Previsto". Se passar do limite, use a "Lista de corte" no fim desta folha.
+
+## A conta, slide a slide
+
+| Slide | Conteúdo | Fala (palavras) | 3D / pausa | Previsto | Acumulado | Seu tempo |
+|---|---|---|---|---|---|---|
+| 1 | Capa | 45 | — | 0:32 | 0:32 | |
+| 2 | Histórico da clínica (o Rangel) | 69 | — | 0:46 | 1:18 | |
+| 3 | Informações do estagiário e da empresa | 38 | — | 0:28 | 1:46 | |
+| 4 | Área do estágio | 40 | — | 0:29 | 2:15 | |
+| 5 | Serviços: consultas e exames | 32 | — | 0:24 | 2:39 | |
+| 6 | Serviços: cirurgia e cuidados | 30 | — | 0:23 | 3:02 | |
+| 7 | Infraestrutura: recepção e apoio | 29 | — | 0:22 | 3:24 | |
+| 8 | Infraestrutura: ambientes clínicos | 27 | — | 0:21 | 3:45 | |
+| 9 | Equipamentos | 54 | — | 0:37 | 4:22 | |
+| 10 | Atividades realizadas | 66 | — | 0:45 | **5:07** ◆ | |
+| 11 | Seleção de casos | 42 | — | 0:30 | 5:37 | |
+| 12 | O primeiro dia (28/10) | 57 | — | 0:39 | 6:16 | |
+| 13 | Katita (+ link 3D) | 138 | 48 s de animação + 15 s para abrir e voltar | 2:31 | **8:47** ◆ | |
+| 14 | Criocirurgia | 62 | — | 0:42 | 9:29 | |
+| 15 | Quimioterapia | 38 | — | 0:28 | 9:57 | |
+| 16 | Quimioterapia: a aplicação | 52 | — | 0:36 | 10:33 | |
+| 17 | Castração (+ link 3D) | 73 | 36 s de animação + 15 s | 1:40 | 12:13 | |
+| 18 | Nodulectomia (+ link 3D) | 31 | 27 s de animação + 15 s | 1:06 | 13:19 | |
+| 19 | Esporotricose | 93 | — | 1:01 | **14:20** ◆ | |
+| 20 | Fecaloma | 54 | — | 0:37 | 14:57 | |
+| 21 | Filhotes | 44 | — | 0:31 | 15:28 | |
+| 22 | Filhote com parvovirose | 52 | — | 0:36 | 16:04 | |
+| 23 | Coelho com miíase | 74 | — | 0:49 | 16:53 | |
+| 24 | Cadela de 17 anos | 50 | — | 0:35 | **17:28** ◆ | |
+| 25 | Dificuldades | 24 | — | 0:19 | 17:47 | |
+| 26 | Considerações finais | 50 | — | 0:35 | 18:22 | |
+| 27–29 | Dúvidas, agradecimentos, colagem | 27 | 10 s na colagem | 0:31 | **18:53** ◆ | |
+
+**◆ = marco**: olhe o cronômetro nesse slide e anote.
+
+**Total previsto: cerca de 19 min** (1.391 palavras faladas), sem contar as perguntas da banca. Com o Gatito nas dificuldades (decisão de 03/12, PR lipedubas-tech/MK#129, ainda não juntado), some cerca de 45 s: **cerca de 19 min 40 s**. Com o trecho "30 dias depois" da Katita, mais 30 s.
+
+### O que a conta mostra
+
+- **Os 3 links 3D custam cerca de 2 min 35 s** (1 min 51 s de animação mais cerca de 45 s para abrir e voltar). É o trecho mais arriscado em tempo e o que mais depende da internet (ver o checklist da véspera).
+- **A Katita é o maior bloco** (cerca de 2 min 30 s), como o roteiro propunha para o caso principal.
+- **A Parte 1 (slides 1 a 10) dá cerca de 5 min.** Os slides 3 e 4 são tabelas: a banca lê, e você só destaca o período e a carga horária.
+- **Folga:** se a defesa for de 25 a 30 min, sobram de 6 a 11 min, e o ensaio vai mostrar quanto disso o seu ritmo natural ocupa (a primeira vez costuma ser mais lenta do que a conta). Se for de 20 min, a conta já está no limite **[confirmar o tempo com a Fran; continua em aberto]**.
+- **Se sobrar tempo:** as opções que já existem são o trecho "30 dias depois" da Katita (30 s), a animação da quimio (cerca de 1 min) e explicar melhor os slides 5 a 9 com um exemplo do estágio cada. Escolha sua.
+
+## A fala, slide a slide
+
+*Texto tirado da `fala-completa.md` e dos rascunhos de `casos/`, ajustado ao que cada slide da v3 mostra. Os slides não têm frases de efeito (decisão de 02/12); a fala é sua e pode ser mais solta. Troque o que não soar como você.*
+
+### 1. Capa
+> "Boa tarde. Eu sou o Felipe de Oliveira Dubas Pires, do Técnico em Agropecuária, e vou apresentar o meu estágio na Mundo Animal Clínica Veterinária, em Sombrio. A orientação foi da professora Franciele de Oliveira, e a supervisão, da veterinária Cláudia Helena Bratti da Silva."
+
+### 2. Histórico da clínica
+> "O Rangel queria trabalhar com bois e cavalos, mas a região pedia cães e gatos. Ele se formou e, em 2005, abriu um consultório para pequenos animais. Quase vinte anos depois, ele se afastou das consultas pelo peso de ter a vida dos animais nas mãos todos os dias. Hoje ele não atende mais consultas, mas ainda opera. Eu vi ele operar um gato no dia 18 de novembro."
+
+### 3. Informações do estagiário e da empresa
+> "A Mundo Animal fica no centro de Sombrio. A razão social é Comercial Agropecuária Rangel, e o responsável legal é o Rangel Ramos Cardoso. A clínica ainda não tem site; o contato é pelo telefone e pelo Instagram."
+
+*(Se o site da Mundo Animal for publicado antes da defesa, o "Site: não possui" do slide muda. **[decisão sua]**)*
+
+### 4. Área do estágio
+> "O estágio foi de 28 de outubro a 7 de dezembro, no setor de clínica médica e cirúrgica de pequenos animais. Foram 40 horas por semana, das nove às dezoito, num total de 216 horas, sob a supervisão da Cláudia."
+
+### 5. Serviços: consultas e exames
+> "Num mesmo prédio, a clínica faz consultas, exames de sangue e exames de imagem, com raio-X e ultrassom. Não vou descrever cada serviço, porque os casos vão mostrar cada um deles funcionando."
+
+### 6. Serviços: cirurgia e cuidados
+> "Ela também faz cirurgias, vacinas e banho e tosa. Ou seja, o mesmo animal pode entrar pelo pet shop, ser vacinado no consultório e, se precisar, ser operado ali mesmo."
+
+### 7. Infraestrutura: recepção e áreas de apoio
+> "Do balcão para dentro: a recepção, a sala de espera com a balança, onde todo animal é pesado, e o pet shop, que fica no mesmo espaço da clínica."
+
+### 8. Infraestrutura: ambientes clínicos
+> "E os ambientes clínicos: o consultório, onde é feito o atendimento, o internamento, onde os animais ficam em recuperação e no soro, e a sala de cirurgia."
+
+### 9. Equipamentos
+> "O que não se vê a olho nu, a clínica vê com raio-X digital, ultrassom, analisador de sangue e microscópio. Ao lado ficam as autoclaves, que esterilizam os instrumentos com vapor sob pressão, e a geladeira das vacinas. Esses equipamentos vão aparecer nos casos: o raio-X da Katita, o ultrassom e os testes rápidos."
+
+*(O slide diz "geladeira de vacinas a 6 °C"; a fala antiga dizia "entre 2 e 8 graus". Os dois batem: 6 °C está dentro da faixa. Se a banca perguntar, a faixa é a resposta. **[a confirmar com a Cláudia]**)*
+
+### 10. Atividades realizadas ◆
+> "De 28 de outubro a 7 de dezembro, eu acompanhei e auxiliei, sempre sob supervisão da médica veterinária, a rotina inteira da clínica: consultas, internamento e fluidoterapia; cirurgias ortopédicas, castrações, nodulectomias e criocirurgia; exames de sangue, testes rápidos, raio-X e ultrassom; quimioterapia e uma transfusão de sangue; vacinas e a esterilização dos instrumentos. Incisão, sutura e eutanásia são atos do veterinário; o meu papel foi auxiliar."
+
+*(**[confirmar com a Fran como dizer o papel do estagiário]**, pendência antiga. A contagem atualizada até 04/12 está em `parte1-clinica/atividades-contagem.md`, se a banca pedir números.)*
+
+### 11. Seleção de casos
+> "Desses atendimentos, escolhi onze casos, na ordem em que aconteceram: da Katita, no dia 29 de outubro, até o filhote com parvovirose e o coelho, no fim de novembro. A cadela de 17 anos eu acompanhei do começo ao fim do estágio."
+
+### 12. O primeiro dia (28/10)
+> "No primeiro dia, quando cheguei, já havia uma pastora alemã morta. Depois, um golden retriever morreu durante o ultrassom, com a família presente. E acompanhei a eutanásia de um cão idoso, depois de uma longa conversa com a dona. Naquele dia eu escrevi que o trabalho do veterinário é quase mais com pessoas do que com animais."
+
+### 13. Katita (com o link 3D) ◆
+> "A Katita é uma cadela sem raça definida, de 7 anos e 35 quilos, que foi atropelada. No raio-X de cima, de 26 de outubro, o úmero se partiu em três perto do cotovelo esquerdo: o corpo do osso e os dois côndilos, como um Y."
+
+*(Clique no título, "Explorar a fratura em 3D". A animação toca as etapas 2, 3, 5 e 6, cerca de 48 s.)*
+> "Para alcançar a articulação, o Thiago, que é ortopedista, fez uma osteotomia do olécrano: cortou a ponta da ulna para abrir o cotovelo. Aqui os côndilos são juntados e presos por um parafuso. Depois, duas placas prendem os côndilos ao corpo do úmero. No fim, o olécrano volta para o lugar, preso com pinos e fio."
+
+*(Volte ao Canva.)*
+> "Embaixo, o raio-X depois da cirurgia, de 29 de outubro, com as placas e o parafuso. Foram mais de quatro horas de cirurgia. Eu pulei o almoço para acompanhar, porque queria sentir como é a rotina."
+
+*(Opcional, **[decisão sua, pendência 29]**: o trecho "30 dias depois", cerca de 30 s: "No controle de 30 dias, ela ainda não apoiava a pata, e o Thiago recomendou fisioterapia. O resultado vai vir depois do fim do meu estágio. A Katita continua em tratamento.")*
+
+**[confirmar com o Thiago: o lado, os pinos e a leitura do raio-X de 30 dias]**. *(A nota do apresentador deste slide no Canva ainda fala do desenho; o PR #127 já anotou isso.)*
+
+### 14. Criocirurgia
+> "No dia 5 de novembro, acompanhei uma criocirurgia num melanoma pequeno na pele do traseiro. A veterinária aplicou nitrogênio líquido em spray, a cerca de 196 graus negativos. O frio rompe as células e fecha os vasos que alimentam a lesão. O tutor foi avisado do que esperar em casa: vai inchar, sangrar um pouco, e a lesão cai em algumas semanas."
+
+### 15. Quimioterapia
+> "No dia 12, um cão de 17 anos, com sarcoma na cabeça e no pescoço, recebeu a quimioterapia. Ele está há sete meses em tratamento com uma oncologista. O remédio é a doxorrubicina, aplicada a cada 21 dias."
+
+### 16. Quimioterapia: a aplicação
+> "A aplicação foi com seringa, e não com bolsa, porque a dose é pequena e ele arrancava o acesso mordendo. A doxorrubicina é vesicante: se vazar da veia, lesa o tecido. Por isso, a aplicação é lenta, o acesso tem que estar seguro e quem aplica usa avental, respirador e protetor facial."
+
+*(Não diga a dose. A animação "A seringa vermelha" não tem link na v3; se quiser usar, ela está em `estagio/quimioterapia/dist/quimio-offline.html` e custa cerca de 1 min. **[decisão sua]**)*
+
+### 17. Castração (com o link 3D)
+> "Nos dias 11 e 17 de novembro, acompanhei duas castrações. Na castração da cadela, eu auxiliei sob supervisão, segurando o útero com a pinça enquanto a veterinária cortava e suturava."
+
+*(Clique no título, "Abrir modelo 3D": cenas 4, 6 e 8, cerca de 36 s.)*
+> "No modelo, uma castração de gata: localizar o útero, prender e cortar o pedículo do ovário com três pinças, e retirar o corpo do útero. Na castração da gata, em 17 de novembro, o útero tinha três fetos que já estavam mortos, mumificados."
+
+### 18. Nodulectomia (com o link 3D)
+> "No dia 17, a equipe retirou um nódulo da axila de uma cadela idosa. Ele saiu inteiro, junto com a pele que o recobria, e a pele foi fechada com sutura."
+
+*(Clique no título: cenas 3, 5 e 7, cerca de 27 s. **Atenção ao checklist da véspera**: este link depende de dois sites a mais que os outros.)*
+
+### 19. Esporotricose ◆
+> "No meu primeiro dia, vi um gato com uma ferida aberta na pata, de colar. A veterinária disse: esporotricose. Três semanas depois, no dia 18 de novembro, outro gato tinha feridas perto do olho e no pescoço. Essa ferida não é só do gato. A esporotricose é causada por um fungo e passa do gato para as pessoas, por arranhão, mordida ou contato com a ferida. Por isso, o gato com suspeita é manejado sempre de luva, e o tutor precisa saber que também corre risco. É o que se chama Saúde Única."
+
+### 20. Fecaloma
+> "No dia 18, o Rangel operou um gato com fecaloma, com a Cláudia na anestesia. Fecaloma é uma massa de fezes endurecidas que o gato não consegue eliminar. Esse gato tinha o estômago sensível, comeu pão, e foi a terceira cirurgia dele. A dieta também é tratamento, e ela fica nas mãos do tutor."
+
+### 21. Filhotes
+> "No dia 19 chegaram três gatinhos. Eram sete; um cachorro matou quatro. Alguém resgatou os três que sobraram, e eles ficaram internados. Dois dias antes, eu tinha visto três fetos que já estavam mortos. Desta vez, eram três filhotes que ainda dava para salvar."
+
+*(A eutanásia de 19/11 saiu deste slide na v2/v3; a fala acompanha o slide.)*
+
+### 22. Filhote com parvovirose
+> "A Cláudia me contou que, no ano passado, atendia parvovirose toda semana, e que hoje quase não aparece, por causa da vacina. No dia 25 apareceu este filhote. O teste rápido deu positivo, e ele foi para o isolamento. Depois de segurá-lo, troquei de roupa e não atendi mais ninguém naquele dia."
+
+*(A evolução do filhote continua **a confirmar**; o slide diz "No dia seguinte, ainda estava no internamento".)*
+
+### 23. Coelho com miíase
+> "Perto das seis da tarde, na hora de ir embora, chegou um coelho com miíase, o primeiro coelho do estágio. Tinha feridas cheias de larvas. A Cláudia normalmente não atende coelhos, mas atendeu porque ele estava sofrendo muito. A retirada do pelo mostrou o tamanho das feridas. Limpamos, tiramos as larvas, ele recebeu soro na veia da orelha, porque estava muito desidratado, e uma pomada. Depois do atendimento, eu o vi comer no internamento."
+
+*(Os detalhes do tratamento seguem **a confirmar** com a Cláudia, como em `casos/coelho-miiase.md`.)*
+
+### 24. Cadela de 17 anos ◆
+> "Esta cadela tem 17 anos, e os rins já não funcionam. Eu a vi no meu segundo dia de estágio e encontrei a mesma cadela em três sessões de fluidoterapia, até o fim de novembro. Acompanhar os retornos dela me mostrou outra parte da rotina: a clínica também é acompanhar."
+
+*(Continua a divergência anotada em 07/12: o slide diz "três sessões, até 27/11"; o diário registra 29/10 e 25/11. **[confirmar a data da terceira sessão]**)*
+
+### 25. Dificuldades encontradas
+> "Acompanhar uma família durante uma despedida foi difícil. E, na cirurgia da Katita, o desafio foi manter a atenção por mais de quatro horas."
+
+*(Se o Gatito entrar, como na decisão de 03/12, **a fala é sua, contada do seu jeito**; esta folha não escreve por você. Reserve cerca de 45 s.)*
+
+### 26. Considerações finais
+*(O texto é o seu, que está no slide. Leia devagar; é o fim.)*
+> "Dizer apenas que me preparei pro mercado de trabalho seria uma besteira tão grande. O que eu vi: aprendi sobre humanidade, propósito, ética, e vi a forma de amor mais pura. Tive o privilégio de testemunhar várias vezes o amor animal. Tenho certeza que isso vai me marcar pra sempre."
+
+*(Se quiser, uma frase sobre a imagem: "Na Odisseia, depois de vinte anos fora, só o cão, Argos, reconhece Odisseu." Cerca de 8 s. **[decisão sua]**)*
+
+### 27–29. Dúvidas, agradecimentos e colagem
+> "Agradeço à minha mãe e ao meu padrasto, à professora Franciele, à Cláudia e a toda a equipe da Mundo Animal. Estou à disposição para as perguntas."
+
+*(Na v3, "Dúvidas e perguntas?" vem antes dos "Agradecimentos" e da colagem. É comum agradecer antes de abrir as perguntas. **[decisão sua: trocar a ordem ou não]**)*
+
+## Lista de corte (só se o ensaio passar do limite)
+
+Na ordem de quem sai primeiro, sem tocar nos casos que você marcou como centrais:
+
+| O que | Economia | Como fica |
+|---|---|---|
+| Animação da nodulectomia (fica só o slide) | cerca de 40 s | A fala do slide 18 basta |
+| Slides 3 e 4 só apontados, sem ler | cerca de 30 s | "Os dados da empresa e do estágio estão aqui" |
+| Slide 16 junto com o 15 na fala | cerca de 20 s | Fale só "seringa, e não bolsa, porque ele arrancava o acesso" |
+| Animação da castração (fica só o slide) | cerca de 50 s | A fala do slide 17 basta |
+| Slides 5 a 8 numa frase só | cerca de 1 min | A fala do slide 5 cobre os quatro |
+
+Cortando tudo, a defesa cai para cerca de 15 min 30 s. **Não corte a Katita nem a esporotricose.**
+
+## Depois do ensaio
+
+1. Preencha a coluna "Seu tempo" nos marcos (◆).
+2. Mande os tempos (ou uma foto da folha). A próxima execução refaz a conta com os números reais.
+3. Anote os slides em que você travou ou leu demais. Eles são os primeiros a ensaiar de novo.
