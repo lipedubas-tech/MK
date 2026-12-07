@@ -108,6 +108,18 @@ A nota fala de Argos e da Mundo Animal, mas não do seu texto, que é o principa
 > A pintura é de Briton Riviere, 1885 [conferir a data na fonte da imagem antes de 15/12].
 > Cerca de 45 s.
 
+**Conferência da legenda (07/12, 19h41).** O slide diz "BRITON RIVIERE - ULISSES E ARGOS, 1885". O que as fontes mostram:
+- A lista de obras do artigo da Wikipédia em inglês sobre o pintor registra a pintura como **"Argus", de 1873**, e não traz nenhuma obra chamada "Ulysses and Argus". O pintor viveu de 1840 a 1920, então a obra está em domínio público de qualquer jeito.
+- A data **1885** aparece em sites que vendem reproduções ("Ulysses and Argus, 1885 (Paper)", Fine Art America) e num leilão de uma gravura "painted in 1885". "Paper" indica uma reprodução em papel, então 1885 pode ser a data de uma gravura feita a partir da pintura, não a da pintura.
+- O nome se escreve **Rivière**, com acento (Briton Rivière).
+- Nesta busca não apareceu um museu nem uma página do Wikimedia Commons com a obra e a data, então **nenhuma das duas datas está confirmada por um acervo**.
+
+Opções para a legenda (a escolha é sua): manter "1885"; trocar por "Briton Rivière, *Argus*, 1873"; ou tirar o ano ("Briton Rivière, *Ulisses e Argos*"), que não pode estar errado. Se a banca perguntar, a pintura é do século XIX, de um pintor inglês conhecido por pintar animais.
+
+Fontes consultadas (só para você conferir; não vão para os slides):
+- [Briton Rivière — Wikipedia](https://en.wikipedia.org/wiki/Briton_Rivi%C3%A8re)
+- [Ulysses and Argus — Fine Art America](https://fineartamerica.com/featured/ulysses-and-argus-briton-riviere.html)
+
 ### 29. Agradecimentos
 
 **Hoje a nota não cita** a mãe e o padrasto, que estão no slide.
