@@ -75,6 +75,22 @@
 
 ---
 
+### Acrescentadas em 07/12 (30/11 a 04/12) — hoje é o último dia do estágio: perguntar hoje
+- ★ **A gata da cesariana (30/11):** há quanto tempo ela estava em trabalho de parto, e por que não conseguiu parir? Tinha tutor ou era resgate? Quantos filhotes eram ao todo?
+  - Resposta:
+- ★ **A gata da cesariana (30/11):** qual foi o protocolo anestésico? Qual a causa provável da convulsão e da parada respiratória? O que foi feito para reanimar a gata e os filhotes? Por que castrar junto com a cesariana? (Rascunho em `casos/gata-cesariana.md`.)
+  - Resposta:
+- ★ **O Gatito (03/12):** quando ele teve alta? Por que voltou do gatil? O que foi feito e qual a causa provável da parada cardíaca? Chegou a fazer FeLV/FIV? Em que dia foram as fotos dele internado?
+  - Resposta:
+- **O coelho com miíase:** que tratamento ele recebeu nos dias de internamento e quando teve alta (o retorno final foi em 30/11)?
+  - Resposta:
+- **Castrações de 02/12 (uma gata e um cachorro) e de 04/12 (dois gatos machos, operados por você):** que técnica, quem anestesiou e o que eu fiz em cada uma?
+  - Resposta:
+- **Medicações subcutâneas de 04/12:** quais remédios eu apliquei, em quais animais e para quê?
+  - Resposta:
+- **Cicatriz da cadela da axila (04/12):** a cicatrização está normal? A área rosada logo abaixo da cicatriz é esperada?
+  - Resposta:
+
 ### Acrescentadas em 26/11 (o ecocardiograma e o filhote)
 - **O ecocardiograma de 26/11:** quem fez o exame (é um cardiologista de fora?), quem era o paciente e qual era a suspeita? Posso ver o laudo?
   - Resposta:

@@ -1,6 +1,6 @@
 # Melhorias da defesa — registro da tarefa agendada
 
-A tarefa "Melhorar a defesa" roda a cada 2 horas, das 7h41 às 23h41 (9 vezes por dia). Cada execução acrescenta
+A tarefa "Melhorar a defesa" roda a cada 3 horas, das 7h41 às 22h41 (6 vezes por dia). Cada execução acrescenta
 uma entrada no fim deste arquivo (nunca apaga as anteriores).
 
 ## Decisões do Felipe (seguir sempre)
@@ -60,6 +60,10 @@ uma entrada no fim deste arquivo (nunca apaga as anteriores).
   - **25/11 (Felipe):** o acesso ao **Instagram da clínica** é muito importante para fazer o site (fotos, textos, link). Combinado: o Felipe faz o site junto com o Claude **no computador, à noite de 25/11**. As execuções agendadas não mexem no site até lá.
 
 - [ ] **Acompanhar o filhote com parvovirose (pedido do Felipe, 26/11).** *Rascunho criado em 26/11, às 7h41 (`casos/filhote-parvovirose.md`). Falta a evolução.* A cada notícia nova (evolução, alta ou óbito, tratamento), registrar no diário (só acréscimo), na linha do tempo e num rascunho `casos/filhote-parvovirose.md`, com o que é clínico marcado "a confirmar" com a Cláudia.
+- [x] **FEITO 07/12 7h41 — Incorporar o material de 27/11 a 04/12** (linha do tempo até 04/12 com 167 fotos; `casos/gata-cesariana.md`; contagem; perguntas de 07/12).
+- [ ] **Confirmações do último dia (07/12).** Quando o Felipe trouxer as respostas da Cláudia (gata da cesariana, Gatito, castrações, medicações), registrar no diário como acréscimo e completar `casos/gata-cesariana.md`, a contagem e o simulado. Se houver algo novo em 07/12, acrescentar o dia na linha do tempo.
+- [ ] **Simulado: perguntas dos casos de 30/11 a 04/12** (gata da cesariana, Gatito, retorno da cadela da axila), com as respostas tiradas só do material e o resto "a confirmar". Próximo item sugerido.
+- [ ] **Ensaio com cronômetro e teste offline da véspera (14/12),** a partir da versão do Canva (decisão de 02/12, PR #127): checklist de links (Katita 3D, modelos 3D) e dos vídeos do plano B.
 - [ ] **Montar os slides definitivos (depois do coelho, do site e do filhote, decisão de 26/11).** Um bloco por execução, em PR em rascunho, seguindo o roteiro e o protótipo. Não começar antes de o Felipe liberar.
 
 ## Registro das execuções
@@ -814,3 +818,23 @@ Material novo desde as 15h41 (PRs lipedubas-tech/MK#115 e #116):
 **Pergunta para o Felipe:** continua aberta a pendência 29: o trecho "30 dias depois" entra? Se entrar, com a etapa 8 ou com a foto?
 
 **Envio:** o WhatsApp continua sem a chave, então o resumo foi pelo Gmail.
+
+### 07/12/2026 — 7h41 (primeira execução no horário novo: a cada 3 horas, das 7h41 às 22h41)
+
+Hoje é o último dia do estágio. A última entrada deste registro era de 26/11; desde então, o material novo veio por outras sessões: 27/11 (tratamento do filhote), 30/11 (retorno do coelho e a gata da cesariana), 02/12 (duas castrações), 03/12 (a morte do Gatito), 04/12 (retorno da cadela da axila, dois gatos castrados, medicações subcutâneas). Há também decisões em PRs ainda abertos, que esta execução seguiu sem juntar: **02/12** (a versão de trabalho está no Canva; layout do coelho; sem frases de efeito; PR lipedubas-tech/MK#127) e **03/12** (o Gatito entra nas "Dificuldades", contado pelo Felipe; PR lipedubas-tech/MK#129).
+
+**Feito:**
+- **Linha do tempo até 04/12:** quatro dias novos (30/11, 02/12, 03/12 e 04/12; o 01/12 entrou como nota, "nada de muito relevante"). Agora são 23 momentos e 167 fotos. As fotos do Gatito ficam juntas no dia 03/12, com as datas nas legendas. As 05 a 08 do Gatito estão marcadas como "rosto visível" (o rosto do Felipe e, na 08, parte do rosto de uma moça). Página e PDF refeitos; todas as 167 imagens existem, e a seção do Gatito e a página 23 do PDF foram conferidas em captura.
+- **`casos/gata-cesariana.md` (novo):** o registro de 30/11 em tabela, a reflexão dele, as ligações com 17/11 e 19/11, quatro opções de lugar com o custo em tempo (frase nas dificuldades, frase em "Filhotes", slide próprio ou nada), um texto descritivo sem frases de efeito e as perguntas da banca, todas "a confirmar".
+- **Contagem (`parte1-clinica/atividades-contagem.md`):** 16 procedimentos sob anestesia (antes 11), 6 castrações (+1 junto com a cesariana), 1 cesariana, 2 retornos e as medicações subcutâneas aplicadas por ele. Grade nova "até 04/12". Anotada a divergência da cadela de 17 anos (o Canva diz "até 27/11, três sessões").
+- **Perguntas (`perguntas/perguntas-por-pessoa.md`):** bloco "Acrescentadas em 07/12" para a Cláudia, com ★ na gata da cesariana e no Gatito, para perguntar **hoje**, último dia.
+- **LEIAME:** pendências 30 (a gata entra?) e 31 (a OSH da cesariana conta como castração?).
+- **Topo deste arquivo:** a frase do horário corrigida para "a cada 3 horas, das 7h41 às 22h41 (6 vezes por dia)". O `CLAUDE.md` da raiz ainda diz "a cada 2 horas, das 7h41 às 23h41"; mudar é mexer nas regras, então ficou para o Felipe.
+
+**Perguntas para o Felipe:**
+- A gata da cesariana entra na defesa? Onde? (pendência 30)
+- A OSH feita junto com a cesariana conta como castração na grade? (pendência 31)
+- Os PRs lipedubas-tech/MK#127 (Canva) e #129 (Gatito) continuam abertos, e as decisões deles ainda não estão no branch principal. Pode juntar?
+- Corrigir o horário no `CLAUDE.md` para "a cada 3 horas"?
+
+**Próxima sugestão:** as perguntas da banca sobre os casos de 30/11 a 04/12 no simulado; depois, o ensaio com cronômetro sobre a versão do Canva.
