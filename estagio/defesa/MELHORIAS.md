@@ -62,7 +62,7 @@ uma entrada no fim deste arquivo (nunca apaga as anteriores).
 - [ ] **Acompanhar o filhote com parvovirose (pedido do Felipe, 26/11).** *Rascunho criado em 26/11, às 7h41 (`casos/filhote-parvovirose.md`). Falta a evolução.* A cada notícia nova (evolução, alta ou óbito, tratamento), registrar no diário (só acréscimo), na linha do tempo e num rascunho `casos/filhote-parvovirose.md`, com o que é clínico marcado "a confirmar" com a Cláudia.
 - [x] **FEITO 07/12 7h41 — Incorporar o material de 27/11 a 04/12** (linha do tempo até 04/12 com 167 fotos; `casos/gata-cesariana.md`; contagem; perguntas de 07/12).
 - [ ] **Confirmações do último dia (07/12).** Quando o Felipe trouxer as respostas da Cláudia (gata da cesariana, Gatito, castrações, medicações), registrar no diário como acréscimo e completar `casos/gata-cesariana.md`, a contagem e o simulado. Se houver algo novo em 07/12, acrescentar o dia na linha do tempo.
-- [ ] **Simulado: perguntas dos casos de 30/11 a 04/12** (gata da cesariana, Gatito, retorno da cadela da axila), com as respostas tiradas só do material e o resto "a confirmar". Próximo item sugerido.
+- [x] **FEITO 07/12 10h41 (`simulado-banca/simulado.md`, seção 13) — Simulado: perguntas dos casos de 30/11 a 04/12** (gata da cesariana, Gatito, retornos, castrações, medicações subcutâneas).
 - [ ] **Ensaio com cronômetro e teste offline da véspera (14/12),** a partir da versão do Canva (decisão de 02/12, PR #127): checklist de links (Katita 3D, modelos 3D) e dos vídeos do plano B.
 - [ ] **Montar os slides definitivos (depois do coelho, do site e do filhote, decisão de 26/11).** Um bloco por execução, em PR em rascunho, seguindo o roteiro e o protótipo. Não começar antes de o Felipe liberar.
 
@@ -838,3 +838,23 @@ Hoje é o último dia do estágio. A última entrada deste registro era de 26/11
 - Corrigir o horário no `CLAUDE.md` para "a cada 3 horas"?
 
 **Próxima sugestão:** as perguntas da banca sobre os casos de 30/11 a 04/12 no simulado; depois, o ensaio com cronômetro sobre a versão do Canva.
+
+### 07/12/2026 — 10h41
+
+Sem material novo desde as 7h41 (último commit no branch principal: o merge do PR lipedubas-tech/MK#135). O item das confirmações do último dia depende das respostas da Cláudia, então esta execução fez o item seguinte da fila.
+
+**Feito:**
+- **`simulado-banca/simulado.md`, seção 13 (nova):** 20 perguntas sobre o fim do estágio, cada uma com a resposta tirada só do material e o status (✅, ⚠️, ❓):
+  - gata da cesariana (13.1 a 13.9), só se ela entrar na defesa;
+  - Gatito (13.10 a 13.14), para as "Dificuldades";
+  - retornos do coelho e da cadela da axila (13.15 e 13.16);
+  - castrações e medicações subcutâneas (13.17 a 13.20).
+  - Pontos frágeis marcados: a causa da convulsão e da parada na anestesia (não arriscar), a causa da morte do Gatito (não ligar ao FeLV, que não foi testado em 29/10) e "você podia aplicar ou reanimar?" (sempre "sob supervisão").
+  - No fim, uma tabela do que perguntar hoje, por pessoa.
+- **`perguntas/perguntas-por-pessoa.md`:** três perguntas a mais no bloco de 07/12: para que a roupa cirúrgica da cadela da axila, o que a Cláudia orientou na reanimação e, para a Fran, como chamar a reanimação e as aplicações na defesa.
+
+**Perguntas para o Felipe:**
+- Hoje é o último dia: dá para levar à Cláudia as perguntas ★ do bloco de 07/12 (gata, Gatito, medicações)?
+- Continuam abertas: a gata da cesariana entra (pendência 30)? A OSH dela conta como castração (pendência 31)? Pode juntar os PRs lipedubas-tech/MK#127 e #129?
+
+**Próxima sugestão:** se as respostas da Cláudia chegarem, registrá-las (item das confirmações). Se não, preparar o ensaio com cronômetro sobre a versão do Canva e o checklist do teste offline de 14/12.

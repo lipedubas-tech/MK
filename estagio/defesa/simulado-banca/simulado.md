@@ -272,3 +272,97 @@ A lista completa de perguntas para cada pessoa é o próximo item da fila (9h41)
 > As reflexões do diário respondem: o caráter formado pela exposição e pela habituação, e "o paciente é o animal, mas a clínica é construída com as pessoas que o amam" (a tese da defesa). Escolha com as suas palavras.
 
 **Pergunta para o Felipe:** você sabe o sobrenome da professora Talita e quem mais está na banca?
+
+## 13. Os casos do fim do estágio, de 30/11 a 04/12 (07/12/2026)
+
+> **Execução de 07/12/2026, às 10h41.** Perguntas sobre o que aconteceu de 30/11 a 04/12: a gata da cesariana, o Gatito, o retorno do coelho e da cadela da axila, as castrações e as medicações subcutâneas. As respostas saem só do diário (30/11 a 04/12), das reflexões da seção 2 de `informacoes-do-estagio.md`, de `casos/gata-cesariana.md`, de `homenagem-gatito.md` e da contagem. **Nada clínico foi completado de memória:** onde o material não responde, a resposta treinada é dizer o que você viu e que a conduta foi da Cláudia.
+>
+> **Quando usar:** a gata e o Gatito só são perguntados se aparecerem na defesa (a gata é a pendência 30; o Gatito entra nas "Dificuldades", decisão de 03/12 no PR lipedubas-tech/MK#129). As castrações, as medicações e os retornos podem ser perguntados de qualquer jeito, porque estão na contagem das atividades.
+
+### A gata da cesariana (30/11) — se ela entrar
+
+**13.1 O que aconteceu com essa gata?** ✅
+> "Ela chegou em trabalho de parto e não conseguia parir; o filhote que estava saindo já estava contaminado com miíase. Na anestesia ela teve convulsão e parada respiratória. A Cláudia fez a cesariana e a castração e tirou dois filhotes com o coração batendo. Eu tentei reanimar um deles e uma colega do banho e tosa, o outro. Os dois morreram, e a gata terminou a cirurgia viva, mas não voltou a respirar."
+> **Cuidado:** foi cesariana com castração, não "bariátrica" (você corrigiu isso em 02/12). Não diga o nome técnico do problema do parto sem confirmar: "distocia" é o termo provável **[a confirmar com a Cláudia]**.
+
+**13.2 Por que ela não conseguiu parir? Há quanto tempo estava em trabalho de parto?** ❓
+> O material não tem a causa nem o tempo. Resposta honesta: "Ela já chegou assim; a avaliação foi da Cláudia e eu não tenho o tempo exato." **Perguntar hoje à Cláudia.**
+
+**13.3 Por que a convulsão e a parada na anestesia? Qual era o protocolo?** ❓
+> Não arrisque uma causa. "Aconteceu já na anestesia; a conduta anestésica foi da equipe e eu não sei o protocolo." **Perguntar à Cláudia.**
+> **Ponto frágil:** é a pergunta técnica mais provável deste caso, e qualquer palpite pode soar como crítica à equipe.
+
+**13.4 O que você fez para reanimar o filhote?** ⚠️
+> O que está no material: "Fiz o máximo possível pra aquecer e limpar." Pare aí. Se pedirem o protocolo de reanimação neonatal, diga que fez o que a equipe orientou e que o resto não sabe. **[a confirmar com a Cláudia o que ela orientou]**
+
+**13.5 Um estagiário pode reanimar um filhote?** ⚠️
+> "Fiz sob supervisão, na sala, enquanto a veterinária terminava a sutura da mãe, que era a prioridade." É o mesmo princípio da resposta sobre os atos privativos (bloco 1 e "O que mais precisa ser resolvido"): **acompanhei e auxiliei sob supervisão.** Como chamar isso na defesa, confirmar com a Fran.
+
+**13.6 Por que castrar junto com a cesariana?** ❓
+> Não está no material. **Perguntar à Cláudia.** Não responda pela lógica.
+
+**13.7 Quantos filhotes eram? A gata tinha tutor?** ❓
+> O material registra o filhote que estava saindo e os dois retirados do útero. O total e a origem dela, **a confirmar**.
+
+**13.8 A miíase de novo, cinco dias depois do coelho. Por quê?** ⚠️
+> "Foram dois casos que eu vi em cinco dias, um num coelho e outro num filhote que estava nascendo." Não tire conclusão sobre época do ano, região ou causa: dois casos não são uma tendência **[a confirmar com a Cláudia se ela vê isso com frequência]**.
+
+**13.9 Como você lidou com isso?** ✅
+> As suas palavras: "Me afetou bastante, era uma gata tão linda." "Fiquei nervoso e ansioso. Mas no final senti ele esfriando e parou de bater o coração e morreu." Se quiser ligar com o resto da defesa: foi a primeira vez que você teve a vida de um paciente nas próprias mãos, o mesmo peso de que o Rangel falou em 18/11.
+
+### O Gatito (29/10 a 03/12) — nas "Dificuldades"
+
+**13.10 Quem era o Gatito?** ✅
+> "Um gato de rua branco, de um gatil de resgate, internado no meu segundo dia, com vômito, muitas pulgas e fezes pastosas. Eu nunca tinha tido gato. Botava a mão debaixo do vidro da baia e ele vinha se esfregar. Ele teve alta, voltou para o gatil, e eu fui visitá-lo umas três vezes; na primeira, ele me reconheceu e veio direto aos meus pés."
+
+**13.11 Que tratamento ele recebeu no internamento?** ✅
+> Antibiótico, vermífugo, antipulgas e dexametasona (diário de 29/10). Os nomes dos produtos e as doses não estão no material: **não cite.**
+
+**13.12 Do que ele morreu?** ❓
+> O material registra só que ele voltou em 03/12 com parada cardíaca, recebeu acesso venoso e morreu no mesmo dia. **Não há causa nem diagnóstico.** Resposta: "Ele voltou do gatil já em parada cardíaca. A causa eu não sei." **Perguntar à Cláudia** o que aconteceu no gatil e se houve diagnóstico.
+
+**13.13 Ele foi testado para FeLV?** ⚠️
+> No internamento de 29/10, **não foi feito o teste de FeLV** (está no diário). Se fizeram depois, não está registrado. Não ligue a morte ao FeLV: seria um palpite **[a confirmar]**.
+> **Ponto frágil:** a banca pode emendar "por que não testaram?". O material não diz. Resposta: "Não sei o motivo; a decisão foi da Cláudia."
+
+**13.14 Um profissional deve se apegar assim aos pacientes?** ✅
+> O material tem duas respostas suas. A do dia 02: foi com esse gato que você começou a gostar de gatos. E a das reflexões: o caráter se forma pela exposição e pela habituação, e o Rangel se afastou das consultas pelo estresse de lidar com a vida dos animais. Uma forma de dizer *(sugestão; troque pelas suas palavras)*: "Eu aprendi que vou me apegar. O que tenho de aprender é a continuar trabalhando bem depois."
+
+### Os retornos
+
+**13.15 O coelho sobreviveu?** ✅
+> Sim. No retorno final, em 30/11, "ele está bem" (foto das 10h50). O tratamento dos dias de internamento e a data da alta, **a confirmar com a Cláudia**.
+
+**13.16 Como ficou a cadela da nodulectomia da axila (17/11)?** ✅
+> Voltou em 04/12 bem, com o pelo já crescendo na cicatriz (é a mesma cadela, confirmado por você em 04/12). Ela estava com uma roupa cirúrgica branca.
+> **Se perguntarem para que serve a roupa:** o material não diz. **[a confirmar com a Cláudia]**
+> **Se perguntarem o resultado do nódulo:** a peça não foi para o histopatológico (pergunta 6.3). Sem análise, não há como dizer se era benigno.
+
+### As castrações e as medicações
+
+**13.17 Quantas castrações você acompanhou?** ✅
+> Seis eletivas: a cadela de 11/11 (com o seu auxílio), a gata de 17/11, uma gata e um cachorro em 02/12 e dois gatos machos em 04/12. Mais a castração feita junto com a cesariana de 30/11, que a contagem mostra à parte. **Se ela conta como a sétima é decisão sua (pendência 31).**
+
+**13.18 Qual a diferença entre a castração da gata e a do gato?** ⚠️
+> Nas fêmeas que você viu, foi a OSH: retirada dos ovários e do útero, pela barriga (17/11: incisão na linha média e sutura em três planos). Os dois gatos de 04/12 eram machos, e a técnica registrada é a orquiectomia, a retirada dos testículos. **A técnica usada neles não está descrita no material [a confirmar com a Cláudia].** Fale do que viu.
+
+**13.19 Qual foi o seu papel nas castrações de 02/12 e 04/12?** ❓
+> Não está registrado. Até a confirmação, a palavra é **"acompanhei"**. Em 04/12, quem operou foi a Cláudia.
+
+**13.20 Você aplicou medicação? Podia?** ⚠️
+> "Sim, em 04/12 a Cláudia me deixou aplicar algumas medicações por via subcutânea, em animais anestesiados, com ela do lado." Diga **sob supervisão** e **com a permissão dela**.
+> **Ponto frágil:** "quais medicações, e para quê?". O material não tem os nomes nem os animais. **Perguntar hoje à Cláudia**; sem isso, responda "medicações que ela prescreveu, aplicadas sob a orientação dela".
+
+### O que perguntar hoje (07/12, último dia)
+
+| Pergunta do simulado | O que falta | Com quem |
+|---|---|---|
+| 13.2, 13.3, 13.6, 13.7 | Causa do parto difícil, tempo, protocolo anestésico, por que castrar, número de filhotes, tutor | Cláudia |
+| 13.4 | O que ela orientou na reanimação dos filhotes | Cláudia |
+| 13.12, 13.13 | Por que o Gatito voltou, causa provável, se houve teste de FeLV | Cláudia ou o gatil |
+| 13.16 | Para que a roupa cirúrgica | Cláudia |
+| 13.18, 13.19 | Técnica nos gatos de 04/12; o seu papel em 02/12 e 04/12 | Cláudia |
+| 13.20 | Quais medicações subcutâneas, em quais animais | Cláudia |
+| 13.5 | Como chamar a reanimação e as aplicações na defesa | Fran |
+
+Estas perguntas já estão, em parte, no bloco "Acrescentadas em 07/12" de `perguntas/perguntas-por-pessoa.md`; as que faltavam lá (roupa cirúrgica, técnica nos gatos, reanimação sob supervisão) foram acrescentadas nesta execução.

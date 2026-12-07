@@ -90,6 +90,12 @@
   - Resposta:
 - **Cicatriz da cadela da axila (04/12):** a cicatrização está normal? A área rosada logo abaixo da cicatriz é esperada?
   - Resposta:
+- **Roupa cirúrgica da cadela da axila (04/12):** para que ela estava usando? (simulado 13.16, acrescentada em 07/12, 10h41)
+  - Resposta:
+- **Reanimação dos filhotes (30/11):** o que você me orientou a fazer? Posso dizer na defesa que tentei reanimar sob a sua supervisão? (simulado 13.4 e 13.5, acrescentada em 07/12, 10h41)
+  - Resposta:
+- **À Fran (não à Cláudia):** como devo chamar, na defesa, a reanimação do filhote e as medicações subcutâneas que apliquei sob supervisão? (simulado 13.5 e 13.20, acrescentada em 07/12, 10h41)
+  - Resposta:
 
 ### Acrescentadas em 26/11 (o ecocardiograma e o filhote)
 - **O ecocardiograma de 26/11:** quem fez o exame (é um cardiologista de fora?), quem era o paciente e qual era a suspeita? Posso ver o laudo?
