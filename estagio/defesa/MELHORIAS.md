@@ -926,6 +926,8 @@ Sem commit novo no branch principal desde as 16h41 (o último é o merge do PR l
 - **`LEIAME.md`:** pendências 33 (a data da pintura) e 34 (como passar pelo slide 25).
 - Nada foi alterado no Canva, nos slides ou no código.
 
+**PR:** lipedubas-tech/MK#139 (só `estagio/defesa/`, juntado).
+
 **Perguntas para o Felipe:**
 - A legenda da pintura: fica "1885", passa para "1873" ou fica sem o ano? Com acento em "Rivière"? (pendência 33)
 - No slide 25: vai contar, dizer uma frase ou passar em silêncio? (pendência 34)
