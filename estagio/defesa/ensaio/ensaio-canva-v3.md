@@ -4,6 +4,8 @@
 >
 > Esta folha refaz a fala **na ordem dos 29 slides da v3**, usando só os textos que já existiam (`fala-completa.md`, `casos/*.md`) e o que está escrito em cada slide. Nada novo foi inventado. Onde falta uma decisão sua, aparece **[entre colchetes]**. A interpretação clínica continua **a confirmar** com a Cláudia ou o Thiago.
 >
+> **Atualização de 07/12, 16h41:** a v3 no Canva agora tem **30 slides** (entrou o slide 25, "Cesariana de emergência", e o slide das dificuldades virou uma lista de três itens). O que mudou, as notas do apresentador para colar e a conta nova (cerca de 20 min) estão em [`notas-apresentador-v3.md`](notas-apresentador-v3.md). A numeração abaixo é a de 29 slides: do 25 em diante, some 1.
+>
 > **Os tempos são uma estimativa**: 100 palavras por minuto (ritmo de apresentação, com pausas), mais 5 s por troca de slide e o tempo dos modelos 3D. O seu tempo real, anotado no ensaio, vale mais do que esta conta.
 
 ## Como ensaiar (12/12 e 13/12, pelo cronograma)

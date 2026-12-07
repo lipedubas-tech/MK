@@ -86,6 +86,7 @@ A apresentação de verdade continua em `estagio/apresentacao/`. Até agora, nad
 29. **A Katita 30 dias depois (26/11):** ela ainda não apoia a pata, e o Thiago recomendou fisioterapia. Entra o trecho "e. 30 dias depois" na fala (cerca de 30 s)? *(fala-completa, simulado 2.6 e 2.7)*
 30. **A gata da cesariana de emergência (30/11):** entra na defesa? Como frase nas dificuldades (junto do Gatito), como frase no slide "Filhotes", como slide próprio ou não entra? *(casos/gata-cesariana)*
 31. **A contagem até 04/12:** a OSH feita junto com a cesariana conta como castração? *(parte1-clinica/atividades-contagem)*
+32. **Notas do apresentador da v3 (07/12):** colar no Canva as propostas dos slides 10, 11, 13, 21, 24, 26, 27 e 29? E: o horário certo é "9h às 18h" (slide 4) ou "8h às 18h" (nota)? O link "Site" no slide das dificuldades é de propósito? *(ensaio/notas-apresentador-v3)* — *A pendência 30 foi respondida pelo próprio Canva: a cesariana entrou como slide 25, só com o título.*
 
 **Todas as perguntas por pessoa, para levar no celular:** `perguntas/perguntas-por-pessoa.md` (atualizado em 07/12).
 
