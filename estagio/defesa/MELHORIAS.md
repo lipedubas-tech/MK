@@ -65,6 +65,7 @@ uma entrada no fim deste arquivo (nunca apaga as anteriores).
 - [x] **FEITO 07/12 10h41 (`simulado-banca/simulado.md`, seção 13) — Simulado: perguntas dos casos de 30/11 a 04/12** (gata da cesariana, Gatito, retornos, castrações, medicações subcutâneas).
 - [ ] **Ensaio com cronômetro e teste offline da véspera (14/12),** a partir da versão do Canva (decisão de 02/12, PR #127): checklist de links (Katita 3D, modelos 3D) e dos vídeos do plano B.
   - *07/12 13h41: folha do ensaio slide a slide da v3 (`ensaio/ensaio-canva-v3.md`) e checklist da véspera com o teste dos links e dos vídeos (`ensaio/checklist-vespera.md`). Falta: os tempos reais dos ensaios de 12 e 13/12, para refazer a conta.*
+  - *07/12 16h41: a v3 no Canva passou a ter 30 slides (cesariana no 25; dificuldades em lista). Notas do apresentador que não batem com os slides, com o texto proposto para colar, e a conta nova (cerca de 20 min) em `ensaio/notas-apresentador-v3.md`.*
 - [ ] **Montar os slides definitivos (depois do coelho, do site e do filhote, decisão de 26/11).** Um bloco por execução, em PR em rascunho, seguindo o roteiro e o protótipo. Não começar antes de o Felipe liberar.
 
 ## Registro das execuções
@@ -883,3 +884,26 @@ Sem material novo desde as 10h41 (o último commit no branch principal é o merg
 - Continuam abertas: a gata da cesariana (pendência 30), a OSH dela (31), juntar os PRs #127 e #129, o horário no `CLAUDE.md`.
 
 **Próxima sugestão:** se a Cláudia responder, registrar as confirmações. Se não, revisar as notas do apresentador da v3 (slides 13, 21 e 24) numa proposta de texto, em `estagio/defesa/`, para o Felipe colar no Canva.
+
+### 07/12/2026 — 16h41
+
+Sem commit novo no branch principal desde as 13h41 (o último é o merge do PR lipedubas-tech/MK#137). **Material novo no Canva:** a v3 (`DAHcl1wLeiQ`, salva às 16h42 de hoje) tem agora **30 slides**. Entrou o slide 25, "Cesariana de emergência" (foto da gata e só o título; pela nota do Felipe, contar fica a critério dele na hora), e a gata ganhou a 12ª miniatura na seleção de casos. O slide das dificuldades virou a lista "rotina intensa / questão emocional / eutanásia", com um link "Site". Isso responde a pendência 30: a gata entrou como slide próprio. As confirmações da Cláudia ainda não chegaram, então esta execução fez a próxima sugestão: as notas do apresentador.
+
+**Feito:**
+- **`ensaio/notas-apresentador-v3.md` (novo):** li as 30 notas do apresentador e o texto dos slides no Canva (só leitura) e comparei um com o outro.
+  - 4 notas com dado errado ou antigo (★): 13 (ainda fala "do desenho"; a imagem agora é o raio-X depois da cirurgia), 10 (números até 26/11; a proposta usa a contagem até 04/12), 11 (sem a cesariana; cadela "até 25/11" contra "até 27/11" no slide) e 24 (duas sessões na nota, três no slide; não dá para escolher daqui).
+  - Notas incompletas: 21 (ainda conta a eutanásia, que saiu do slide), 25 (acréscimos do simulado: avisar a banca, não arriscar a causa), 26 (a nota é da versão anterior; para cada item da lista, o que o material já tem, sem escrever a fala por ele), 27 (a nota não cita o texto dele), 29 (falta a mãe e o padrasto), 1 (a data já é conhecida) e 4 (horário diferente do slide).
+  - Para cada um, um bloco "Proposta" pronto para colar, com os [a confirmar] mantidos.
+  - A conta nova: **cerca de 20 min** com a cesariana contada, **cerca de 21 min** com o Gatito também. Marco novo no slide 25 (cerca de 18 min 20 s).
+- **`ensaio/ensaio-canva-v3.md`:** aviso no topo de que a v3 tem 30 slides e a numeração antiga vale até o 24.
+- **`LEIAME.md`:** pendência 32 (colar as notas? horário? link "Site"?) e a 30 marcada como respondida pelo Canva.
+- Nada foi alterado no Canva, nos slides ou no código.
+
+**Perguntas para o Felipe:**
+- Posso considerar a pendência 30 fechada (a cesariana entra como slide 25)? E a OSH dela conta como castração (pendência 31)?
+- O horário do estágio: "9h às 18h" (slide 4) ou "8h às 18h" (nota)? E 216 h confere com o termo?
+- O link "Site" no slide das dificuldades é de propósito? O slide 3 diz "Site: não possui".
+- A cadela de 17 anos: foram duas ou três sessões de soro? Em que data foi a terceira?
+
+**Próxima sugestão:** se as respostas da Cláudia chegarem, registrá-las (item das confirmações). Se não, atualizar a seção 13 do simulado para a cesariana como slide próprio (o que dizer se ele passar o slide sem contar) e conferir a data da pintura de Briton Riviere no arquivo da imagem.
+
