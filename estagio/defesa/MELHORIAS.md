@@ -64,6 +64,7 @@ uma entrada no fim deste arquivo (nunca apaga as anteriores).
 - [ ] **Confirmações do último dia (07/12).** Quando o Felipe trouxer as respostas da Cláudia (gata da cesariana, Gatito, castrações, medicações), registrar no diário como acréscimo e completar `casos/gata-cesariana.md`, a contagem e o simulado. Se houver algo novo em 07/12, acrescentar o dia na linha do tempo.
 - [x] **FEITO 07/12 10h41 (`simulado-banca/simulado.md`, seção 13) — Simulado: perguntas dos casos de 30/11 a 04/12** (gata da cesariana, Gatito, retornos, castrações, medicações subcutâneas).
 - [ ] **Ensaio com cronômetro e teste offline da véspera (14/12),** a partir da versão do Canva (decisão de 02/12, PR #127): checklist de links (Katita 3D, modelos 3D) e dos vídeos do plano B.
+  - *07/12 13h41: folha do ensaio slide a slide da v3 (`ensaio/ensaio-canva-v3.md`) e checklist da véspera com o teste dos links e dos vídeos (`ensaio/checklist-vespera.md`). Falta: os tempos reais dos ensaios de 12 e 13/12, para refazer a conta.*
 - [ ] **Montar os slides definitivos (depois do coelho, do site e do filhote, decisão de 26/11).** Um bloco por execução, em PR em rascunho, seguindo o roteiro e o protótipo. Não começar antes de o Felipe liberar.
 
 ## Registro das execuções
@@ -858,3 +859,27 @@ Sem material novo desde as 7h41 (último commit no branch principal: o merge do 
 - Continuam abertas: a gata da cesariana entra (pendência 30)? A OSH dela conta como castração (pendência 31)? Pode juntar os PRs lipedubas-tech/MK#127 e #129?
 
 **Próxima sugestão:** se as respostas da Cláudia chegarem, registrá-las (item das confirmações). Se não, preparar o ensaio com cronômetro sobre a versão do Canva e o checklist do teste offline de 14/12.
+
+### 07/12/2026 — 13h41
+
+Sem material novo desde as 10h41 (o último commit no branch principal é o merge do PR lipedubas-tech/MK#136). As confirmações do último dia ainda dependem das respostas da Cláudia, então esta execução fez o item seguinte da fila: o ensaio e o teste da véspera, a partir da versão do Canva.
+
+**Feito:**
+- **`ensaio/ensaio-canva-v3.md` (novo):** a fala refeita na ordem dos 29 slides da v3 do Canva, com os textos que já existiam (`fala-completa.md` e `casos/`), ajustados ao que cada slide mostra (sem o Bob, sem o corpo do estágio, "Filhotes" sem a eutanásia, as dificuldades e as considerações do jeito do slide). Tabela com palavras, tempo previsto, acumulado e coluna "Seu tempo", com 6 marcos para olhar o cronômetro.
+  - **Total previsto: cerca de 19 min** (1.391 palavras a 100 por minuto, mais 5 s por slide e os 3 links 3D). Com o Gatito, cerca de 19 min 40 s.
+  - Os 3 links 3D custam cerca de 2 min 35 s; a Katita é o maior bloco (2 min 31 s).
+  - Lista de corte (até 15 min 30 s) e o que usar se sobrar tempo.
+- **`ensaio/checklist-vespera.md` (novo):** o teste dos links e dos vídeos, e o checklist de 14/12 e de 15/12.
+  - `modelos-3d.html#katita` e `#castracao` abriram (cerca de 9 s e 13 s).
+  - **`#nodulectomia` travou em "Carregando o modelo 3D..."**: o arquivo que o link abre busca a biblioteca 3D no cdnjs, bloqueado neste teste. Com internet comum deve abrir, mas depende de um site a mais. A versão offline (`animacao-nodulectomia/index.html`) abre sem internet.
+  - Não deu para testar daqui o htmlpreview e o link da Katita (chatgpt.site): ficaram no checklist para 14/12.
+  - Os 3 vídeos do plano B (PR #127) abrem e têm a duração inteira (1 min 26 s, 1 min 59 s e 1 min 58 s): são os completos, não os trechos.
+- Nenhuma peça, slide ou código foi alterado.
+
+**Perguntas para o Felipe:**
+- O tempo da defesa (mínimo e máximo) já saiu? Pela conta, a v3 dá cerca de 19 min.
+- Na v3, "Dúvidas e perguntas?" (27) vem antes dos "Agradecimentos" (28). Quer trocar a ordem?
+- O link da nodulectomia: quer que uma próxima sessão faça o `modelos-3d.html` abrir uma versão que não dependa do cdnjs? É código, então só com a sua liberação, em PR em rascunho.
+- Continuam abertas: a gata da cesariana (pendência 30), a OSH dela (31), juntar os PRs #127 e #129, o horário no `CLAUDE.md`.
+
+**Próxima sugestão:** se a Cláudia responder, registrar as confirmações. Se não, revisar as notas do apresentador da v3 (slides 13, 21 e 24) numa proposta de texto, em `estagio/defesa/`, para o Felipe colar no Canva.
