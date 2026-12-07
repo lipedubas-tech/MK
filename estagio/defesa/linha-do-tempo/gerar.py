@@ -221,6 +221,54 @@ DIAS = [
         ],
         "ideias": [],
     },
+    {
+        "data": "30/11", "titulo": "O retorno do coelho e a gata da cesariana de emergência",
+        "casos": [
+            "Retorno final do coelho com miíase de 25/11: \"ele está bem\". O tratamento nos dias de internamento e a data da alta estão a confirmar.",
+            "Gata em trabalho de parto que não conseguiu concluir; o filhote que saía já estava contaminado com miíase. Na anestesia, convulsão e parada respiratória. A equipe fez a cesariana de emergência e a castração (OSH). A Cláudia tirou dois filhotes com o coração batendo; o Felipe tentou reanimar um deles e uma moça do banho e tosa, o outro. Os dois filhotes morreram, e a gata terminou a cirurgia viva, mas não voltou a respirar. Protocolo, causa da parada e o resto do caso a confirmar com a Cláudia.",
+        ],
+        "reflexoes": [
+            "\"Me afetou bastante, era uma gata tão linda.\" \"Fiz o máximo possível pra aquecer e limpar. Fiquei nervoso e ansioso. Mas no final senti ele esfriando e parou de bater o coração e morreu.\"",
+        ],
+        "ideias": [
+            "Rascunho do caso em `defesa/casos/gata-cesariana.md` (07/12). Se entra na defesa é decisão do Felipe.",
+        ],
+    },
+    {
+        "data": "02/12", "titulo": "Duas castrações",
+        "casos": [
+            "Castração de uma gata e de um cachorro. Técnica, quem operou, quem anestesiou e o papel do Felipe a registrar. (01/12: \"nada de muito relevante\".)",
+        ],
+        "reflexoes": [],
+        "ideias": [
+            "A versão de trabalho da defesa passa a ser a do Canva (PR em rascunho lipedubas-tech/MK#127): layout do coelho nos casos e nada de frases de efeito.",
+        ],
+    },
+    {
+        "data": "03/12", "titulo": "O Gatito",
+        "casos": [
+            "O gato de rua branco do dia 02 (29/10), a quem o Felipe chamava de Gatito, teve alta para o Gatil dos resgatados e estava muito bem; o Felipe o visitou umas três vezes. Em 03/12 voltou com parada cardíaca, com acesso venoso, e morreu no mesmo dia. Motivo da volta, conduta e causa provável a confirmar com a Cláudia.",
+            "As fotos deste dia juntam a história inteira dele: internado (data a confirmar), no gatil (04/11 e outras visitas) e o último dia. O vídeo do story (a mão sob o vidro) está em `fotos/gatito/03`.",
+        ],
+        "reflexoes": [
+            "Foi o gato com quem o Felipe começou a gostar de gatos: \"quando eu fui no gatil a primeira vez ele me reconheceu e foi nos meus pés.\" \"Ele era muito carinhoso.\"",
+        ],
+        "ideias": [
+            "Decisão do Felipe (03/12): a história do Gatito entra nas \"Dificuldades encontradas\", contada por ele. Slide só com as fotos e o vídeo em `defesa/homenagem-gatito/` (PR lipedubas-tech/MK#129).",
+        ],
+    },
+    {
+        "data": "04/12", "titulo": "O retorno da cadela da axila e dois gatos castrados",
+        "casos": [
+            "Retorno da cadela preta idosa da nodulectomia na axila de 17/11: \"está bem, já está crescendo pelo na cicatriz\". Avaliação da cicatrização a confirmar com a Cláudia.",
+            "Castração de dois gatos machos (orquiectomia), operados pela Cláudia. Quem anestesiou e o papel do Felipe a registrar.",
+            "A Cláudia deixou o Felipe aplicar medicações subcutâneas em animais anestesiados. Quais e em quais animais, a confirmar.",
+        ],
+        "reflexoes": [],
+        "ideias": [
+            "O retorno fecha a história da nodulectomia de 17/11 (a mesma da animação 3D): da cirurgia à cicatriz com pelo.",
+        ],
+    },
 ]
 
 # Pastas de fotos -> dia da linha do tempo
@@ -237,6 +285,9 @@ PASTA_DIA = {
     "fotos/dia-24-11": "24/11",
     "fotos/dia-25-11": "25/11",
     "fotos/dia-26-11": "26/11",
+    "fotos/dia-30-11": "30/11",
+    "fotos/gatito": "03/12",
+    "fotos/dia-04-12": "04/12",
     "fotos/dia-19-11": "19/11",
     "animacao-osh/referencias": "17/11",
     "animacao-nodulectomia/referencias": "17/11",
@@ -252,6 +303,7 @@ SENSIVEIS = {
     "fotos/dia-23-11/01", "fotos/dia-23-11/02", "fotos/dia-23-11/03",
     "fotos/dia-26-11/01", "fotos/dia-26-11/02",
     "fotos/dia-26-11/04", "fotos/dia-26-11/05", "fotos/dia-26-11/06",
+    "fotos/gatito/05", "fotos/gatito/06", "fotos/gatito/07", "fotos/gatito/08",
 }
 
 

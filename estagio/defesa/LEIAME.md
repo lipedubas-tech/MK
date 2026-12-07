@@ -22,10 +22,11 @@
 | `casos/cadela-17-anos-renal.md` | A cadela de 17 anos da fluidoterapia, acompanhada de 29/10 a 25/11: slide, fala e perguntas | 25/11 |
 | `casos/filhote-parvovirose.md` | O filhote com parvovirose: a doença que "não aparecia mais" apareceu. Frase ou slide, e a tabela de acompanhamento | 26/11 |
 | `cronograma/ate-15-12.md` | O calendário até 15/12 e as decisões com prazo | 26/11 |
+| `casos/gata-cesariana.md` | A gata da cesariana de emergência (30/11): o registro, quatro opções de lugar com o custo em tempo e as perguntas da banca. Entrar ou não é decisão do Felipe | 07/12 |
 | `casos/coelho-miiase.md` | **O coelho com miíase (entra na defesa, decisão de 25/11):** slide, fala, "o pelo escondia" e perguntas | 25/11 |
 | `eixos/comparativo.md` | Os 5 eixos e a tese comparados. Decidido: todos, em camadas | 19/11 |
 | `pesquisa/relatorio.md` | A pesquisa aprofundada e as propostas P1 a P15 | 19/11 |
-| `linha-do-tempo/` | A página e o PDF do estágio dia a dia, com 119 fotos | 19/11 |
+| `linha-do-tempo/` | A página e o PDF do estágio dia a dia, com 167 fotos, até 04/12 | 07/12 |
 | `odisseu-argos/` | A gravura de Flaxman (domínio público) e 3 variantes de slide | 19/11 |
 | `corpo-do-estagio/` | O cão e o gato com cada caso marcado no corpo; página e imagem | 19/11 |
 | `simulado-banca/simulado.md` | Cerca de 35 perguntas prováveis, com as respostas tiradas do material | 20/11 |
@@ -83,8 +84,10 @@ A apresentação de verdade continua em `estagio/apresentacao/`. Até agora, nad
 27. **O filhote com parvovirose e o coelho: qual veio primeiro?** As fotos dizem filhote às 16h31 e coelho às 18h33, e você disse que o cachorro foi depois. Isso importa para a resposta sobre biossegurança. *(privacidade)*
 28. **A nodulectomia de 24/11** (animal, local, técnica) e **a faixa no pescoço do cão preto** de 25/11 (bandagem ou colar?). *(atividades-contagem)*
 29. **A Katita 30 dias depois (26/11):** ela ainda não apoia a pata, e o Thiago recomendou fisioterapia. Entra o trecho "e. 30 dias depois" na fala (cerca de 30 s)? *(fala-completa, simulado 2.6 e 2.7)*
+30. **A gata da cesariana de emergência (30/11):** entra na defesa? Como frase nas dificuldades (junto do Gatito), como frase no slide "Filhotes", como slide próprio ou não entra? *(casos/gata-cesariana)*
+31. **A contagem até 04/12:** a OSH feita junto com a cesariana conta como castração? *(parte1-clinica/atividades-contagem)*
 
-**Todas as perguntas por pessoa, para levar no celular:** `perguntas/perguntas-por-pessoa.md` (atualizado em 25/11).
+**Todas as perguntas por pessoa, para levar no celular:** `perguntas/perguntas-por-pessoa.md` (atualizado em 07/12).
 
 ## Como pedir uma mudança
 
