@@ -69,6 +69,7 @@ uma entrada no fim deste arquivo (nunca apaga as anteriores).
   - *07/12 19h41: o slide 25 (cesariana) no simulado, com os três jeitos de passar por ele (seção 13, no fim), e a legenda da pintura do slide 27 conferida (1885 ou 1873, em `ensaio/notas-apresentador-v3.md`).*
   - *07/12 22h41: a folha de uma página com as respostas de emergência, para ler na véspera e levar no bolso (`ensaio/respostas-de-emergencia.html` e `.pdf`).*
   - *08/12 7h41: a folha do cronômetro dos 30 slides da v3, de uma página, com o previsto, o acumulado, 6 marcos e colunas para os ensaios de 12/12 e 13/12 (`ensaio/folha-cronometro-v3.html` e `.pdf`). Falta: os tempos reais dos ensaios.*
+  - *08/12 10h41: a fala slide a slide (`ensaio/ensaio-canva-v3.md`) passou para os 30 slides: tabela igual à da folha do cronômetro, slide 25 (cesariana) com os três jeitos, slide 26 com o material dos três itens, os seguintes renumerados. Falta: os tempos reais dos ensaios.*
 - [ ] **Montar os slides definitivos (depois do coelho, do site e do filhote, decisão de 26/11).** Um bloco por execução, em PR em rascunho, seguindo o roteiro e o protótipo. Não começar antes de o Felipe liberar.
 
 ## Registro das execuções
@@ -981,3 +982,25 @@ Sem commit novo no branch principal desde as 22h41 (o último é o merge do PR l
 **PR:** lipedubas-tech/MK#141 (só `estagio/defesa/`, juntado).
 
 **Próxima sugestão (10h41):** se a Cláudia responder, registrar as confirmações. Se não, conferir a folha de emergência e a do cronômetro lado a lado com a v3 do Canva (se ela mudar) e preparar a versão de 30 slides da fala completa em `ensaio-canva-v3.md` (só a renumeração e os slides 25 e 26, sem reescrever a fala).
+
+### 08/12/2026 — 10h41
+
+Sem commit novo no branch principal desde as 7h41 (o último é o merge do PR lipedubas-tech/MK#141). Os PRs abertos são os mesmos (#1, #125, #127, #129); os branches `claude/slides-defesa` e `claude/site-mundo-animal-dados` que apareceram no fetch são de 29/11 e não trazem material novo. A v3 do Canva aparece salva às 7h42 (logo depois da leitura da execução anterior), e o texto dos slides 11 e 24 a 27 está igual ao registrado. As respostas da Cláudia ainda não chegaram, então esta execução fez a sugestão anterior.
+
+**Feito:**
+- **`ensaio/ensaio-canva-v3.md` (atualizado para os 30 slides):**
+  - A tabela da conta agora tem 30 linhas e bate com a `folha-cronometro-v3.pdf`: **cerca de 20 min 08 s**, com o marco novo no slide 25 (18:18). Os slides 26, 28 e 29 usam a estimativa das notas, com uma nota dizendo que não é contagem de palavras.
+  - O slide 25 (cesariana) entrou com os três jeitos de passar por ele e o texto do jeito A, que já estava no simulado (seção 13). A causa e a reanimação continuam [a confirmar].
+  - O slide 26 (dificuldades) mostra o que o material já tem para cada um dos três itens, e a fala antiga fica como ponto de partida. A fala nova é sua.
+  - Os slides seguintes foram renumerados (27 e 28–30). O slide 11 ganhou a versão da fala com os doze casos, e a lista de corte ganhou a cesariana em uma frase (cortando tudo, cerca de 16 min).
+  - As outras falas não foram reescritas.
+- Nada foi alterado no Canva, nos slides, no código ou nas informações puras.
+
+**Perguntas para o Felipe:**
+- No slide 25: vai contar, dizer uma frase ou passar em silêncio? (pendência 34)
+- Continuam abertas: o tempo da defesa com a Fran, a legenda da pintura (33), a OSH da cesariana (31), o horário, o link "Site" e as sessões da cadela de 17 anos (32), e juntar os PRs #127 e #129.
+
+**PR:** (preenchido depois do push)
+
+**Próxima sugestão (13h41):** se a Cláudia responder, registrar as confirmações. Se não, conferir o `checklist-vespera.md` com a v3 de 30 slides (os links dos slides 13, 17, 18 e o "Site" do 26) e testar de novo cada link sem cache, anotando o tempo de carregamento.
+
