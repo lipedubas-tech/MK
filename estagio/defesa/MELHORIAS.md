@@ -1000,7 +1000,7 @@ Sem commit novo no branch principal desde as 7h41 (o último é o merge do PR li
 - No slide 25: vai contar, dizer uma frase ou passar em silêncio? (pendência 34)
 - Continuam abertas: o tempo da defesa com a Fran, a legenda da pintura (33), a OSH da cesariana (31), o horário, o link "Site" e as sessões da cadela de 17 anos (32), e juntar os PRs #127 e #129.
 
-**PR:** (preenchido depois do push)
+**PR:** lipedubas-tech/MK#142 (só `estagio/defesa/`, juntado).
 
 **Próxima sugestão (13h41):** se a Cláudia responder, registrar as confirmações. Se não, conferir o `checklist-vespera.md` com a v3 de 30 slides (os links dos slides 13, 17, 18 e o "Site" do 26) e testar de novo cada link sem cache, anotando o tempo de carregamento.
 
