@@ -71,6 +71,7 @@ uma entrada no fim deste arquivo (nunca apaga as anteriores).
   - *08/12 7h41: a folha do cronômetro dos 30 slides da v3, de uma página, com o previsto, o acumulado, 6 marcos e colunas para os ensaios de 12/12 e 13/12 (`ensaio/folha-cronometro-v3.html` e `.pdf`). Falta: os tempos reais dos ensaios.*
   - *08/12 10h41: a fala slide a slide (`ensaio/ensaio-canva-v3.md`) passou para os 30 slides: tabela igual à da folha do cronômetro, slide 25 (cesariana) com os três jeitos, slide 26 com o material dos três itens, os seguintes renumerados. Falta: os tempos reais dos ensaios.*
   - *08/12 13h41: o `checklist-vespera.md` conferido com os 4 links da v3 (13, 17, 18 e o "Site" do 26). O site abre no modo de revisão, com as marcas "a confirmar" visíveis: esconder na véspera (pendência 35). Falta: os tempos reais dos ensaios e o teste na rede da sala.*
+  - *08/12 16h41: a folha de emergência ganhou duas respostas do slide 26 (quem decide e faz a eutanásia; "o site está no ar?", com o "Site: não possui" do slide 3) e continua em uma página; a folha do cronômetro lembra "+ 0:30 se abrir o Site".*
 - [ ] **Montar os slides definitivos (depois do coelho, do site e do filhote, decisão de 26/11).** Um bloco por execução, em PR em rascunho, seguindo o roteiro e o protótipo. Não começar antes de o Felipe liberar.
 
 ## Registro das execuções
@@ -1027,3 +1028,23 @@ Sem commit novo no branch principal desde as 10h41 (o último é o merge do PR l
 
 **Próxima sugestão (16h41):** se a Cláudia responder, registrar as confirmações. Se não, conferir a `respostas-de-emergencia` e a `folha-cronometro-v3` com o que mudou hoje (o "Site" do slide 26: o que dizer se a banca perguntar se o site está no ar).
 
+### 08/12/2026 — 16h41
+
+Sem commit novo no branch principal desde as 13h41 (o último é o merge do PR lipedubas-tech/MK#143). Os PRs abertos são os mesmos (#1, #125, #127, #129). A v3 do Canva aparece salva às 13h42 e o texto dos slides 3 e 26 está igual ao registrado ("Site: não possui" no 3; os três itens e o link "Site" no 26). As respostas da Cláudia ainda não chegaram, então esta execução fez a sugestão anterior.
+
+**Feito:**
+- **`ensaio/respostas-de-emergencia.html` e `.pdf` (atualizados):** a folha só tinha o Gatito no slide 26. Entraram duas linhas novas:
+  - **Eutanásia** (o terceiro item do slide): "É ato do médico veterinário, decidido com o tutor. Eu acompanhei." O protocolo fica na frase 2, e não se conta a decisão de nenhum tutor (simulado, seção 9).
+  - **O site (slides 3 e 26):** se a banca perguntar se o site está no ar, a resposta segura sai do `site-mundo-animal/site/LEIAME.md`: ainda não está publicado; é uma proposta montada a partir do Instagram público da clínica, construída com o Claude; o que está em amarelo depende da confirmação da clínica e da autorização das pessoas, e por isso a ficha diz "não possui". Se a clínica já viu ou pediu o site está **[a confirmar]**: o material não diz.
+  - Para caber numa página, a letra baixou de 8,2 para 7,9 pt. O PDF foi aberto e conferido: uma página A4.
+- **`ensaio/folha-cronometro-v3.html` e `.pdf`:** no slide 26, o lembrete "se abrir o Site: + 0:30" (o tempo do plano de 24/11). O total previsto não mudou, porque mostrar o site é decisão sua. Conferido: continua em uma página.
+- Nada foi alterado no Canva, nos slides, no site, no código ou nas informações puras.
+
+**Perguntas para o Felipe:**
+- A Tamiris, a Cláudia ou o Rangel já viram o site? Se a banca perguntar "a clínica pediu?", a resposta da folha depende disso.
+- No slide 26, o site aparece com as marcas "a confirmar" ou sem elas? Posso corrigir a linha do CSS da Tamiris num PR em rascunho? (pendência 35)
+- Continuam abertas: o tempo da defesa com a Fran, o slide 25 (34), a legenda da pintura (33), a OSH da cesariana (31), o horário e as sessões da cadela de 17 anos (32), e juntar os PRs #127 e #129.
+
+**PR:** lipedubas-tech/MK#144 (só `estagio/defesa/`, juntado).
+
+**Próxima sugestão (19h41):** se a Cláudia responder, registrar as confirmações e tirar os [a confirmar] respondidos das duas folhas. Se não, conferir a folha de emergência com as perguntas da professora Talita (simulado, seção 12): a parte humana e histórica (Argos, São Francisco, a história do Rangel) tem resposta segura em todos os slides em que pode aparecer?
