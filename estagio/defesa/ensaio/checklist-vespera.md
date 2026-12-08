@@ -35,12 +35,13 @@ Os três abrem e têm a duração inteira. **São os vídeos completos**: na def
 **Material**
 - [ ] Baixar a v3 do Canva em **PDF** e em **PPTX** para o pendrive (o Canva sem internet não abre).
 - [ ] No pendrive: a pasta `estagio/` inteira, a `katita-3d/` e a `castracao-osh/` (os caminhos das fotos dependem delas), os 3 vídeos do plano B e o vídeo do Gatito, se ele entrar (`homenagem-gatito/video-gatito-recorte.mp4`, PR #129).
-- [ ] Abrir o PDF da v3 no computador da sala e conferir as 29 páginas.
+- [ ] Abrir o PDF da v3 no computador da sala e conferir as **30** páginas (a v3 passou de 29 para 30 em 07/12, com a cesariana no slide 25).
 
 **Links (na rede que vai usar no dia)**
 - [ ] Slide 13: o link da Katita abre? Quanto tempo leva? Chega na parte da cirurgia?
 - [ ] Slide 17: o link da castração abre o modelo da gata?
 - [ ] Slide 18: o link da nodulectomia abre **e o modelo aparece** (não fica em "Carregando")?
+- [ ] Slide 26: o link "Site" abre o site da Mundo Animal? **Esconder os itens a confirmar** (ver a atualização de 08/12, abaixo).
 - [ ] Se algum falhar: usar o vídeo do plano B ou a versão do computador (`katita-3d/dist/katita-offline.html`, `castracao-osh/osh-3d.html`, `estagio/animacao-nodulectomia/index.html`).
 
 **No computador da sala**
@@ -57,6 +58,44 @@ Os três abrem e têm a duração inteira. **São os vídeos completos**: na def
 
 ## No dia 15/12, antes de começar
 
-- [ ] Abrir os 3 links 3D em abas, com o modelo já carregado.
+- [ ] Abrir os 3 links 3D e o "Site" em abas, com tudo já carregado (no site, conferir que o botão no canto diz "ocultos").
 - [ ] Deixar o PDF da v3 e a pasta dos vídeos abertos, minimizados.
 - [ ] Água e a folha do ensaio com os marcos (◆).
+
+## Atualização de 08/12/2026, às 13h41: os links da v3 de 30 slides
+
+Lido direto do Canva (somente leitura): a v3 tem **30 slides**, salva pela última vez em 08/12 às 10h42. São **quatro links**, não três:
+
+| Slide | Texto do link | Para onde vai | Versão |
+|---|---|---|---|
+| 13 | Katita · Explorar a fratura em 3D | site externo (`katita-caso-3d…chatgpt.site/#cirurgia`) | fora do GitHub |
+| 17 | Castração da gata · Abrir modelo 3D | htmlpreview → `modelos-3d.html#castracao` | fixa (commit `44875d5`, modelo do `c8cc38b`) |
+| 18 | Nodulectomia · Abrir modelo 3D | htmlpreview → `modelos-3d.html#nodulectomia` | fixa (mesmos commits) |
+| 26 | Site | raw.githack → `site-mundo-animal/site/index.html` | **muda**: abre a versão mais nova do branch principal |
+
+Os links 17 e 18 apontam para versões fixas: nada que for juntado até o dia 15 muda o que eles mostram. O "Site" acompanha o branch principal, então qualquer mudança no site que for juntada até lá aparece na defesa.
+
+### Teste de hoje (Chromium, 1280 × 720)
+
+Os sites htmlpreview, raw.githack, chatgpt.site e cdnjs continuam bloqueados nesta máquina; só o GitHub abre. Por isso os links foram testados abrindo a mesma página que eles abrem, direto do repositório:
+
+- **Castração (slide 17):** o modelo da gata apareceu em cerca de **1 s** depois de a página abrir (duas tentativas), sem erros. Os 13 s de 07/12 incluíam o caminho todo; com o htmlpreview no meio, conte com 5 a 15 s.
+- **Nodulectomia (slide 18):** igual a 07/12, ficou em "Carregando" porque a biblioteca 3D vem do cdnjs, bloqueado aqui. O erro é `THREE is not defined`. Com internet comum deve abrir, mas continua sendo o link mais frágil: **teste no dia 14 na rede da sala** e deixe o vídeo `nodulectomia-3d.mp4` pronto.
+- **Site (slide 26):** abriu em menos de 1 s, sem erros, mesmo sem internet (só as fontes do Google não carregam; o navegador usa outra parecida). Com a data de 15/12, a faixa e a seção da **Black Friday somem sozinhas** (o site as esconde a partir de 08/12). **Mas o site abre no modo de revisão:**
+  - no topo, uma faixa amarela: *"Versão de produção, ainda não publicada. O que está marcado em amarelo precisa ser confirmado pela clínica."*;
+  - 10 marcas amarelas pelo meio da página ("itens e preços a confirmar", "nome e CRMV a confirmar", "confirmar" ao lado do telefone…);
+  - um botão no canto de baixo à esquerda: "Itens a confirmar: visíveis".
+
+### O que fazer com o modo de revisão
+
+Clicar uma vez no botão do canto ("Itens a confirmar: visíveis") esconde a faixa e as marcas, e **o navegador guarda a escolha**: depois de recarregar, o site continua sem as marcas. Então, **na véspera, no computador da sala e no navegador que vai usar**, abra o link do slide 26 e clique no botão uma vez. Se o computador for outro no dia, repita antes de começar.
+
+Mostrar com as marcas também tem argumento (é um protótipo, e a faixa diz isso com honestidade). **A escolha é sua.**
+
+**Um defeito pequeno no site:** com as marcas escondidas, ainda aparece "função a confirmar" embaixo do nome da Tamiris, na seção da equipe. A causa é uma linha do CSS (`.funcao{display:block}` vem depois de `.conf{display:none}` e ganha). A correção seria acrescentar `.funcao.conf{display:none}` em `site-mundo-animal/site/css/estilo.css`, mas isso é código: só com a sua autorização, em PR em rascunho. Enquanto isso, se a banca rolar até a equipe, a frase aparece.
+
+### Itens novos no checklist
+
+- [ ] Dia 14, no computador da sala: abrir o link "Site" do slide 26 e clicar uma vez em "Itens a confirmar" (ou decidir mostrar com as marcas).
+- [ ] Dia 14: a seção Black Friday não aparece (deve ter sumido sozinha).
+- [ ] Não juntar mudanças no site entre 14 e 15/12 sem testar o link de novo.

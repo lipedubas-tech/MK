@@ -70,6 +70,7 @@ uma entrada no fim deste arquivo (nunca apaga as anteriores).
   - *07/12 22h41: a folha de uma página com as respostas de emergência, para ler na véspera e levar no bolso (`ensaio/respostas-de-emergencia.html` e `.pdf`).*
   - *08/12 7h41: a folha do cronômetro dos 30 slides da v3, de uma página, com o previsto, o acumulado, 6 marcos e colunas para os ensaios de 12/12 e 13/12 (`ensaio/folha-cronometro-v3.html` e `.pdf`). Falta: os tempos reais dos ensaios.*
   - *08/12 10h41: a fala slide a slide (`ensaio/ensaio-canva-v3.md`) passou para os 30 slides: tabela igual à da folha do cronômetro, slide 25 (cesariana) com os três jeitos, slide 26 com o material dos três itens, os seguintes renumerados. Falta: os tempos reais dos ensaios.*
+  - *08/12 13h41: o `checklist-vespera.md` conferido com os 4 links da v3 (13, 17, 18 e o "Site" do 26). O site abre no modo de revisão, com as marcas "a confirmar" visíveis: esconder na véspera (pendência 35). Falta: os tempos reais dos ensaios e o teste na rede da sala.*
 - [ ] **Montar os slides definitivos (depois do coelho, do site e do filhote, decisão de 26/11).** Um bloco por execução, em PR em rascunho, seguindo o roteiro e o protótipo. Não começar antes de o Felipe liberar.
 
 ## Registro das execuções
@@ -1003,4 +1004,26 @@ Sem commit novo no branch principal desde as 7h41 (o último é o merge do PR li
 **PR:** lipedubas-tech/MK#142 (só `estagio/defesa/`, juntado).
 
 **Próxima sugestão (13h41):** se a Cláudia responder, registrar as confirmações. Se não, conferir o `checklist-vespera.md` com a v3 de 30 slides (os links dos slides 13, 17, 18 e o "Site" do 26) e testar de novo cada link sem cache, anotando o tempo de carregamento.
+
+### 08/12/2026 — 13h41
+
+Sem commit novo no branch principal desde as 10h41 (o último é o merge do PR lipedubas-tech/MK#142). Os PRs abertos são os mesmos (#1, #125, #127, #129). A v3 do Canva aparece salva às 10h42 e o texto dos slides 13, 17, 18 e 26 está igual ao registrado. As respostas da Cláudia ainda não chegaram, então esta execução fez a sugestão anterior.
+
+**Feito:**
+- **`ensaio/checklist-vespera.md` (atualizado):** conferido com a v3 de 30 slides, lida do Canva (somente leitura).
+  - São **quatro links**, não três: Katita (13), castração (17), nodulectomia (18) e o **"Site" (26)**, que não estava no checklist. A tabela nova mostra para onde vai cada um. Os links 17 e 18 apontam para versões fixas; o "Site" abre a versão mais nova do branch principal.
+  - Teste de hoje: a castração apareceu em cerca de 1 s depois de a página abrir; a nodulectomia continua dependendo do cdnjs (bloqueado aqui, então teste na rede da sala); o site abre em menos de 1 s, mesmo sem internet, e a Black Friday some sozinha a partir de 08/12.
+  - **O achado:** o site abre no **modo de revisão**, com a faixa amarela "Versão de produção, ainda não publicada" e 10 marcas "a confirmar" (telefone, responsável técnico, preços). Um clique no botão do canto esconde tudo, e o navegador guarda a escolha. O checklist diz como fazer na véspera.
+  - **Um defeito pequeno no site:** com as marcas escondidas, "função a confirmar" continua aparecendo embaixo da Tamiris. A correção é uma linha de CSS, mas é código: não foi feita, fica para você autorizar.
+  - "29 páginas" virou 30 no checklist, e os itens do slide 26 entraram na véspera e no dia.
+- **`LEIAME.md`:** pendência 35 (o modo de revisão e a correção do CSS).
+- Nada foi alterado no Canva, nos slides, no site, no código ou nas informações puras.
+
+**Perguntas para o Felipe:**
+- No slide 26, o site aparece com as marcas "a confirmar" ou sem elas? Posso corrigir a linha do CSS da Tamiris num PR em rascunho? (pendência 35)
+- Continuam abertas: o tempo da defesa com a Fran, o slide 25 (34), a legenda da pintura (33), a OSH da cesariana (31), o horário e as sessões da cadela de 17 anos (32), e juntar os PRs #127 e #129.
+
+**PR:** lipedubas-tech/MK#143 (só `estagio/defesa/`, juntado).
+
+**Próxima sugestão (16h41):** se a Cláudia responder, registrar as confirmações. Se não, conferir a `respostas-de-emergencia` e a `folha-cronometro-v3` com o que mudou hoje (o "Site" do slide 26: o que dizer se a banca perguntar se o site está no ar).
 

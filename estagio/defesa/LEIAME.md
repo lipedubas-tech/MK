@@ -89,6 +89,7 @@ A apresentação de verdade continua em `estagio/apresentacao/`. Até agora, nad
 32. **Notas do apresentador da v3 (07/12):** colar no Canva as propostas dos slides 10, 11, 13, 21, 24, 26, 27 e 29? E: o horário certo é "9h às 18h" (slide 4) ou "8h às 18h" (nota)? O link "Site" no slide das dificuldades é de propósito? *(ensaio/notas-apresentador-v3)* — *A pendência 30 foi respondida pelo próprio Canva: a cesariana entrou como slide 25, só com o título.*
 33. **Legenda da pintura do slide 27 (07/12):** "1885" ou "1873"? A Wikipédia registra a pintura de Rivière como "Argus", 1873; 1885 só aparece em reproduções. Manter, trocar ou tirar o ano? E escrever "Rivière" com acento? *(ensaio/notas-apresentador-v3, slide 27)*
 34. **Slide 25 (cesariana):** contar, dizer uma frase ou passar em silêncio? Os três jeitos, com o texto e as perguntas prováveis, estão no fim da seção 13 do simulado. *(simulado-banca/simulado)*
+35. **O link "Site" do slide 26 (08/12):** o site abre no modo de revisão (faixa amarela e 10 marcas "a confirmar"). Esconder as marcas na véspera, clicando uma vez no botão do canto, ou mostrar assim? E: autoriza corrigir a linha do CSS que deixa "função a confirmar" visível embaixo da Tamiris mesmo com as marcas escondidas (PR em rascunho)? *(ensaio/checklist-vespera.md, atualização de 08/12)*
 
 **Todas as perguntas por pessoa, para levar no celular:** `perguntas/perguntas-por-pessoa.md` (atualizado em 07/12).
 
