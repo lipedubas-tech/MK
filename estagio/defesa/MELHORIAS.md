@@ -363,6 +363,8 @@ uma entrada no fim deste arquivo (nunca apaga as anteriores).
 - Gravar os vídeos do plano B?
 - Aplicar o formato do protótipo nos outros slides?
 
+**PR:** lipedubas-tech/MK#140 (só `estagio/defesa/`, juntado).
+
 **Próxima sugestão (amanhã, 7h41):** sem decisão nova do Felipe, melhorar o que já existe. Por exemplo, revisar o roteiro com os 48 s medidos da Katita e corrigir a soma do orçamento das animações no `tempo-animacoes.md`. Com a decisão dele, aplicar o protótipo na apresentação, em PR em rascunho.
 
 **Envio:** o WhatsApp continua sem a chave do CallMeBot nesta sessão, então o resumo foi pelo Gmail.
@@ -527,6 +529,8 @@ uma entrada no fim deste arquivo (nunca apaga as anteriores).
 - aprovar ou não o formato do protótipo;
 - as fotos da Yasmin;
 - o tempo da defesa.
+
+**PR:** lipedubas-tech/MK#140 (só `estagio/defesa/`, juntado).
 
 **Próxima sugestão (amanhã, 7h41):** as execuções sem decisão nova começam a render pouco. Sugestão ao Felipe: diminuir a frequência no fim de semana, ou responder 2 ou 3 decisões para destravar o protótipo na apresentação. Sem resposta, a execução de amanhã faz uma revisão leve (links e caminhos dos arquivos citados nos documentos).
 
@@ -951,5 +955,7 @@ Sem commit novo no branch principal desde as 19h41 (o último é o merge do PR l
 **Perguntas para o Felipe:**
 - Continuam abertas: a legenda da pintura (pendência 33), o jeito de passar pelo slide 25 (34), a OSH da cesariana (31), o horário, o link "Site" e as sessões da cadela de 17 anos (32), e juntar os PRs #127 e #129.
 - A folha diz "fim do século XIX" se perguntarem o ano da pintura. Serve até você decidir a legenda?
+
+**PR:** lipedubas-tech/MK#140 (só `estagio/defesa/`, juntado).
 
 **Próxima sugestão (amanhã, 7h41):** se a Cláudia responder, registrar as confirmações e atualizar a folha de emergência (tirar os [a confirmar] respondidos). Se não, conferir a fala do slide 26 (dificuldades): a nota ainda fala de "duas dificuldades" e o slide lista três.
