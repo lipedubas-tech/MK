@@ -978,6 +978,6 @@ Sem commit novo no branch principal desde as 22h41 (o último é o merge do PR l
 - O tempo da defesa (mínimo e máximo) já saiu com a Fran? A folha usa 25–30 min como referência.
 - Continuam abertas: a legenda da pintura (33), o jeito de passar pelo slide 25 (34), a OSH da cesariana (31), o horário, o link "Site" e as sessões da cadela de 17 anos (32), e juntar os PRs #127 e #129.
 
-**PR:** lipedubas-tech/MK#PRNUM (só `estagio/defesa/`, juntado).
+**PR:** lipedubas-tech/MK#141 (só `estagio/defesa/`, juntado).
 
 **Próxima sugestão (10h41):** se a Cláudia responder, registrar as confirmações. Se não, conferir a folha de emergência e a do cronômetro lado a lado com a v3 do Canva (se ela mudar) e preparar a versão de 30 slides da fala completa em `ensaio-canva-v3.md` (só a renumeração e os slides 25 e 26, sem reescrever a fala).
