@@ -1070,6 +1070,6 @@ Sem commit novo no branch principal desde as 16h41 (o último é o merge do PR l
 - Você sabe o sobrenome da professora Talita e quem mais está na banca?
 - Continuam abertas: a clínica já viu o site?, o CSS da Tamiris (35), o slide 25 (34), a legenda da pintura (33), a OSH da cesariana (31), as sessões da cadela de 17 anos (32), o tempo da defesa com a Fran, e juntar os PRs #127 e #129.
 
-**PR:** (preenchido abaixo)
+**PR:** lipedubas-tech/MK#145 (só `estagio/defesa/`, juntado).
 
 **Próxima sugestão (22h41):** se a Cláudia responder, registrar as confirmações. Se não, conferir a fala dos slides 2 e 12 (`ensaio-canva-v3.md`) com os termos que uma pessoa de fora da veterinária não conhece (seção 12 do simulado: cada termo técnico com uma frase simples na primeira vez), e listar os que faltam explicar, sem reescrever as falas.
