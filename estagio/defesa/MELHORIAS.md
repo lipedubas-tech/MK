@@ -1045,6 +1045,6 @@ Sem commit novo no branch principal desde as 13h41 (o último é o merge do PR l
 - No slide 26, o site aparece com as marcas "a confirmar" ou sem elas? Posso corrigir a linha do CSS da Tamiris num PR em rascunho? (pendência 35)
 - Continuam abertas: o tempo da defesa com a Fran, o slide 25 (34), a legenda da pintura (33), a OSH da cesariana (31), o horário e as sessões da cadela de 17 anos (32), e juntar os PRs #127 e #129.
 
-**PR:** (a preencher)
+**PR:** lipedubas-tech/MK#144 (só `estagio/defesa/`, juntado).
 
 **Próxima sugestão (19h41):** se a Cláudia responder, registrar as confirmações e tirar os [a confirmar] respondidos das duas folhas. Se não, conferir a folha de emergência com as perguntas da professora Talita (simulado, seção 12): a parte humana e histórica (Argos, São Francisco, a história do Rangel) tem resposta segura em todos os slides em que pode aparecer?
