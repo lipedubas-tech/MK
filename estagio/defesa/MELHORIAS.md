@@ -67,6 +67,7 @@ uma entrada no fim deste arquivo (nunca apaga as anteriores).
   - *07/12 13h41: folha do ensaio slide a slide da v3 (`ensaio/ensaio-canva-v3.md`) e checklist da véspera com o teste dos links e dos vídeos (`ensaio/checklist-vespera.md`). Falta: os tempos reais dos ensaios de 12 e 13/12, para refazer a conta.*
   - *07/12 16h41: a v3 no Canva passou a ter 30 slides (cesariana no 25; dificuldades em lista). Notas do apresentador que não batem com os slides, com o texto proposto para colar, e a conta nova (cerca de 20 min) em `ensaio/notas-apresentador-v3.md`.*
   - *07/12 19h41: o slide 25 (cesariana) no simulado, com os três jeitos de passar por ele (seção 13, no fim), e a legenda da pintura do slide 27 conferida (1885 ou 1873, em `ensaio/notas-apresentador-v3.md`).*
+  - *07/12 22h41: a folha de uma página com as respostas de emergência, para ler na véspera e levar no bolso (`ensaio/respostas-de-emergencia.html` e `.pdf`).*
 - [ ] **Montar os slides definitivos (depois do coelho, do site e do filhote, decisão de 26/11).** Um bloco por execução, em PR em rascunho, seguindo o roteiro e o protótipo. Não começar antes de o Felipe liberar.
 
 ## Registro das execuções
@@ -362,6 +363,8 @@ uma entrada no fim deste arquivo (nunca apaga as anteriores).
 - Gravar os vídeos do plano B?
 - Aplicar o formato do protótipo nos outros slides?
 
+**PR:** lipedubas-tech/MK#140 (só `estagio/defesa/`, juntado).
+
 **Próxima sugestão (amanhã, 7h41):** sem decisão nova do Felipe, melhorar o que já existe. Por exemplo, revisar o roteiro com os 48 s medidos da Katita e corrigir a soma do orçamento das animações no `tempo-animacoes.md`. Com a decisão dele, aplicar o protótipo na apresentação, em PR em rascunho.
 
 **Envio:** o WhatsApp continua sem a chave do CallMeBot nesta sessão, então o resumo foi pelo Gmail.
@@ -526,6 +529,8 @@ uma entrada no fim deste arquivo (nunca apaga as anteriores).
 - aprovar ou não o formato do protótipo;
 - as fotos da Yasmin;
 - o tempo da defesa.
+
+**PR:** lipedubas-tech/MK#140 (só `estagio/defesa/`, juntado).
 
 **Próxima sugestão (amanhã, 7h41):** as execuções sem decisão nova começam a render pouco. Sugestão ao Felipe: diminuir a frequência no fim de semana, ou responder 2 ou 3 decisões para destravar o protótipo na apresentação. Sem resposta, a execução de amanhã faz uma revisão leve (links e caminhos dos arquivos citados nos documentos).
 
@@ -934,3 +939,23 @@ Sem commit novo no branch principal desde as 16h41 (o último é o merge do PR l
 - Continuam abertas: a OSH da cesariana conta como castração (31)? O horário do estágio, o link "Site" e as duas ou três sessões da cadela de 17 anos (32)? Pode juntar os PRs #127 e #129?
 
 **Próxima sugestão (22h41):** se as respostas da Cláudia chegarem, registrá-las. Se não, uma versão para imprimir de uma página só com as respostas de emergência da defesa: as frases "sob supervisão", "não sei, a conduta foi da Cláudia" e os pontos frágeis de cada caso, para ler na véspera.
+
+### 07/12/2026 — 22h41
+
+Sem commit novo no branch principal desde as 19h41 (o último é o merge do PR lipedubas-tech/MK#139). A v3 do Canva aparece salva às 19h42, mas o texto dos 30 slides e as notas continuam iguais ao que foi registrado às 16h41. Os PRs abertos são os mesmos (#1, #125, #127, #129). As respostas da Cláudia ainda não chegaram, então esta execução fez a sugestão anterior.
+
+**Feito:**
+- **`ensaio/respostas-de-emergencia.html` e `.pdf` (novos):** uma página A4 para ler em 14/12 e levar no bolso em 15/12, montada só com as respostas do simulado (seções 1 a 13) e a ordem da v3. A página tem:
+  - as três frases que resolvem quase tudo: "acompanhei e auxiliei sob supervisão", "não sei, a conduta foi da Cláudia" e "não guardei com segurança, prefiro não arriscar";
+  - a lista "Nunca diga": a dose da quimio, a causa da parada da gata, FeLV no Gatito, "a Katita se recuperou", o resultado do nódulo, a miíase como tendência, o nome do teste do Bob e "programei sozinho";
+  - uma tabela por slide (2, 6–8, 10, 13 a 27 e os links 3D) com a pergunta mais provável e a resposta segura, e os [a confirmar] em destaque.
+  - O PDF foi aberto e conferido: cabe numa página só.
+- Nada foi alterado no Canva, nos slides, no código ou nas informações puras.
+
+**Perguntas para o Felipe:**
+- Continuam abertas: a legenda da pintura (pendência 33), o jeito de passar pelo slide 25 (34), a OSH da cesariana (31), o horário, o link "Site" e as sessões da cadela de 17 anos (32), e juntar os PRs #127 e #129.
+- A folha diz "fim do século XIX" se perguntarem o ano da pintura. Serve até você decidir a legenda?
+
+**PR:** lipedubas-tech/MK#140 (só `estagio/defesa/`, juntado).
+
+**Próxima sugestão (amanhã, 7h41):** se a Cláudia responder, registrar as confirmações e atualizar a folha de emergência (tirar os [a confirmar] respondidos). Se não, conferir a fala do slide 26 (dificuldades): a nota ainda fala de "duas dificuldades" e o slide lista três.
