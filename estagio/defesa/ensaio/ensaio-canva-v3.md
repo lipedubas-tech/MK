@@ -4,7 +4,9 @@
 >
 > Esta folha refaz a fala **na ordem dos 29 slides da v3**, usando só os textos que já existiam (`fala-completa.md`, `casos/*.md`) e o que está escrito em cada slide. Nada novo foi inventado. Onde falta uma decisão sua, aparece **[entre colchetes]**. A interpretação clínica continua **a confirmar** com a Cláudia ou o Thiago.
 >
-> **Atualização de 07/12, 16h41:** a v3 no Canva agora tem **30 slides** (entrou o slide 25, "Cesariana de emergência", e o slide das dificuldades virou uma lista de três itens). O que mudou, as notas do apresentador para colar e a conta nova (cerca de 20 min) estão em [`notas-apresentador-v3.md`](notas-apresentador-v3.md). A numeração abaixo é a de 29 slides: do 25 em diante, some 1.
+> **Atualização de 07/12, 16h41:** a v3 no Canva agora tem **30 slides** (entrou o slide 25, "Cesariana de emergência", e o slide das dificuldades virou uma lista de três itens). O que mudou, as notas do apresentador para colar e a conta nova (cerca de 20 min) estão em [`notas-apresentador-v3.md`](notas-apresentador-v3.md). ~~A numeração abaixo é a de 29 slides: do 25 em diante, some 1.~~
+
+> **Atualização de 08/12, 10h41:** esta folha agora segue os **30 slides** da v3 (conferida no Canva às 10h41, sem mudança desde 07/12): a tabela bate com a `folha-cronometro-v3.pdf`, o slide 25 (cesariana) tem os três jeitos de passar por ele, o 26 (dificuldades) mostra o que o material tem para os três itens, e os seguintes foram renumerados. As falas dos outros slides não foram reescritas.
 >
 > **Os tempos são uma estimativa**: 100 palavras por minuto (ritmo de apresentação, com pausas), mais 5 s por troca de slide e o tempo dos modelos 3D. O seu tempo real, anotado no ensaio, vale mais do que esta conta.
 
@@ -44,13 +46,20 @@
 | 22 | Filhote com parvovirose | 52 | — | 0:36 | 16:04 | |
 | 23 | Coelho com miíase | 74 | — | 0:49 | 16:53 | |
 | 24 | Cadela de 17 anos | 50 | — | 0:35 | **17:28** ◆ | |
-| 25 | Dificuldades | 24 | — | 0:19 | 17:47 | |
-| 26 | Considerações finais | 50 | — | 0:35 | 18:22 | |
-| 27–29 | Dúvidas, agradecimentos, colagem | 27 | 10 s na colagem | 0:31 | **18:53** ◆ | |
+| 25 | Cesariana de emergência (slide novo) | 62 (jeito A, contar) | — | 0:50 | **18:18** ◆ | |
+| 26 | Dificuldades (três itens) | — * | — | 0:44 | 19:02 | |
+| 27 | Considerações finais | 50 | — | 0:35 | 19:37 | |
+| 28 | Dúvidas e perguntas? | — * | — | 0:08 | 19:45 | |
+| 29 | Agradecimentos | — * | — | 0:13 | 19:58 | |
+| 30 | Colagem | — | 10 s na colagem | 0:10 | **20:08** ◆ | |
 
 **◆ = marco**: olhe o cronômetro nesse slide e anote.
 
-**Total previsto: cerca de 19 min** (1.391 palavras faladas), sem contar as perguntas da banca. Com o Gatito nas dificuldades (decisão de 03/12, PR lipedubas-tech/MK#129, ainda não juntado), some cerca de 45 s: **cerca de 19 min 40 s**. Com o trecho "30 dias depois" da Katita, mais 30 s.
+\* Slides 26, 28 e 29: a fala é sua e ainda não está escrita aqui, então o tempo previsto é o da `folha-cronometro-v3.pdf` (a estimativa de `notas-apresentador-v3.md`, seção 3), não uma contagem de palavras.
+
+**Total previsto: cerca de 20 min 08 s**, sem contar as perguntas da banca (a mesma conta da `folha-cronometro-v3.pdf`). No slide 25, o jeito B (uma frase) custa 0:15 e o jeito C (passar em silêncio) 0:05, o que tira cerca de 35 s a 45 s. Com o Gatito nas dificuldades (decisão de 03/12, PR lipedubas-tech/MK#129, ainda não juntado), some cerca de 45 s: **cerca de 20 min 50 s**. Com o trecho "30 dias depois" da Katita, mais 30 s.
+
+*(Até 07/12, 16h41, esta tabela tinha 29 linhas e somava cerca de 19 min: a diferença é o slide 25 novo e o 26 com três itens. Renumerada em 08/12, às 10h41.)*
 
 ### O que a conta mostra
 
@@ -102,6 +111,8 @@
 
 ### 11. Seleção de casos
 > "Desses atendimentos, escolhi onze casos, na ordem em que aconteceram: da Katita, no dia 29 de outubro, até o filhote com parvovirose e o coelho, no fim de novembro. A cadela de 17 anos eu acompanhei do começo ao fim do estágio."
+
+*(A grade do slide agora tem doze casos e termina na cesariana de 30/11. A versão da fala que bate com o slide, da `notas-apresentador-v3.md`: "Desses, escolhi doze casos, na ordem em que aconteceram, do dia 29 de outubro até a cesariana do dia 30 de novembro." Troque se quiser.)*
 
 ### 12. O primeiro dia (28/10)
 > "No primeiro dia, quando cheguei, já havia uma pastora alemã morta. Depois, um golden retriever morreu durante o ultrassom, com a família presente. E acompanhei a eutanásia de um cão idoso, depois de uma longa conversa com a dona. Naquele dia eu escrevi que o trabalho do veterinário é quase mais com pessoas do que com animais."
@@ -167,21 +178,44 @@
 
 *(Continua a divergência anotada em 07/12: o slide diz "três sessões, até 27/11"; o diário registra 29/10 e 25/11. **[confirmar a data da terceira sessão]**)*
 
-### 25. Dificuldades encontradas
+### 25. Cesariana de emergência (slide novo) ◆
+
+*O slide mostra só o título e a foto (a gata no soro, no internamento, antes da cirurgia, às 17h22 de 30/11). São três jeitos de passar por ele; **a escolha é sua** (pendência 34).*
+
+**Jeito A, contar (cerca de 50 s).** O texto é o do simulado, seção 13, montado com as suas palavras da nota do slide e do diário de 30/11:
+> "Antes, um aviso: é um caso em que a paciente morreu. Em 30/11, uma gata chegou sem conseguir concluir o parto. Na anestesia, ela teve convulsão e parada respiratória. Na cesariana, dois filhotes saíram com o coração batendo, e eu tentei reanimar um deles. Os dois morreram, e a gata não voltou a respirar. Me afetou bastante; era uma gata tão linda."
+
+**Jeito B, uma frase (cerca de 15 s):**
+> "Este é o último caso, de 30 de novembro. Prefiro deixá-lo só registrado."
+
+**Jeito C:** passar em silêncio (cerca de 5 s). A banca vê o slide de qualquer jeito, então, em B e C, as perguntas 13.1, 13.3, 13.5 e 13.9 do simulado são as mais prováveis.
+
+*(Não arrisque a causa da convulsão e da parada: "a causa eu não sei". "Tentei reanimar" é sob a orientação da Cláudia. **[a confirmar com a Cláudia: a causa e como ela orientou]**)*
+
+### 26. Dificuldades encontradas
+
+*O slide agora lista três itens: "Acompanhar a rotina intensa", "A questão emocional" e "A eutanásia", com a foto do consultório e o link "Site". A fala abaixo é a da versão de 29 slides, que só cobre os dois primeiros itens; **a fala nova é sua**. O que o seu material já tem para cada item:*
+> **Acompanhar a rotina intensa:** mais de 4 horas na cirurgia da Katita (29/10), sem almoço; dias com várias cirurgias seguidas (02/12 e 04/12).
+> **A questão emocional:** o golden retriever no ultrassom, com a família presente (28/10); o Gatito (03/12), se entrar, contado do seu jeito.
+> **A eutanásia:** a do cão idoso, depois da longa conversa com a dona (28/10), e a de 19/11.
+
+*Fala antiga (dos dois primeiros itens), para partir dela se quiser:*
 > "Acompanhar uma família durante uma despedida foi difícil. E, na cirurgia da Katita, o desafio foi manter a atenção por mais de quatro horas."
 
-*(Se o Gatito entrar, como na decisão de 03/12, **a fala é sua, contada do seu jeito**; esta folha não escreve por você. Reserve cerca de 45 s.)*
+*(Cerca de 45 s com os três itens. Se o Gatito entrar, como na decisão de 03/12, **a fala é sua, contada do seu jeito**; esta folha não escreve por você. Reserve mais cerca de 45 s. O link "Site" no slide é de propósito? **[decisão sua, pendência 32]**)*
 
-### 26. Considerações finais
+### 27. Considerações finais
 *(O texto é o seu, que está no slide. Leia devagar; é o fim.)*
 > "Dizer apenas que me preparei pro mercado de trabalho seria uma besteira tão grande. O que eu vi: aprendi sobre humanidade, propósito, ética, e vi a forma de amor mais pura. Tive o privilégio de testemunhar várias vezes o amor animal. Tenho certeza que isso vai me marcar pra sempre."
 
 *(Se quiser, uma frase sobre a imagem: "Na Odisseia, depois de vinte anos fora, só o cão, Argos, reconhece Odisseu." Cerca de 8 s. **[decisão sua]**)*
 
-### 27–29. Dúvidas, agradecimentos e colagem
+*(A legenda da pintura, "1885" ou "1873", e o acento em "Rivière" continuam em aberto: pendência 33, em `notas-apresentador-v3.md`.)*
+
+### 28–30. Dúvidas, agradecimentos e colagem ◆
 > "Agradeço à minha mãe e ao meu padrasto, à professora Franciele, à Cláudia e a toda a equipe da Mundo Animal. Estou à disposição para as perguntas."
 
-*(Na v3, "Dúvidas e perguntas?" vem antes dos "Agradecimentos" e da colagem. É comum agradecer antes de abrir as perguntas. **[decisão sua: trocar a ordem ou não]**)*
+*(Na v3, "Dúvidas e perguntas?" (28) vem antes dos "Agradecimentos" e da colagem. É comum agradecer antes de abrir as perguntas. **[decisão sua: trocar a ordem ou não]**)*
 
 ## Lista de corte (só se o ensaio passar do limite)
 
@@ -192,10 +226,11 @@ Na ordem de quem sai primeiro, sem tocar nos casos que você marcou como centrai
 | Animação da nodulectomia (fica só o slide) | cerca de 40 s | A fala do slide 18 basta |
 | Slides 3 e 4 só apontados, sem ler | cerca de 30 s | "Os dados da empresa e do estágio estão aqui" |
 | Slide 16 junto com o 15 na fala | cerca de 20 s | Fale só "seringa, e não bolsa, porque ele arrancava o acesso" |
+| Cesariana no jeito B (uma frase) em vez de contar | cerca de 35 s | "Prefiro deixá-lo só registrado" |
 | Animação da castração (fica só o slide) | cerca de 50 s | A fala do slide 17 basta |
 | Slides 5 a 8 numa frase só | cerca de 1 min | A fala do slide 5 cobre os quatro |
 
-Cortando tudo, a defesa cai para cerca de 15 min 30 s. **Não corte a Katita nem a esporotricose.**
+Cortando tudo, a defesa cai para cerca de 16 min (a mesma conta da folha do cronômetro). **Não corte a Katita nem a esporotricose.**
 
 ## Depois do ensaio
 
