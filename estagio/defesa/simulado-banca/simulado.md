@@ -273,6 +273,8 @@ A lista completa de perguntas para cada pessoa é o próximo item da fila (9h41)
 
 **Pergunta para o Felipe:** você sabe o sobrenome da professora Talita e quem mais está na banca?
 
+> **08/12/2026, 19h41:** os itens "Pesquisar" de 12.1 a 12.4 foram pesquisados, com fontes, em `ensaio/perguntas-da-professora-talita.md`, já ajustados à v3 (a imagem do slide 27 agora é a pintura de Briton Rivière, não a gravura de Flaxman). As respostas curtas dos slides 2, 10 e 27 entraram na folha de emergência.
+
 ## 13. Os casos do fim do estágio, de 30/11 a 04/12 (07/12/2026)
 
 > **Execução de 07/12/2026, às 10h41.** Perguntas sobre o que aconteceu de 30/11 a 04/12: a gata da cesariana, o Gatito, o retorno do coelho e da cadela da axila, as castrações e as medicações subcutâneas. As respostas saem só do diário (30/11 a 04/12), das reflexões da seção 2 de `informacoes-do-estagio.md`, de `casos/gata-cesariana.md`, de `homenagem-gatito.md` e da contagem. **Nada clínico foi completado de memória:** onde o material não responde, a resposta treinada é dizer o que você viu e que a conduta foi da Cláudia.

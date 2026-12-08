@@ -72,6 +72,7 @@ uma entrada no fim deste arquivo (nunca apaga as anteriores).
   - *08/12 10h41: a fala slide a slide (`ensaio/ensaio-canva-v3.md`) passou para os 30 slides: tabela igual à da folha do cronômetro, slide 25 (cesariana) com os três jeitos, slide 26 com o material dos três itens, os seguintes renumerados. Falta: os tempos reais dos ensaios.*
   - *08/12 13h41: o `checklist-vespera.md` conferido com os 4 links da v3 (13, 17, 18 e o "Site" do 26). O site abre no modo de revisão, com as marcas "a confirmar" visíveis: esconder na véspera (pendência 35). Falta: os tempos reais dos ensaios e o teste na rede da sala.*
   - *08/12 16h41: a folha de emergência ganhou duas respostas do slide 26 (quem decide e faz a eutanásia; "o site está no ar?", com o "Site: não possui" do slide 3) e continua em uma página; a folha do cronômetro lembra "+ 0:30 se abrir o Site".*
+  - *08/12 19h41: as perguntas da professora Talita pesquisadas, com fontes, e encaixadas nos slides 2, 10 e 27 da v3 (`ensaio/perguntas-da-professora-talita.md`); três respostas curtas entraram na folha de emergência, que continua em uma página.*
 - [ ] **Montar os slides definitivos (depois do coelho, do site e do filhote, decisão de 26/11).** Um bloco por execução, em PR em rascunho, seguindo o roteiro e o protótipo. Não começar antes de o Felipe liberar.
 
 ## Registro das execuções
@@ -1048,3 +1049,27 @@ Sem commit novo no branch principal desde as 13h41 (o último é o merge do PR l
 **PR:** lipedubas-tech/MK#144 (só `estagio/defesa/`, juntado).
 
 **Próxima sugestão (19h41):** se a Cláudia responder, registrar as confirmações e tirar os [a confirmar] respondidos das duas folhas. Se não, conferir a folha de emergência com as perguntas da professora Talita (simulado, seção 12): a parte humana e histórica (Argos, São Francisco, a história do Rangel) tem resposta segura em todos os slides em que pode aparecer?
+
+### 08/12/2026 — 19h41
+
+Sem commit novo no branch principal desde as 16h41 (o último é o merge do PR lipedubas-tech/MK#144). Os PRs abertos são os mesmos (#1, #125, #127, #129). As respostas da Cláudia ainda não chegaram, então esta execução fez a sugestão anterior: a parte humana e histórica para a professora Talita.
+
+**Feito:**
+- **`ensaio/perguntas-da-professora-talita.md` (novo):** a seção 12 do simulado tinha quatro itens "Pesquisar" que nunca foram feitos. Agora cada um tem uma resposta curta, encaixada no slide da v3 em que a pergunta pode aparecer, e as fontes para você conferir (não viram slide):
+  - **Slide 27 (Odisseia):** poema atribuído a Homero, de por volta do século VIII a.C. (Britannica). Não dar data para a Guerra de Troia.
+  - **Slide 10 (a profissão):** primeiras escolas no Rio, 1913 e 1914; regulamentação em 1933, por isso o Dia do Veterinário é 9 de setembro; hoje, a Lei 5.517/68. Uma das fontes não é acadêmica e tem um erro de ano: a resposta curta diz "começo do século XX".
+  - **Slide 2 (os pets):** o Brasil está entre os países com mais animais de estimação; as estimativas falam em 150 a 160 milhões (Agência Senado, 2024).
+  - **São Francisco:** não está em nenhum slide da v3. A resposta (padroeiro dos animais, 4 de outubro, padroeiro da ecologia pela bula de 1979) fica na página só para o caso de você falar dele.
+  - Achado: o simulado falava da gravura de Flaxman, mas a v3 usa a pintura de Briton Rivière. A página segue a v3.
+- **`ensaio/respostas-de-emergencia.html` e `.pdf`:** três respostas novas (slides 2, 10 e a data do poema no 27). O PDF foi aberto e conferido: continua em uma página A4, com a mesma letra.
+- **`simulado-banca/simulado.md`:** uma nota no fim da seção 12 apontando para a página nova.
+- Nada foi alterado no Canva, nos slides, no site, no código ou nas informações puras.
+
+**Perguntas para o Felipe:**
+- Por que Argos fecha a defesa? A frase é sua; quer que ela entre na folha de emergência?
+- Você sabe o sobrenome da professora Talita e quem mais está na banca?
+- Continuam abertas: a clínica já viu o site?, o CSS da Tamiris (35), o slide 25 (34), a legenda da pintura (33), a OSH da cesariana (31), as sessões da cadela de 17 anos (32), o tempo da defesa com a Fran, e juntar os PRs #127 e #129.
+
+**PR:** (preenchido abaixo)
+
+**Próxima sugestão (22h41):** se a Cláudia responder, registrar as confirmações. Se não, conferir a fala dos slides 2 e 12 (`ensaio-canva-v3.md`) com os termos que uma pessoa de fora da veterinária não conhece (seção 12 do simulado: cada termo técnico com uma frase simples na primeira vez), e listar os que faltam explicar, sem reescrever as falas.
