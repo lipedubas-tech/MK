@@ -123,3 +123,46 @@ Desde 07/12 a pasta `ensaio/` ganhou três folhas para imprimir. As três foram 
 - [ ] Domingo, 13/12, depois do segundo ensaio: a ordem dos slides mudou? Se mudou, pedir a folha do cronômetro refeita.
 - [ ] Segunda, 14/12: imprimir a folha de emergência final (e a cópia limpa do cronômetro, se foi refeita).
 - [ ] Terça, 15/12: cronômetro limpo na mesa, emergência no bolso.
+
+## Atualização de 09/12/2026, às 13h41: o que ainda falta mudar no Canva
+
+Lido direto da v3 no Canva (**somente leitura**, nada foi alterado): "Defesa — v3 (layout do coelho nos casos)", 30 slides. Comparei o texto dos slides e as notas do apresentador com as propostas de `notas-apresentador-v3.md` (07/12). **Nenhuma das notas propostas foi colada ainda:** as 30 notas são as mesmas de 07/12.
+
+### O que aparece na tela (a banca vê): resolver antes de baixar o PDF
+
+| Slide | O que está na tela | O que fazer | De quem depende |
+|---|---|---|---|
+| **1 (capa)** | **"Banca: [a confirmar]"**, em laranja, e "data: 15/12" numa linha solta embaixo de "dezembro de 2026" | trocar pelos nomes da banca; se quiser, juntar a data na linha de cima ("Santa Rosa do Sul, 15 de dezembro de 2026") | os nomes: a Fran |
+| **24** | "29 de outubro a 27 de novembro" e "**três sessões** de fluidoterapia" | o diário registra duas datas (29/10 e 25/11). Confirmar a terceira sessão; se não houver, trocar por "duas sessões" e "25 de novembro" (pendência 32) | a Cláudia ou você |
+| **11** | "29/10 a 27/11 · Soro na Cadela de 17 anos" | acompanhar a decisão do slide 24 | idem |
+| **27** | "BRITON RIVIERE - ULISSES E ARGOS, **1885**" | escolher a legenda (pendência 33): manter, "Briton Rivière, *Argus*, 1873", ou sem o ano. O nome leva acento: Rivière | você |
+
+### Só nas notas (a banca não vê; importa se usar o modo apresentador)
+
+O texto para colar está em `notas-apresentador-v3.md`, seção 2. Em ordem de prioridade:
+
+- [ ] **13 (Katita):** ainda diz "Este é o desenho de como o osso rachou"; a imagem agora é o raio-X depois da cirurgia.
+- [ ] **10 (atividades):** números "até 26/11" (11 procedimentos); a contagem até 04/12 é 16.
+- [ ] **11 (seleção):** "29/10 a 25/11" e sem a cesariana.
+- [ ] **24 (cadela de 17 anos):** "dois registros", enquanto o slide diz "três sessões".
+- [ ] **1 (capa)** e **4 (área do estágio):** ainda pedem para confirmar a data da defesa e dizem "08:00–13:00 e 13:00–18:00", enquanto o slide diz "9h às 18h".
+- [ ] **21 (filhotes):** ainda conta a eutanásia, que agora também está no slide 26 (decisão sua).
+- [ ] **26 (dificuldades):** fala da versão anterior (ultrassom e Katita), não dos três itens da lista.
+- [ ] **27 e 29:** a 27 não fala do seu texto; a 29 não cita a mãe e o padrasto.
+
+### Dois cuidados com a ordem das coisas
+
+- **O PDF não leva as notas.** Se o plano B for o PDF (Canva sem internet), as notas do apresentador não aparecem. Leve a folha do cronômetro e a de emergência no papel; elas já têm o essencial.
+- **Corrigir antes de baixar.** O PDF e o PPTX da véspera (14/12) são uma cópia do Canva naquele momento. Qualquer mudança da tabela acima precisa estar feita **antes** do download; o que mudar depois não vai para o pendrive.
+
+### Pequena correção neste checklist
+
+Na seção "Privacidade", a colagem é o **slide 30** (o 29 agora é dos agradecimentos, desde que a cesariana entrou no 25).
+
+### No checklist
+
+- [ ] Até sábado, 12/12 (antes do primeiro ensaio): a capa sem "[a confirmar]", se a Fran já tiver dito quem é a banca.
+- [ ] Depois da resposta da Cláudia: os slides 11 e 24 com o número certo de sessões.
+- [ ] A legenda do slide 27 escolhida.
+- [ ] Se for usar o modo apresentador: as notas dos slides 13, 10, 11 e 24 coladas (as outras, se der tempo).
+- [ ] Segunda, 14/12: baixar PDF e PPTX **só depois** de tudo isso.
