@@ -1159,6 +1159,6 @@ Sem commit novo no branch principal desde as 10h41 (o último é o merge do PR l
 - Vai usar o modo apresentador do Canva no dia? Se não, as notas não precisam ser coladas; se sim, as dos slides 13, 10, 11 e 24 são as mais urgentes.
 - Continuam abertas: quais frases dos termos entram, por que Argos fecha a defesa, a clínica já viu o site?, o CSS da Tamiris (35), as sessões da cadela de 17 anos (32), a legenda da pintura (33), a OSH da cesariana (31), o tempo da defesa com a Fran, e juntar os PRs #127 e #129.
 
-**PR:** (preenchido depois do merge)
+**PR:** lipedubas-tech/MK#149 (só `estagio/defesa/`, juntado).
 
 **Próxima sugestão (16h41):** se a Cláudia responder, registrar as confirmações. Se não, um roteiro do ensaio de 12/12 em uma página (ordem: cronômetro, folha dos termos, a pessoa de fora levantando a mão, o que anotar), juntando o que hoje está espalhado em quatro arquivos de `ensaio/`.
