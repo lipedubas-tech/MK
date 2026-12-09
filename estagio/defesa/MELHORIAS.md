@@ -78,6 +78,7 @@ uma entrada no fim deste arquivo (nunca apaga as anteriores).
   - *09/12 10h41: as três folhas de papel no `checklist-vespera.md` (o que imprimir, quantas cópias e quando): cronômetro e termos até sexta, 11/12 (os ensaios caem no fim de semana), emergência na segunda, 14/12. Conferidas em tons de cinza: legíveis; o amarelo dos termos vira cinza claro.*
   - *09/12 13h41: a v3 no Canva conferida (somente leitura): nenhuma nota proposta em 07/12 foi colada. No `checklist-vespera.md`, a lista do que falta mudar, separando o que a banca vê na tela (a capa ainda mostra "Banca: [a confirmar]"; slides 11, 24 e 27) do que fica só nas notas, e o lembrete de corrigir antes de baixar o PDF de 14/12.*
   - *09/12 16h41: o roteiro do ensaio de 12/12 em uma página (`ensaio/roteiro-ensaio-12-12.html` e `.pdf`): preparo, passada sem parar com os 6 marcos, banca de mentira com seis perguntas da folha de emergência, o que anotar e mandar, e o ensaio de domingo. Falta: os tempos reais dos ensaios.*
+  - *09/12 19h41: as seis respostas da banca de mentira (e a do Gatito) conferidas com o diário (`ensaio/conferencia-respostas-ensaio.md`): três conferem, quatro ajustadas na folha de emergência para não dizer mais do que está registrado (slides 10, 25, 26 e o site); a folha continua em uma página.*
 - [ ] **Montar os slides definitivos (depois do coelho, do site e do filhote, decisão de 26/11).** Um bloco por execução, em PR em rascunho, seguindo o roteiro e o protótipo. Não começar antes de o Felipe liberar.
 
 ## Registro das execuções
@@ -1187,3 +1188,25 @@ Sem commit novo no branch principal desde as 13h41 (o último é o merge do PR l
 **PR:** lipedubas-tech/MK#150 (só `estagio/defesa/`, juntado).
 
 **Próxima sugestão (19h41):** se a Cláudia responder, registrar as confirmações. Se não, conferir as respostas da folha de emergência para as seis perguntas do ensaio com o diário (`informacoes-do-estagio.md`), uma a uma, para que nenhuma resposta segura dependa de algo que não está registrado.
+
+### 09/12/2026 — 19h41
+
+Sem commit novo no branch principal desde as 16h41 (o último é o merge do PR lipedubas-tech/MK#150). Os PRs abertos são os mesmos (#1, #125, #127, #129). As respostas da Cláudia ainda não chegaram, então esta execução fez a sugestão anterior.
+
+**Feito:**
+- **`ensaio/conferencia-respostas-ensaio.md` (novo):** as seis perguntas da banca de mentira do ensaio de sábado (slides 10, 13, 19, 25, 26 e 27) e a do Gatito, conferidas com o diário e com os LEIAME. Três conferem (13, 19 e 27). Quatro diziam um detalhe que não está registrado e foram ajustadas:
+  - **10:** "com a Cláudia do lado" virou "a Cláudia me deixou aplicar medicações subcutâneas em animais anestesiados" (as palavras do diário).
+  - **25:** "dois filhotes" virou "os dois filhotes do útero" (havia também o que estava saindo; o total está a confirmar).
+  - **26, o site:** o telefone não está em amarelo no site (é o mesmo WhatsApp do slide 3); a lista virou "responsável técnico e CRMV, preços, entrega, equipe".
+  - **26, o Gatito:** "voltou já em parada cardíaca" virou "voltou com parada cardíaca e morreu".
+- **`ensaio/respostas-de-emergencia.html` e `.pdf`:** as quatro respostas e o rodapé. O PDF foi refeito e conferido em tons de cinza: continua em uma página.
+- Nada foi alterado no Canva, nos slides, no site, no código ou nas informações puras. O `simulado.md` (seção 13) ainda traz o "já em parada" do Gatito; vale a folha.
+
+**Perguntas para o Felipe:**
+- Lembra de algo diferente nos quatro ajustes (a Cláudia ao seu lado em 04/12, o Gatito chegando já sem batimento)? Se sim, entra no diário como acréscimo e a folha volta a dizer isso.
+- Quem vai fazer o papel da banca no sábado? A Fran já disse quem está na banca e o tempo da defesa?
+- Continuam abertas: quais frases dos termos entram, por que Argos fecha a defesa, a clínica já viu o site?, o CSS da Tamiris (35), as sessões da cadela de 17 anos (32), a legenda da pintura (33), a OSH da cesariana (31), as notas no modo apresentador, e juntar os PRs #127 e #129.
+
+**PR:** lipedubas-tech/MK#151 (só `estagio/defesa/`, juntado).
+
+**Próxima sugestão (22h41):** se a Cláudia responder, registrar as confirmações. Se não, fazer a mesma conferência com o diário para as outras respostas da folha de emergência que não estão no ensaio (slides 2, 14, 15–16, 17, 18, 20 e 22).
