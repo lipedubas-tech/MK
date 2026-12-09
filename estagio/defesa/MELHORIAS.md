@@ -1093,6 +1093,6 @@ Sem commit novo no branch principal desde as 19h41 (o último é o merge do PR l
 - Quais frases entram na fala? (sugestão mínima: parvovirose, côndilos e fluidoterapia)
 - Continuam abertas: por que Argos fecha a defesa, a banca completa, a clínica já viu o site?, o CSS da Tamiris (35), o slide 25 (34), a legenda da pintura (33), a OSH da cesariana (31), as sessões da cadela de 17 anos (32), o tempo da defesa com a Fran, e juntar os PRs #127 e #129.
 
-**PR:** (preenchido no commit seguinte)
+**PR:** lipedubas-tech/MK#146 (só `estagio/defesa/`, juntado).
 
 **Próxima sugestão (amanhã, 7h41):** se a Cláudia responder, registrar as confirmações. Se não, juntar numa folha de uma página, para imprimir, as 8 frases dos termos ao lado do slide em que entram (para levar no ensaio de 12/12), ou conferir a folha de emergência com os termos novos (se a banca perguntar "o que é parvovirose?", a resposta já está lá?).
