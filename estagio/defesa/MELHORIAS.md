@@ -1207,6 +1207,6 @@ Sem commit novo no branch principal desde as 16h41 (o último é o merge do PR l
 - Quem vai fazer o papel da banca no sábado? A Fran já disse quem está na banca e o tempo da defesa?
 - Continuam abertas: quais frases dos termos entram, por que Argos fecha a defesa, a clínica já viu o site?, o CSS da Tamiris (35), as sessões da cadela de 17 anos (32), a legenda da pintura (33), a OSH da cesariana (31), as notas no modo apresentador, e juntar os PRs #127 e #129.
 
-**PR:** (número abaixo, depois de aberto).
+**PR:** lipedubas-tech/MK#151 (só `estagio/defesa/`, juntado).
 
 **Próxima sugestão (22h41):** se a Cláudia responder, registrar as confirmações. Se não, fazer a mesma conferência com o diário para as outras respostas da folha de emergência que não estão no ensaio (slides 2, 14, 15–16, 17, 18, 20 e 22).
