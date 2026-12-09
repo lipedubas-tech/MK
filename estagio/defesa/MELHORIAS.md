@@ -1184,6 +1184,6 @@ Sem commit novo no branch principal desde as 13h41 (o último é o merge do PR l
 - A Fran já disse quem está na banca e o tempo da defesa (mínimo e máximo)?
 - Continuam abertas: quais frases dos termos entram, por que Argos fecha a defesa, a clínica já viu o site?, o CSS da Tamiris (35), as sessões da cadela de 17 anos (32), a legenda da pintura (33), a OSH da cesariana (31), as notas no modo apresentador, e juntar os PRs #127 e #129.
 
-**PR:** (a preencher)
+**PR:** lipedubas-tech/MK#150 (só `estagio/defesa/`, juntado).
 
 **Próxima sugestão (19h41):** se a Cláudia responder, registrar as confirmações. Se não, conferir as respostas da folha de emergência para as seis perguntas do ensaio com o diário (`informacoes-do-estagio.md`), uma a uma, para que nenhuma resposta segura dependa de algo que não está registrado.
