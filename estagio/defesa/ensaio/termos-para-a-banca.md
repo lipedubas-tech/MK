@@ -57,3 +57,5 @@ Eutanásia, cesariana, castração, raio-X, ultrassom, quimioterapia, vacina, an
 2. No ensaio, diga as que escolheu **com as suas palavras**, na primeira vez que o termo aparece.
 3. Peça a alguém de fora da veterinária (a mãe, o padrasto, um colega) para assistir e levantar a mão a cada palavra que não entender. É o teste mais próximo da professora Talita.
 4. Anote o tempo. Se as frases passarem de 1 min, as de prioridade média ficam só para as perguntas.
+
+> **09/12, 7h41:** estas frases estão numa folha de uma página para imprimir e levar ao ensaio, em ordem de slide e com a coluna "Entra?": `folha-termos-v3.html` e `.pdf`.

@@ -74,6 +74,7 @@ uma entrada no fim deste arquivo (nunca apaga as anteriores).
   - *08/12 16h41: a folha de emergência ganhou duas respostas do slide 26 (quem decide e faz a eutanásia; "o site está no ar?", com o "Site: não possui" do slide 3) e continua em uma página; a folha do cronômetro lembra "+ 0:30 se abrir o Site".*
   - *08/12 19h41: as perguntas da professora Talita pesquisadas, com fontes, e encaixadas nos slides 2, 10 e 27 da v3 (`ensaio/perguntas-da-professora-talita.md`); três respostas curtas entraram na folha de emergência, que continua em uma página.*
   - *08/12 22h41: os termos técnicos da fala conferidos para quem não é da veterinária (`ensaio/termos-para-a-banca.md`): 8 sem explicação na fala (a parvovirose é o principal), com uma frase simples proposta para cada; cerca de 1 min a mais se todas entrarem.*
+  - *09/12 7h41: a folha dos termos para imprimir e levar ao ensaio de 12/12 (`ensaio/folha-termos-v3.html` e `.pdf`, uma página): as frases em ordem de slide, com o tempo de cada uma e uma coluna "Entra?" para marcar. Falta: a escolha do Felipe e os tempos reais dos ensaios.*
 - [ ] **Montar os slides definitivos (depois do coelho, do site e do filhote, decisão de 26/11).** Um bloco por execução, em PR em rascunho, seguindo o roteiro e o protótipo. Não começar antes de o Felipe liberar.
 
 ## Registro das execuções
@@ -1096,3 +1097,23 @@ Sem commit novo no branch principal desde as 19h41 (o último é o merge do PR l
 **PR:** lipedubas-tech/MK#146 (só `estagio/defesa/`, juntado).
 
 **Próxima sugestão (amanhã, 7h41):** se a Cláudia responder, registrar as confirmações. Se não, juntar numa folha de uma página, para imprimir, as 8 frases dos termos ao lado do slide em que entram (para levar no ensaio de 12/12), ou conferir a folha de emergência com os termos novos (se a banca perguntar "o que é parvovirose?", a resposta já está lá?).
+
+### 09/12/2026 — 7h41
+
+Sem commit novo no branch principal desde as 22h41 (o último é o merge do PR lipedubas-tech/MK#146). Os PRs abertos são os mesmos (#1, #125, #127, #129); os branches `claude/slides-defesa` e `claude/site-mundo-animal-dados` apareceram nesta cópia, mas são de 25 e 29/11, sem material novo. As respostas da Cláudia ainda não chegaram, então esta execução fez a sugestão anterior.
+
+**Feito:**
+- **`ensaio/folha-termos-v3.html` e `.pdf` (novos, uma página A4):** a folha para imprimir e levar ao ensaio de 12/12. As frases de `termos-para-a-banca.md` em ordem de slide (10, 11, 13, 14, 15, 16, 19, 22), com o tempo de cada uma e uma coluna "Entra?" para você marcar; o mínimo sugerido (fluidoterapia, côndilos e parvovirose) em amarelo. Embaixo, os quatro termos quase explicados (17, 18, 19, 23) e as sete respostas curtas para se a banca perguntar. As marcas "(definição geral)" e "[a confirmar]" continuam.
+  - **A conta, refeita palavra por palavra:** as 9 frases (8 termos e a do slide 11) somam 95 palavras, **cerca de 1 min 07 s**; o mínimo sugerido, cerca de 24 s. A página de 08/12 dizia 104 palavras; a diferença é que lá os trechos de contexto também entraram. Continua "cerca de 1 min".
+  - O PDF foi aberto e conferido: uma página.
+- **A folha de emergência já tinha a parvovirose?** Tem a pergunta "a parvovirose não tinha acabado?" (slide 22), mas não "o que é". Tentei acrescentar a frase curta, mas a folha passou para duas páginas, então desfiz: a definição fica na folha dos termos.
+- **`ensaio/termos-para-a-banca.md`:** uma nota apontando para a folha nova.
+- Nada foi alterado no Canva, nos slides, no site, no código ou nas informações puras.
+
+**Perguntas para o Felipe:**
+- Quais frases dos termos entram na fala? (a folha tem a coluna para marcar)
+- Continuam abertas: por que Argos fecha a defesa, a banca completa, a clínica já viu o site?, o CSS da Tamiris (35), o slide 25 (34), a legenda da pintura (33), a OSH da cesariana (31), as sessões da cadela de 17 anos (32), o tempo da defesa com a Fran, e juntar os PRs #127 e #129.
+
+**PR:** lipedubas-tech/MK#147 (só `estagio/defesa/`, juntado).
+
+**Próxima sugestão (10h41):** se a Cláudia responder, registrar as confirmações. Se não, conferir o `checklist-vespera.md` com as três folhas de papel (cronômetro, emergência, termos): o que imprimir, quantas cópias e quando, para que nada fique para a manhã de 15/12.
