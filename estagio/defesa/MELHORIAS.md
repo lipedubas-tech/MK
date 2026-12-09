@@ -75,6 +75,7 @@ uma entrada no fim deste arquivo (nunca apaga as anteriores).
   - *08/12 19h41: as perguntas da professora Talita pesquisadas, com fontes, e encaixadas nos slides 2, 10 e 27 da v3 (`ensaio/perguntas-da-professora-talita.md`); três respostas curtas entraram na folha de emergência, que continua em uma página.*
   - *08/12 22h41: os termos técnicos da fala conferidos para quem não é da veterinária (`ensaio/termos-para-a-banca.md`): 8 sem explicação na fala (a parvovirose é o principal), com uma frase simples proposta para cada; cerca de 1 min a mais se todas entrarem.*
   - *09/12 7h41: a folha dos termos para imprimir e levar ao ensaio de 12/12 (`ensaio/folha-termos-v3.html` e `.pdf`, uma página): as frases em ordem de slide, com o tempo de cada uma e uma coluna "Entra?" para marcar. Falta: a escolha do Felipe e os tempos reais dos ensaios.*
+  - *09/12 10h41: as três folhas de papel no `checklist-vespera.md` (o que imprimir, quantas cópias e quando): cronômetro e termos até sexta, 11/12 (os ensaios caem no fim de semana), emergência na segunda, 14/12. Conferidas em tons de cinza: legíveis; o amarelo dos termos vira cinza claro.*
 - [ ] **Montar os slides definitivos (depois do coelho, do site e do filhote, decisão de 26/11).** Um bloco por execução, em PR em rascunho, seguindo o roteiro e o protótipo. Não começar antes de o Felipe liberar.
 
 ## Registro das execuções
@@ -1117,3 +1118,26 @@ Sem commit novo no branch principal desde as 22h41 (o último é o merge do PR l
 **PR:** lipedubas-tech/MK#147 (só `estagio/defesa/`, juntado).
 
 **Próxima sugestão (10h41):** se a Cláudia responder, registrar as confirmações. Se não, conferir o `checklist-vespera.md` com as três folhas de papel (cronômetro, emergência, termos): o que imprimir, quantas cópias e quando, para que nada fique para a manhã de 15/12.
+
+### 09/12/2026 — 10h41
+
+Sem commit novo no branch principal desde as 7h41 (o último é o merge do PR lipedubas-tech/MK#147). Os PRs abertos são os mesmos (#1, #125, #127, #129). As respostas da Cláudia ainda não chegaram, então esta execução fez a sugestão anterior.
+
+**Feito:**
+- **`ensaio/checklist-vespera.md` (atualizado):** uma seção nova, "As folhas de papel", com o que imprimir, quantas cópias e quando:
+  - **Cronômetro:** 2 cópias até **sexta, 11/12** (uma para os ensaios, uma limpa para 15/12). Se a ordem dos slides mudar no ensaio, a folha precisa ser refeita antes da cópia do dia.
+  - **Termos:** 2 cópias até sexta, 11/12 (uma sua, uma para a pessoa de fora da veterinária que assiste ao ensaio).
+  - **Emergência:** a versão final na **segunda, 14/12**, com o que a Cláudia responder até lá; se quiser, um rascunho na sexta para quem assistir ao ensaio fazer o papel da banca.
+  - **Por que sexta:** os ensaios caem no sábado (12/12) e no domingo (13/12), quando gráfica ou IFC podem estar fechados.
+  - **Conferido:** os três PDFs têm uma página A4 e foram abertos em tons de cinza. Tudo legível, mas o "mínimo sugerido em amarelo" da folha dos termos vira cinza bem claro: sem cor, circular as três linhas à caneta. Imprimir em tamanho real (a de emergência usa letra de 7,9 pt).
+  - A seção "No dia 15/12" agora diz qual cópia vai na mesa e qual vai no bolso.
+- Nada foi alterado no Canva, nos slides, no site, no código ou nas informações puras.
+
+**Perguntas para o Felipe:**
+- Onde você vai imprimir (em casa, gráfica, IFC)? Se não for em casa, as folhas dos ensaios precisam sair até sexta, 11/12.
+- Quais frases dos termos entram na fala?
+- Continuam abertas: por que Argos fecha a defesa, a banca completa, a clínica já viu o site?, o CSS da Tamiris (35), o slide 25 (34), a legenda da pintura (33), a OSH da cesariana (31), as sessões da cadela de 17 anos (32), o tempo da defesa com a Fran, e juntar os PRs #127 e #129.
+
+**PR:** (preenchido no próximo commit)
+
+**Próxima sugestão (13h41):** se a Cláudia responder, registrar as confirmações. Se não, conferir as notas do apresentador do Canva (slides 13, 21 e 24, anotadas no PR #127 como desatualizadas) com a v3 de agora, e deixar o texto pronto para colar, caso ainda não tenha sido corrigido.

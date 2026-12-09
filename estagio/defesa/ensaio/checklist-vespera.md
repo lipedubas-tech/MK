@@ -60,7 +60,8 @@ Os três abrem e têm a duração inteira. **São os vídeos completos**: na def
 
 - [ ] Abrir os 3 links 3D e o "Site" em abas, com tudo já carregado (no site, conferir que o botão no canto diz "ocultos").
 - [ ] Deixar o PDF da v3 e a pasta dos vídeos abertos, minimizados.
-- [ ] Água e a folha do ensaio com os marcos (◆).
+- [ ] Água e a folha do ensaio com os marcos (◆): a cópia limpa da `folha-cronometro-v3.pdf` (ver "As folhas de papel", no fim).
+- [ ] No bolso: a `respostas-de-emergencia.pdf` impressa em 14/12.
 
 ## Atualização de 08/12/2026, às 13h41: os links da v3 de 30 slides
 
@@ -99,3 +100,26 @@ Mostrar com as marcas também tem argumento (é um protótipo, e a faixa diz iss
 - [ ] Dia 14, no computador da sala: abrir o link "Site" do slide 26 e clicar uma vez em "Itens a confirmar" (ou decidir mostrar com as marcas).
 - [ ] Dia 14: a seção Black Friday não aparece (deve ter sumido sozinha).
 - [ ] Não juntar mudanças no site entre 14 e 15/12 sem testar o link de novo.
+
+## Atualização de 09/12/2026, às 10h41: as folhas de papel
+
+Desde 07/12 a pasta `ensaio/` ganhou três folhas para imprimir. As três foram conferidas hoje: cada PDF tem **uma página A4** e foi aberto **em tons de cinza**, como sai de uma impressora sem cor. Tudo continua legível.
+
+| Folha | Para quê | Imprimir até | Cópias | Depois |
+|---|---|---|---|---|
+| `folha-cronometro-v3.pdf` | anotar o tempo nos ensaios de 12 e 13/12 (uma coluna para cada) e seguir os marcos (◆) no dia | **sexta, 11/12** | **2**: uma para os ensaios, uma limpa para 15/12 | se a ordem dos slides mudar depois do ensaio, a folha precisa ser refeita antes de imprimir a cópia do dia |
+| `folha-termos-v3.pdf` | marcar na coluna "Entra?" as frases dos termos que vão para a fala | **sexta, 11/12** | **2**: uma sua, uma para a pessoa de fora da veterinária que assiste ao ensaio (passo 2 da folha) | não vai para a defesa: o que você marcar vira fala |
+| `respostas-de-emergencia.pdf` | ler na véspera e levar no bolso | **segunda, 14/12** (a versão final) | **1** para o bolso; se quiser, **1 de rascunho em 11/12**, para quem assistir ao ensaio fazer o papel da banca | as marcas **[a confirmar]** que a Cláudia, o Thiago ou a Fran responderem até lá: risque à mão (o rodapé da folha já diz isso) ou peça uma versão nova antes de imprimir |
+
+**Por que sexta, 11/12:** os ensaios caem no **sábado (12/12) e no domingo (13/12)**. Se você imprime numa gráfica ou no IFC, eles podem estar fechados no fim de semana. A folha de emergência fica para **segunda, 14/12**, para sair com o que mudar até lá. Se tiver impressora em casa, as datas não importam.
+
+**Como imprimir:**
+- **Tamanho real (100%)**, nunca "ajustar à página": a folha de emergência usa letra de 7,9 pt, e reduzir mais a deixa difícil de ler.
+- Preto e branco serve. Só um cuidado: na folha dos termos, o "mínimo sugerido em amarelo" (fluidoterapia, côndilos e parvovirose, slides 10, 13 e 22) vira um **cinza bem claro**. Se imprimir sem cor, circule essas três linhas à caneta. Na folha do cronômetro, as linhas dos marcos (◆) também ficam cinza claro, mas o ◆ e o negrito continuam à vista.
+- A folha de emergência dobrada em quatro cabe no bolso.
+
+**No checklist:**
+- [ ] Sexta, 11/12: imprimir 2 folhas do cronômetro e 2 folhas dos termos (e, se quiser, 1 rascunho da de emergência para o ensaio).
+- [ ] Domingo, 13/12, depois do segundo ensaio: a ordem dos slides mudou? Se mudou, pedir a folha do cronômetro refeita.
+- [ ] Segunda, 14/12: imprimir a folha de emergência final (e a cópia limpa do cronômetro, se foi refeita).
+- [ ] Terça, 15/12: cronômetro limpo na mesa, emergência no bolso.
