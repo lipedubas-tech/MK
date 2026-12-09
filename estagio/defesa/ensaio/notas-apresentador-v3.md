@@ -4,6 +4,8 @@
 >
 > Para usar: no Canva, abra o slide, clique em **Notas** e troque o texto pelo bloco "Proposta" daquele slide. Copie só o que você concordar. Tudo marcado **[a confirmar]** continua sem resposta e não deve ser dito como fato.
 
+> **Conferência de 09/12/2026, às 13h41** (somente leitura): nenhuma das propostas abaixo foi colada ainda; as notas da v3 são as mesmas de 07/12. A lista do que falta, separando o que a banca vê na tela (capa com "Banca: [a confirmar]", slides 11, 24 e 27) do que fica só nas notas, está em `checklist-vespera.md`, na atualização de 09/12, 13h41.
+
 ## 1. O que mudou na v3 desde a folha do ensaio (13h41)
 
 A folha `ensaio-canva-v3.md` foi feita sobre o PDF de 02/12, com **29 slides**. A v3 de hoje tem **30**:

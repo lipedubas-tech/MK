@@ -76,6 +76,7 @@ uma entrada no fim deste arquivo (nunca apaga as anteriores).
   - *08/12 22h41: os termos técnicos da fala conferidos para quem não é da veterinária (`ensaio/termos-para-a-banca.md`): 8 sem explicação na fala (a parvovirose é o principal), com uma frase simples proposta para cada; cerca de 1 min a mais se todas entrarem.*
   - *09/12 7h41: a folha dos termos para imprimir e levar ao ensaio de 12/12 (`ensaio/folha-termos-v3.html` e `.pdf`, uma página): as frases em ordem de slide, com o tempo de cada uma e uma coluna "Entra?" para marcar. Falta: a escolha do Felipe e os tempos reais dos ensaios.*
   - *09/12 10h41: as três folhas de papel no `checklist-vespera.md` (o que imprimir, quantas cópias e quando): cronômetro e termos até sexta, 11/12 (os ensaios caem no fim de semana), emergência na segunda, 14/12. Conferidas em tons de cinza: legíveis; o amarelo dos termos vira cinza claro.*
+  - *09/12 13h41: a v3 no Canva conferida (somente leitura): nenhuma nota proposta em 07/12 foi colada. No `checklist-vespera.md`, a lista do que falta mudar, separando o que a banca vê na tela (a capa ainda mostra "Banca: [a confirmar]"; slides 11, 24 e 27) do que fica só nas notas, e o lembrete de corrigir antes de baixar o PDF de 14/12.*
 - [ ] **Montar os slides definitivos (depois do coelho, do site e do filhote, decisão de 26/11).** Um bloco por execução, em PR em rascunho, seguindo o roteiro e o protótipo. Não começar antes de o Felipe liberar.
 
 ## Registro das execuções
@@ -1141,3 +1142,23 @@ Sem commit novo no branch principal desde as 7h41 (o último é o merge do PR li
 **PR:** lipedubas-tech/MK#148 (só `estagio/defesa/`, juntado).
 
 **Próxima sugestão (13h41):** se a Cláudia responder, registrar as confirmações. Se não, ler a v3 no Canva (somente leitura) e conferir se o texto proposto em `notas-apresentador-v3.md` (07/12) já foi colado nas notas dos slides 13, 21 e 24; o que faltar entra no checklist da véspera.
+
+### 09/12/2026 — 13h41
+
+Sem commit novo no branch principal desde as 10h41 (o último é o merge do PR lipedubas-tech/MK#148). Os PRs abertos são os mesmos (#1, #125, #127, #129). As respostas da Cláudia ainda não chegaram, então esta execução fez a sugestão anterior: ler a v3 no Canva (somente leitura) e ver se as notas propostas em 07/12 já foram coladas.
+
+**Feito:**
+- **Conferência da v3** (`DAHcl1wLeiQ`, 30 slides): **nenhuma nota foi colada**; as 30 notas são as mesmas de 07/12. O texto dos slides também não mudou.
+- **Achado que a banca vê:** a capa mostra **"Banca: [a confirmar]"** em laranja, e "data: 15/12" numa linha solta. Conferido na miniatura do slide 1.
+- **`ensaio/checklist-vespera.md` (atualização de 09/12, 13h41):** o que ainda falta mudar no Canva, em duas tabelas: na tela (capa; slides 11 e 24, "três sessões" contra duas datas no diário; slide 27, a legenda da pintura) e só nas notas (13, 10, 11, 24, 1 e 4, 21, 26, 27 e 29, em ordem de prioridade). Dois cuidados: o PDF não leva as notas, e tudo precisa estar corrigido antes de baixar o PDF e o PPTX em 14/12. Corrigido também o número da colagem (slide 30, não 29).
+- **`ensaio/notas-apresentador-v3.md`:** uma linha no topo com o resultado da conferência.
+- Nada foi alterado no Canva, nos slides, no site, no código ou nas informações puras.
+
+**Perguntas para o Felipe:**
+- A Fran já disse quem está na banca? A capa ainda mostra "[a confirmar]".
+- Vai usar o modo apresentador do Canva no dia? Se não, as notas não precisam ser coladas; se sim, as dos slides 13, 10, 11 e 24 são as mais urgentes.
+- Continuam abertas: quais frases dos termos entram, por que Argos fecha a defesa, a clínica já viu o site?, o CSS da Tamiris (35), as sessões da cadela de 17 anos (32), a legenda da pintura (33), a OSH da cesariana (31), o tempo da defesa com a Fran, e juntar os PRs #127 e #129.
+
+**PR:** lipedubas-tech/MK#149 (só `estagio/defesa/`, juntado).
+
+**Próxima sugestão (16h41):** se a Cláudia responder, registrar as confirmações. Se não, um roteiro do ensaio de 12/12 em uma página (ordem: cronômetro, folha dos termos, a pessoa de fora levantando a mão, o que anotar), juntando o que hoje está espalhado em quatro arquivos de `ensaio/`.
