@@ -1114,6 +1114,6 @@ Sem commit novo no branch principal desde as 22h41 (o último é o merge do PR l
 - Quais frases dos termos entram na fala? (a folha tem a coluna para marcar)
 - Continuam abertas: por que Argos fecha a defesa, a banca completa, a clínica já viu o site?, o CSS da Tamiris (35), o slide 25 (34), a legenda da pintura (33), a OSH da cesariana (31), as sessões da cadela de 17 anos (32), o tempo da defesa com a Fran, e juntar os PRs #127 e #129.
 
-**PR:** (preenchido abaixo)
+**PR:** lipedubas-tech/MK#147 (só `estagio/defesa/`, juntado).
 
 **Próxima sugestão (10h41):** se a Cláudia responder, registrar as confirmações. Se não, conferir o `checklist-vespera.md` com as três folhas de papel (cronômetro, emergência, termos): o que imprimir, quantas cópias e quando, para que nada fique para a manhã de 15/12.
