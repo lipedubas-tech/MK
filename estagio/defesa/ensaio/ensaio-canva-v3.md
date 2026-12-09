@@ -8,6 +8,8 @@
 
 > **Atualização de 08/12, 10h41:** esta folha agora segue os **30 slides** da v3 (conferida no Canva às 10h41, sem mudança desde 07/12): a tabela bate com a `folha-cronometro-v3.pdf`, o slide 25 (cesariana) tem os três jeitos de passar por ele, o 26 (dificuldades) mostra o que o material tem para os três itens, e os seguintes foram renumerados. As falas dos outros slides não foram reescritas.
 >
+> **Atualização de 08/12, 22h41:** os termos técnicos que esta fala usa sem explicar (para a professora Talita) estão listados, com uma frase simples proposta para cada um, em [`termos-para-a-banca.md`](termos-para-a-banca.md). As falas abaixo não foram mudadas.
+>
 > **Os tempos são uma estimativa**: 100 palavras por minuto (ritmo de apresentação, com pausas), mais 5 s por troca de slide e o tempo dos modelos 3D. O seu tempo real, anotado no ensaio, vale mais do que esta conta.
 
 ## Como ensaiar (12/12 e 13/12, pelo cronograma)

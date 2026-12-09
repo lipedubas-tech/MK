@@ -73,6 +73,7 @@ uma entrada no fim deste arquivo (nunca apaga as anteriores).
   - *08/12 13h41: o `checklist-vespera.md` conferido com os 4 links da v3 (13, 17, 18 e o "Site" do 26). O site abre no modo de revisão, com as marcas "a confirmar" visíveis: esconder na véspera (pendência 35). Falta: os tempos reais dos ensaios e o teste na rede da sala.*
   - *08/12 16h41: a folha de emergência ganhou duas respostas do slide 26 (quem decide e faz a eutanásia; "o site está no ar?", com o "Site: não possui" do slide 3) e continua em uma página; a folha do cronômetro lembra "+ 0:30 se abrir o Site".*
   - *08/12 19h41: as perguntas da professora Talita pesquisadas, com fontes, e encaixadas nos slides 2, 10 e 27 da v3 (`ensaio/perguntas-da-professora-talita.md`); três respostas curtas entraram na folha de emergência, que continua em uma página.*
+  - *08/12 22h41: os termos técnicos da fala conferidos para quem não é da veterinária (`ensaio/termos-para-a-banca.md`): 8 sem explicação na fala (a parvovirose é o principal), com uma frase simples proposta para cada; cerca de 1 min a mais se todas entrarem.*
 - [ ] **Montar os slides definitivos (depois do coelho, do site e do filhote, decisão de 26/11).** Um bloco por execução, em PR em rascunho, seguindo o roteiro e o protótipo. Não começar antes de o Felipe liberar.
 
 ## Registro das execuções
@@ -1073,3 +1074,25 @@ Sem commit novo no branch principal desde as 16h41 (o último é o merge do PR l
 **PR:** lipedubas-tech/MK#145 (só `estagio/defesa/`, juntado).
 
 **Próxima sugestão (22h41):** se a Cláudia responder, registrar as confirmações. Se não, conferir a fala dos slides 2 e 12 (`ensaio-canva-v3.md`) com os termos que uma pessoa de fora da veterinária não conhece (seção 12 do simulado: cada termo técnico com uma frase simples na primeira vez), e listar os que faltam explicar, sem reescrever as falas.
+
+### 08/12/2026 — 22h41
+
+Sem commit novo no branch principal desde as 19h41 (o último é o merge do PR lipedubas-tech/MK#145). Os PRs abertos são os mesmos (#1, #125, #127, #129). A v3 do Canva continua salva às 16h42 de 08/12, com o mesmo texto nos 30 slides. As respostas da Cláudia ainda não chegaram, então esta execução fez a sugestão anterior: os termos técnicos para a professora Talita.
+
+**Feito:**
+- **`ensaio/termos-para-a-banca.md` (novo):** conferi a fala de `ensaio-canva-v3.md` e o texto dos 30 slides com a regra da seção 12 do simulado (cada termo técnico com uma frase simples na primeira vez).
+  - **12 termos já estão explicados** na fala (osteotomia do olécrano, criocirurgia, vesicante, fecaloma, esporotricose, entre outros).
+  - **8 faltam, prioridade alta:** parvovirose (22; a fala nunca diz o que é), úmero e côndilos (13), ulna (13), fluidoterapia (10 e 24), melanoma (14), sarcoma (15), acesso (16) e o "colar" do gato (19). Para cada um, uma frase curta proposta, tirada do material quando ele tem (cateter, colar elizabetano) e marcada "definição geral" quando não tem. Nada sobre benigno ou maligno, nem o tipo do sarcoma: continua [a confirmar].
+  - **7 de prioridade média**, que só aparecem no texto do slide ou na legenda (hemograma, bioquímico, criocautério, dissecção...), com a resposta curta se perguntarem.
+  - O custo: as 8 frases somam 104 palavras, **cerca de 1 min**; a conta vai de cerca de 20 min 08 s para cerca de 21 min 10 s. Os slides 10 e 11 mostram os nomes dos casos antes de cada caso; uma frase no 11 resolve.
+  - Uma sugestão para o ensaio de 12/12: alguém de fora da veterinária levanta a mão a cada palavra que não entender.
+- **`ensaio/ensaio-canva-v3.md` e `simulado-banca/simulado.md` (seção 12):** uma nota apontando para a página nova. As falas não foram mudadas.
+- Nada foi alterado no Canva, nos slides, no site, no código ou nas informações puras.
+
+**Perguntas para o Felipe:**
+- Quais frases entram na fala? (sugestão mínima: parvovirose, côndilos e fluidoterapia)
+- Continuam abertas: por que Argos fecha a defesa, a banca completa, a clínica já viu o site?, o CSS da Tamiris (35), o slide 25 (34), a legenda da pintura (33), a OSH da cesariana (31), as sessões da cadela de 17 anos (32), o tempo da defesa com a Fran, e juntar os PRs #127 e #129.
+
+**PR:** lipedubas-tech/MK#146 (só `estagio/defesa/`, juntado).
+
+**Próxima sugestão (amanhã, 7h41):** se a Cláudia responder, registrar as confirmações. Se não, juntar numa folha de uma página, para imprimir, as 8 frases dos termos ao lado do slide em que entram (para levar no ensaio de 12/12), ou conferir a folha de emergência com os termos novos (se a banca perguntar "o que é parvovirose?", a resposta já está lá?).
