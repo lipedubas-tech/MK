@@ -77,6 +77,7 @@ uma entrada no fim deste arquivo (nunca apaga as anteriores).
   - *09/12 7h41: a folha dos termos para imprimir e levar ao ensaio de 12/12 (`ensaio/folha-termos-v3.html` e `.pdf`, uma página): as frases em ordem de slide, com o tempo de cada uma e uma coluna "Entra?" para marcar. Falta: a escolha do Felipe e os tempos reais dos ensaios.*
   - *09/12 10h41: as três folhas de papel no `checklist-vespera.md` (o que imprimir, quantas cópias e quando): cronômetro e termos até sexta, 11/12 (os ensaios caem no fim de semana), emergência na segunda, 14/12. Conferidas em tons de cinza: legíveis; o amarelo dos termos vira cinza claro.*
   - *09/12 13h41: a v3 no Canva conferida (somente leitura): nenhuma nota proposta em 07/12 foi colada. No `checklist-vespera.md`, a lista do que falta mudar, separando o que a banca vê na tela (a capa ainda mostra "Banca: [a confirmar]"; slides 11, 24 e 27) do que fica só nas notas, e o lembrete de corrigir antes de baixar o PDF de 14/12.*
+  - *09/12 16h41: o roteiro do ensaio de 12/12 em uma página (`ensaio/roteiro-ensaio-12-12.html` e `.pdf`): preparo, passada sem parar com os 6 marcos, banca de mentira com seis perguntas da folha de emergência, o que anotar e mandar, e o ensaio de domingo. Falta: os tempos reais dos ensaios.*
 - [ ] **Montar os slides definitivos (depois do coelho, do site e do filhote, decisão de 26/11).** Um bloco por execução, em PR em rascunho, seguindo o roteiro e o protótipo. Não começar antes de o Felipe liberar.
 
 ## Registro das execuções
@@ -1162,3 +1163,27 @@ Sem commit novo no branch principal desde as 10h41 (o último é o merge do PR l
 **PR:** lipedubas-tech/MK#149 (só `estagio/defesa/`, juntado).
 
 **Próxima sugestão (16h41):** se a Cláudia responder, registrar as confirmações. Se não, um roteiro do ensaio de 12/12 em uma página (ordem: cronômetro, folha dos termos, a pessoa de fora levantando a mão, o que anotar), juntando o que hoje está espalhado em quatro arquivos de `ensaio/`.
+
+### 09/12/2026 — 16h41
+
+Sem commit novo no branch principal desde as 13h41 (o último é o merge do PR lipedubas-tech/MK#149). Os PRs abertos são os mesmos (#1, #125, #127, #129). As respostas da Cláudia ainda não chegaram, então esta execução fez a sugestão anterior.
+
+**Feito:**
+- **`ensaio/roteiro-ensaio-12-12.html` e `.pdf` (novos, uma página A4):** o ensaio de sábado em ordem, juntando o que estava em quatro arquivos de `ensaio/`. Cerca de 50 min:
+  1. **Antes (10 min):** Canva em modo apresentação, cronômetro, frases dos termos marcadas, e o combinado com a pessoa de fora (levantar a mão e anotar o slide, sem interromper).
+  2. **A passada sem parar (cerca de 20 min):** os 6 marcos ◆ com o acumulado previsto (5:07, 8:47, 14:20, 17:28, 18:18, 20:08); os links 13, 17 e 18 abertos de verdade; anotar qual jeito usou no slide 25.
+  3. **A banca de mentira (10 min):** seis perguntas tiradas da folha de emergência (slides 10, 13, 19, 25, 26 e 27), respondidas sem olhar a folha, com ✓, ~ ou ✗; uma delas de surpresa.
+  4. **Depois (10 min):** o que anotar e o que mandar (uma foto das folhas basta).
+  - **Domingo, 13/12:** só a passada, agora com os links abertos em abas antes, como no dia 15; refazer as perguntas com ✗ ou ~.
+  - O PDF foi aberto e conferido em tons de cinza: uma página, legível.
+- **`ensaio/checklist-vespera.md`:** uma linha no checklist de sexta, 11/12, para imprimir também o roteiro.
+- Nada foi alterado no Canva, nos slides, no site, no código ou nas informações puras.
+
+**Perguntas para o Felipe:**
+- Quem vai assistir ao ensaio de sábado no papel da banca? As seis perguntas são propostas; troque as que quiser.
+- A Fran já disse quem está na banca e o tempo da defesa (mínimo e máximo)?
+- Continuam abertas: quais frases dos termos entram, por que Argos fecha a defesa, a clínica já viu o site?, o CSS da Tamiris (35), as sessões da cadela de 17 anos (32), a legenda da pintura (33), a OSH da cesariana (31), as notas no modo apresentador, e juntar os PRs #127 e #129.
+
+**PR:** lipedubas-tech/MK#150 (só `estagio/defesa/`, juntado).
+
+**Próxima sugestão (19h41):** se a Cláudia responder, registrar as confirmações. Se não, conferir as respostas da folha de emergência para as seis perguntas do ensaio com o diário (`informacoes-do-estagio.md`), uma a uma, para que nenhuma resposta segura dependa de algo que não está registrado.
