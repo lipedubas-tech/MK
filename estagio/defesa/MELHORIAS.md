@@ -1138,6 +1138,6 @@ Sem commit novo no branch principal desde as 7h41 (o último é o merge do PR li
 - Quais frases dos termos entram na fala?
 - Continuam abertas: por que Argos fecha a defesa, a banca completa, a clínica já viu o site?, o CSS da Tamiris (35), o slide 25 (34), a legenda da pintura (33), a OSH da cesariana (31), as sessões da cadela de 17 anos (32), o tempo da defesa com a Fran, e juntar os PRs #127 e #129.
 
-**PR:** (preenchido no próximo commit)
+**PR:** lipedubas-tech/MK#148 (só `estagio/defesa/`, juntado).
 
-**Próxima sugestão (13h41):** se a Cláudia responder, registrar as confirmações. Se não, conferir as notas do apresentador do Canva (slides 13, 21 e 24, anotadas no PR #127 como desatualizadas) com a v3 de agora, e deixar o texto pronto para colar, caso ainda não tenha sido corrigido.
+**Próxima sugestão (13h41):** se a Cláudia responder, registrar as confirmações. Se não, ler a v3 no Canva (somente leitura) e conferir se o texto proposto em `notas-apresentador-v3.md` (07/12) já foi colado nas notas dos slides 13, 21 e 24; o que faltar entra no checklist da véspera.
