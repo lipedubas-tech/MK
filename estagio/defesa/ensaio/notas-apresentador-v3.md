@@ -106,7 +106,7 @@ A nota fala de Argos e da Mundo Animal, mas não do seu texto, que é o principa
 
 **Proposta:**
 > Ler o texto do slide devagar. É o fim.
-> Opcional, uma frase sobre a imagem: "Na Odisseia, depois de vinte anos fora, só o cão, Argos, reconhece Odisseu." (cerca de 8 s)
+> Opcional, uma frase sobre a imagem: "Na Odisseia, Odisseu volta para casa depois de vinte anos, disfarçado de mendigo, e o primeiro a reconhecê-lo é o velho cão, Argos." (cerca de 8 s; ajustada em 10/12, 13h41: o filho já sabia e a ama o reconhece depois)
 > A pintura é de Briton Riviere, 1885 [conferir a data na fonte da imagem antes de 15/12].
 > Cerca de 45 s.
 

@@ -82,6 +82,7 @@ uma entrada no fim deste arquivo (nunca apaga as anteriores).
   - *09/12 22h41: as outras nove respostas da folha de emergência conferidas com o diário (`ensaio/conferencia-respostas-ensaio.md`, parte 2): quatro ajustadas (18, 20, 22 e as fotos). Achado na tela: os slides 6, 7 e 8 da v3 dizem "Fonte: O autor, 2026", mas três fotos são recortes das da Yasmin (entrou no checklist). A folha continua em uma página.*
   - *10/12 7h41: o simulado alinhado com a folha de emergência (7 respostas) e a fala dos casos (slides 12 a 25 de `ensaio-canva-v3.md`) conferida com o diário: três ajustes na fala (22, a parvo "por causa da vacina"; 23, "pomada" em vez de spray de rifamicina; 25, "os dois filhotes do útero"), em `ensaio/conferencia-respostas-ensaio.md`, parte 3. Falta: os tempos reais dos ensaios.*
   - *10/12 10h41: a fala da Parte 1 (slides 1 a 11 de `ensaio-canva-v3.md`) conferida com o diário e com a tela da v3: cinco ajustes (2, "todos os dias"; 7, "todo animal"; 9, "ao lado"; 10, "cirurgias ortopédicas"; 11, doze casos e a cadela até o fim de novembro). A conta das 216 h fecha (27 dias × 8 h, sem 02/11 e 20/11); a capa diz "Profa. Dra.", não registrado (entrou no checklist). Em `ensaio/conferencia-respostas-ensaio.md`, parte 4.*
+  - *10/12 13h41: a fala do fim (slides 26 a 30) conferida com o diário e com a tela: a fala inteira está conferida. Dois ajustes (26, "duas castrações" em 02/12 e 04/12; 27, Argos é "o primeiro a reconhecê-lo", não "o único", também na folha de emergência, que continua em uma página) e, na tela, "À Minha mãe" no slide 29 (entrou no checklist). Em `ensaio/conferencia-respostas-ensaio.md`, parte 5. Falta: os tempos reais dos ensaios.*
 - [ ] **Montar os slides definitivos (depois do coelho, do site e do filhote, decisão de 26/11).** Um bloco por execução, em PR em rascunho, seguindo o roteiro e o protótipo. Não começar antes de o Felipe liberar.
 
 ## Registro das execuções
@@ -1287,3 +1288,28 @@ Sem commit novo no branch principal desde as 7h41 (o último é o merge do PR li
 **PR:** lipedubas-tech/MK#154 (só `estagio/defesa/`, juntado).
 
 **Próxima sugestão (13h41):** se a Cláudia responder, registrar as confirmações. Se não, conferir com o diário a fala dos slides 26 a 30 (dificuldades, considerações finais, Argos e agradecimentos), fechando a conferência da fala inteira.
+
+### 10/12/2026 — 13h41
+
+Sem commit novo no branch principal desde as 10h41 (o último é o merge do PR lipedubas-tech/MK#154). Os PRs abertos são os mesmos (#1, #125, #127, #129). As respostas da Cláudia ainda não chegaram, então esta execução fez a sugestão anterior.
+
+**Feito:**
+- **A fala do fim conferida (slides 26 a 30 de `ensaio/ensaio-canva-v3.md`)** com o diário e com o texto e as notas da v3 no Canva (somente leitura). Com isso, **a fala dos 30 slides está toda conferida**. Dois ajustes:
+  - **26 (dificuldades):** o material de apoio dizia "dias com várias cirurgias seguidas (02/12 e 04/12)"; o diário registra duas castrações em cada dia. A fala continua sendo sua.
+  - **27 (Argos):** "só o cão reconhece Odisseu" virou "o primeiro a reconhecê-lo é o velho cão": no poema, Telêmaco já sabia (canto XVI) e Euricleia o reconhece depois, pela cicatriz (canto XIX). Com a professora Talita na banca, vale ser exato. O mesmo ajuste na folha de emergência, no simulado, em `perguntas-da-professora-talita.md` e em `notas-apresentador-v3.md`.
+- **Confere:** o texto das considerações finais (palavra por palavra com a tela), os agradecimentos e o slide 28.
+- **Achado na tela:** o slide 29 diz "À **M**inha mãe e meu padrasto". Entrou no `ensaio/checklist-vespera.md`.
+- **`ensaio/respostas-de-emergencia.html` e `.pdf`:** a resposta do 27; o PDF foi refeito e conferido em tons de cinza: continua em uma página.
+- Registro em `ensaio/conferencia-respostas-ensaio.md`, parte 5. Tempo: cerca de 2 s a mais; a folha do cronômetro não muda.
+- Nada foi alterado no Canva, nos slides, no site, no código ou nas informações puras.
+
+**Perguntas para o Felipe:**
+- A nota do slide 26 diz "respeitando o espaço dela" e "já estava cansado": foi assim que você sentiu? Se sim, pode entrar no diário.
+- A Fran é doutora? O seu horário era das 9h às 18h? Você esteve na clínica em 02/11 ou 20/11?
+- A Cláudia disse que a parvovirose caiu por causa da vacina? Slides 6, 7 e 8: que linha de fonte para as fotos da Yasmin?
+- Quem vai fazer o papel da banca no sábado? A Fran já disse quem está na banca e o tempo da defesa?
+- Continuam abertas: quais frases dos termos entram, por que Argos fecha a defesa, a clínica já viu o site?, o CSS da Tamiris (35), as sessões da cadela de 17 anos (32), a legenda da pintura (33), a OSH da cesariana (31), as notas no modo apresentador, e juntar os PRs #127 e #129.
+
+**PR:** lipedubas-tech/MK#155 (só `estagio/defesa/`, juntado).
+
+**Próxima sugestão (16h41):** se a Cláudia responder, registrar as confirmações. Se não, juntar numa folha de uma página tudo o que a banca vê na tela e ainda precisa mudar no Canva antes do PDF de 14/12 (capa, 6–8, 11, 24, 27, 29), em ordem de slide, para o Felipe corrigir de uma vez.

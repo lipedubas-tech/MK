@@ -150,3 +150,32 @@ folha do cronômetro não muda.
 - O seu horário era das 9h às 18h, com uma hora de almoço? O diário diz das 8h às 18h. Se o termo de estágio
   disser 216 h, a conta de 27 dias × 8 h é a resposta para "como deu 216 horas?".
 - Você esteve na clínica em 02/11 ou 20/11? Se esteve, a conta muda.
+
+## Parte 5 — a fala do fim conferida (10/12/2026, 13h41)
+
+A fala dos slides 26 a 30 de `ensaio-canva-v3.md` (dificuldades, considerações finais, dúvidas, agradecimentos
+e colagem) foi conferida com o diário (seções 2, 3 e 6 de `informacoes-do-estagio.md`) e com o texto e as notas
+desses slides na v3 do Canva, lidos **somente leitura**. Com esta parte, **a fala inteira (1 a 30) está
+conferida**. Nada foi mudado no Canva nem nas informações puras.
+
+| Slide | Situação | O que mudou |
+|---|---|---|
+| 26 Dificuldades | **Ajustado o material de apoio** (a fala é sua). "Mais de 4 horas na cirurgia da Katita, sem almoço" confere (dia 02 e seção 4.1). O golden retriever no ultrassom "com a família presente" e a eutanásia do cão idoso "depois de uma longa conversa com a dona" conferem (dia 01), e a de 19/11 também. "Dias com várias cirurgias seguidas (02/12 e 04/12)" dizia mais que o diário: são **duas castrações em cada dia**, sem registro de que foram seguidas. | "duas castrações em 02/12 (uma gata e um cachorro) e duas em 04/12 (dois gatos)". |
+| 26 (nota do Canva) | A nota antiga diz "respeitando o espaço dela" e "mesmo quando eu já estava cansado". Não estão no diário, mas são sentimentos seus: só você sabe se foi assim. | Nada. |
+| 27 Considerações | **Confere.** O texto da fala é o da tela, palavra por palavra. A nota do Canva ("a anotação do meu primeiro dia, sobre quanto do trabalho envolve as pessoas") confere com a reflexão do dia 01. | Nada no texto. |
+| 27 (a frase opcional sobre Argos) | **Ajustada.** "Só o cão reconhece Odisseu" simplifica demais o poema: o filho, Telêmaco, já sabia (Odisseu se revelou a ele no canto XVI, antes da cena de Argos no XVII), e a ama, Euricleia, o reconhece depois, pela cicatriz, no canto XIX. Argos é o primeiro a reconhecê-lo no disfarce, sem que ninguém conte. Com uma professora de história na banca, vale ser exato. | "o primeiro a reconhecê-lo é o velho cão, Argos". O mesmo ajuste na folha de emergência, no simulado (seção da Odisseia), em `perguntas-da-professora-talita.md` e em `notas-apresentador-v3.md`. |
+| 28 Dúvidas | **Confere** com a tela ("Técnico em Agropecuária · IFC Campus Santa Rosa do Sul"; o diário diz "Integrado ao Ensino Médio", e a forma curta está certa). | Nada. |
+| 29 Agradecimentos | **Confere** com a tela (mãe e padrasto, Franciele, Cláudia Helena Bratti da Silva, equipe). A nota do Canva agradece também "à banca pela escuta". **Na tela:** "À **M**inha mãe", com M maiúsculo no meio da frase. | Opcional: "e à banca" no fim da fala (+ 1 s). O "M" entrou no `checklist-vespera.md`. |
+| 30 Colagem | Sem fala. A pergunta "todos os que aparecem toparam?" continua no checklist. | Nada. |
+
+**Tempo:** a frase de Argos ficou cerca de 2 s mais longa, e o "e à banca", se entrar, 1 s. A folha do
+cronômetro não muda.
+
+**Ainda com a frase antiga:** `roteiro/fala-completa.md` (de 20/11, a versão anterior à v3) e as variantes de
+`odisseu-argos/`. Não foram mudados porque a v3 não usa aquela abertura; se a abertura com Argos voltar, troque
+"só o cão" por "o primeiro a reconhecê-lo".
+
+**Para o Felipe:**
+- A nota do slide 26 ("respeitando o espaço dela", "já estava cansado"): é como você sentiu? Se for, pode entrar
+  como reflexão sua no diário.
+- Slide 29: trocar "À Minha mãe e meu padrasto" por "À minha mãe e ao meu padrasto" antes de baixar o PDF de 14/12.
