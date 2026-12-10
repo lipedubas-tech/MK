@@ -1359,6 +1359,6 @@ Sem commit novo no branch principal desde as 16h41 (o último é o merge do PR l
 - Quem vai fazer o papel da banca no sábado?
 - Continuam abertas: quais frases dos termos entram, por que Argos fecha a defesa, a clínica já viu o site?, o CSS da Tamiris (35), a OSH da cesariana (31), as notas no modo apresentador, e juntar os PRs #127 e #129.
 
-**PR:** (preenchido depois do merge)
+**PR:** lipedubas-tech/MK#157 (só `estagio/defesa/`, juntado).
 
 **Próxima sugestão (22h41):** se a Cláudia ou a Fran responderem, registrar as confirmações e atualizar as folhas. Se não, conferir o `simulado-banca/simulado.md` (seção 13 e as respostas que ainda não passaram pela folha de emergência) com a fala corrigida, ou preparar uma versão de uma página do "o que dizer se o link 3D não abrir" para cada um dos três links, se ainda não estiver no checklist da véspera.
