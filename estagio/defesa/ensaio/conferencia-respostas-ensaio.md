@@ -179,3 +179,39 @@ cronômetro não muda.
 - A nota do slide 26 ("respeitando o espaço dela", "já estava cansado"): é como você sentiu? Se for, pode entrar
   como reflexão sua no diário.
 - Slide 29: trocar "À Minha mãe e meu padrasto" por "À minha mãe e ao meu padrasto" antes de baixar o PDF de 14/12.
+
+## Parte 6 — as folhas de papel conferidas com a fala (10/12/2026, 19h41)
+
+As folhas que vão para a impressão de sexta (11/12) foram conferidas com a fala dos 30 slides, já corrigida nas
+partes 3 a 5. Nada foi mudado no Canva nem nas informações puras.
+
+**O achado: a conta do tempo estava baixa.** As partes 3 a 5 estimaram "cerca de 3 s" e "cerca de 2 s" a mais,
+mas ninguém recontou as palavras. Recontadas (o mesmo método da tabela: palavras separadas por espaço, × 0,6 s,
++ 5 s por troca de slide), oito slides mudaram:
+
+| Slide | Palavras antes → agora | Previsto antes → agora |
+|---|---|---|
+| 2 | 69 → 66 | 0:46 → 0:45 |
+| 7 | 29 → 39 | 0:22 → 0:28 |
+| 9 | 54 → 55 | 0:37 → 0:38 |
+| 10 | 66 → 71 | 0:45 → 0:48 |
+| 11 | 42 → 45 | 0:30 → 0:32 |
+| 22 | 52 → 55 | 0:36 → 0:38 |
+| 23 | 74 → 80 | 0:49 → 0:53 |
+| 25 (jeito A) | 62 → 65 | 0:50 → 0:52 |
+
+Total: **20 min 08 s → 20 min 27 s** (+ 19 s). Os marcos ◆ ficam 5:16, 8:58, 14:31, 17:45, 18:37 e 20:27.
+Com o Gatito, cerca de 21 min 12 s; com as frases dos termos, cerca de 21 min 34 s. A frase opcional de Argos
+tem 22 palavras: cerca de 13 s, não 8 s. A frase das medicações de 04/12, cerca de 8 s.
+
+| Folha | O que mudou |
+|---|---|
+| `folha-cronometro-v3.html` e `.pdf` | Os tempos e o acumulado; Argos + 0:13; medicações + 0:08 no 10; cesariana no jeito B − 0:37; "cortando tudo, cerca de 16 min 30 s"; as frases dos termos (+ 1:07) entre o que pode entrar. Continua em uma página. |
+| `roteiro-ensaio-12-12.html` e `.pdf` | Os 6 marcos. Continua em uma página. |
+| `ensaio-canva-v3.md` | A tabela recontada e o total; nota explicando a mudança. |
+| `respostas-de-emergencia.html` e `.pdf` | Duas respostas que faltavam para o que a banca vê na tela: **4**, "Como deu 216 horas?" (27 dias × 8 h, [a confirmar no termo]), e **24**, "Quantas sessões?" (as de 29/10 e 25/11; a terceira [a confirmar]). Para caber, o espaçamento das linhas da tabela ficou um pouco menor; o texto não mudou de tamanho. Continua em uma página, conferida em tons de cinza. |
+| `folha-termos-v3.html` e `.pdf`, `termos-para-a-banca.md` | A nota da fluidoterapia no 24 avisa que o diário registra duas sessões; a conta com os termos foi para 21 min 34 s. |
+
+**Conferido sem mudança:** a folha de emergência já tinha os ajustes do dia (22 sem "por causa da vacina", 25
+"os dois filhotes do útero", 26 duas castrações em cada dia, 27 "o primeiro a reconhecer"); a folha dos termos
+não fala de vacina, pomada nem "só o cão"; a folha das correções na tela (16h41) bate com o checklist.

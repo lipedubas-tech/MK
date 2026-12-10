@@ -25,41 +25,43 @@
 | Slide | Conteúdo | Fala (palavras) | 3D / pausa | Previsto | Acumulado | Seu tempo |
 |---|---|---|---|---|---|---|
 | 1 | Capa | 45 | — | 0:32 | 0:32 | |
-| 2 | Histórico da clínica (o Rangel) | 69 | — | 0:46 | 1:18 | |
-| 3 | Informações do estagiário e da empresa | 38 | — | 0:28 | 1:46 | |
-| 4 | Área do estágio | 40 | — | 0:29 | 2:15 | |
-| 5 | Serviços: consultas e exames | 32 | — | 0:24 | 2:39 | |
-| 6 | Serviços: cirurgia e cuidados | 30 | — | 0:23 | 3:02 | |
-| 7 | Infraestrutura: recepção e apoio | 29 | — | 0:22 | 3:24 | |
-| 8 | Infraestrutura: ambientes clínicos | 27 | — | 0:21 | 3:45 | |
-| 9 | Equipamentos | 54 | — | 0:37 | 4:22 | |
-| 10 | Atividades realizadas | 66 | — | 0:45 | **5:07** ◆ | |
-| 11 | Seleção de casos | 42 | — | 0:30 | 5:37 | |
-| 12 | O primeiro dia (28/10) | 57 | — | 0:39 | 6:16 | |
-| 13 | Katita (+ link 3D) | 138 | 48 s de animação + 15 s para abrir e voltar | 2:31 | **8:47** ◆ | |
-| 14 | Criocirurgia | 62 | — | 0:42 | 9:29 | |
-| 15 | Quimioterapia | 38 | — | 0:28 | 9:57 | |
-| 16 | Quimioterapia: a aplicação | 52 | — | 0:36 | 10:33 | |
-| 17 | Castração (+ link 3D) | 73 | 36 s de animação + 15 s | 1:40 | 12:13 | |
-| 18 | Nodulectomia (+ link 3D) | 31 | 27 s de animação + 15 s | 1:06 | 13:19 | |
-| 19 | Esporotricose | 93 | — | 1:01 | **14:20** ◆ | |
-| 20 | Fecaloma | 54 | — | 0:37 | 14:57 | |
-| 21 | Filhotes | 44 | — | 0:31 | 15:28 | |
-| 22 | Filhote com parvovirose | 52 | — | 0:36 | 16:04 | |
-| 23 | Coelho com miíase | 74 | — | 0:49 | 16:53 | |
-| 24 | Cadela de 17 anos | 50 | — | 0:35 | **17:28** ◆ | |
-| 25 | Cesariana de emergência (slide novo) | 62 (jeito A, contar) | — | 0:50 | **18:18** ◆ | |
-| 26 | Dificuldades (três itens) | — * | — | 0:44 | 19:02 | |
-| 27 | Considerações finais | 50 | — | 0:35 | 19:37 | |
-| 28 | Dúvidas e perguntas? | — * | — | 0:08 | 19:45 | |
-| 29 | Agradecimentos | — * | — | 0:13 | 19:58 | |
-| 30 | Colagem | — | 10 s na colagem | 0:10 | **20:08** ◆ | |
+| 2 | Histórico da clínica (o Rangel) | 66 | — | 0:45 | 1:17 | |
+| 3 | Informações do estagiário e da empresa | 38 | — | 0:28 | 1:45 | |
+| 4 | Área do estágio | 40 | — | 0:29 | 2:14 | |
+| 5 | Serviços: consultas e exames | 32 | — | 0:24 | 2:38 | |
+| 6 | Serviços: cirurgia e cuidados | 30 | — | 0:23 | 3:01 | |
+| 7 | Infraestrutura: recepção e apoio | 39 | — | 0:28 | 3:29 | |
+| 8 | Infraestrutura: ambientes clínicos | 27 | — | 0:21 | 3:50 | |
+| 9 | Equipamentos | 55 | — | 0:38 | 4:28 | |
+| 10 | Atividades realizadas | 71 | — | 0:48 | **5:16** ◆ | |
+| 11 | Seleção de casos | 45 | — | 0:32 | 5:48 | |
+| 12 | O primeiro dia (28/10) | 57 | — | 0:39 | 6:27 | |
+| 13 | Katita (+ link 3D) | 138 | 48 s de animação + 15 s para abrir e voltar | 2:31 | **8:58** ◆ | |
+| 14 | Criocirurgia | 62 | — | 0:42 | 9:40 | |
+| 15 | Quimioterapia | 38 | — | 0:28 | 10:08 | |
+| 16 | Quimioterapia: a aplicação | 52 | — | 0:36 | 10:44 | |
+| 17 | Castração (+ link 3D) | 73 | 36 s de animação + 15 s | 1:40 | 12:24 | |
+| 18 | Nodulectomia (+ link 3D) | 31 | 27 s de animação + 15 s | 1:06 | 13:30 | |
+| 19 | Esporotricose | 93 | — | 1:01 | **14:31** ◆ | |
+| 20 | Fecaloma | 54 | — | 0:37 | 15:08 | |
+| 21 | Filhotes | 44 | — | 0:31 | 15:39 | |
+| 22 | Filhote com parvovirose | 55 | — | 0:38 | 16:17 | |
+| 23 | Coelho com miíase | 80 | — | 0:53 | 17:10 | |
+| 24 | Cadela de 17 anos | 50 | — | 0:35 | **17:45** ◆ | |
+| 25 | Cesariana de emergência (slide novo) | 65 (jeito A, contar) | — | 0:52 | **18:37** ◆ | |
+| 26 | Dificuldades (três itens) | — * | — | 0:44 | 19:21 | |
+| 27 | Considerações finais | 50 | — | 0:35 | 19:56 | |
+| 28 | Dúvidas e perguntas? | — * | — | 0:08 | 20:04 | |
+| 29 | Agradecimentos | — * | — | 0:13 | 20:17 | |
+| 30 | Colagem | — | 10 s na colagem | 0:10 | **20:27** ◆ | |
 
 **◆ = marco**: olhe o cronômetro nesse slide e anote.
 
 \* Slides 26, 28 e 29: a fala é sua e ainda não está escrita aqui, então o tempo previsto é o da `folha-cronometro-v3.pdf` (a estimativa de `notas-apresentador-v3.md`, seção 3), não uma contagem de palavras.
 
-**Total previsto: cerca de 20 min 08 s**, sem contar as perguntas da banca (a mesma conta da `folha-cronometro-v3.pdf`). No slide 25, o jeito B (uma frase) custa 0:15 e o jeito C (passar em silêncio) 0:05, o que tira cerca de 35 s a 45 s. Com o Gatito nas dificuldades (decisão de 03/12, PR lipedubas-tech/MK#129, ainda não juntado), some cerca de 45 s: **cerca de 20 min 50 s**. Com o trecho "30 dias depois" da Katita, mais 30 s.
+**Total previsto: cerca de 20 min 27 s**, sem contar as perguntas da banca (a mesma conta da `folha-cronometro-v3.pdf`). No slide 25, o jeito B (uma frase) custa 0:15 e o jeito C (passar em silêncio) 0:05, o que tira cerca de 35 s a 45 s. Com o Gatito nas dificuldades (decisão de 03/12, PR lipedubas-tech/MK#129, ainda não juntado), some cerca de 45 s: **cerca de 21 min 12 s**. Com o trecho "30 dias depois" da Katita, mais 30 s.
+
+*(10/12, 19h41: a tabela foi recontada com a fala conferida hoje (partes 3 a 5 de `conferencia-respostas-ensaio.md`). Oito slides mudaram de palavras: 2 (69 → 66), 7 (29 → 39), 9 (54 → 55), 10 (66 → 71), 11 (42 → 45), 22 (52 → 55), 23 (74 → 80) e 25 (62 → 65). Somam 28 palavras, cerca de **19 s**, e não 3 s a 5 s, como as conferências estimaram: o total passou de 20 min 08 s para **20 min 27 s**. Mesma conta de antes: palavras × 0,6 s + 5 s por troca de slide.)*
 
 *(Até 07/12, 16h41, esta tabela tinha 29 linhas e somava cerca de 19 min: a diferença é o slide 25 novo e o 26 com três itens. Renumerada em 08/12, às 10h41.)*
 
@@ -117,7 +119,7 @@
 ### 10. Atividades realizadas ◆
 > "De 28 de outubro a 7 de dezembro, eu acompanhei e auxiliei, sempre sob supervisão da médica veterinária, a rotina inteira da clínica: consultas, internamento e fluidoterapia; a cirurgia ortopédica da Katita, castrações, nodulectomias, criocirurgia e odontologia; exames de sangue, testes rápidos, raio-X e ultrassom; quimioterapia e uma transfusão de sangue; vacinas, antiparasitários e a esterilização dos instrumentos. Incisão, sutura e eutanásia são atos do veterinário; o meu papel foi auxiliar."
 
-*(10/12, 10h41: a fala dizia "cirurgias ortopédicas", no plural; a única registrada é a da Katita. Entraram odontologia e antiparasitários, que estão na tela. Se quiser dizer o que você mesmo fez, a frase registrada é: "e, no último dia, a Cláudia me deixou aplicar medicações subcutâneas em animais anestesiados" (+ 6 s). **[decisão sua]**)*
+*(10/12, 10h41: a fala dizia "cirurgias ortopédicas", no plural; a única registrada é a da Katita. Entraram odontologia e antiparasitários, que estão na tela. Se quiser dizer o que você mesmo fez, a frase registrada é: "e, no último dia, a Cláudia me deixou aplicar medicações subcutâneas em animais anestesiados" (+ 8 s). **[decisão sua]**)*
 
 *(**[confirmar com a Fran como dizer o papel do estagiário]**, pendência antiga. A contagem atualizada até 04/12 está em `parte1-clinica/atividades-contagem.md`, se a banca pedir números.)*
 
@@ -230,7 +232,7 @@
 *(O texto é o seu, que está no slide. Leia devagar; é o fim.)*
 > "Dizer apenas que me preparei pro mercado de trabalho seria uma besteira tão grande. O que eu vi: aprendi sobre humanidade, propósito, ética, e vi a forma de amor mais pura. Tive o privilégio de testemunhar várias vezes o amor animal. Tenho certeza que isso vai me marcar pra sempre."
 
-*(Se quiser, uma frase sobre a imagem: "Na Odisseia, Odisseu volta para casa depois de vinte anos, disfarçado de mendigo, e o primeiro a reconhecê-lo é o velho cão, Argos." Cerca de 8 s. **[decisão sua]**)*
+*(Se quiser, uma frase sobre a imagem: "Na Odisseia, Odisseu volta para casa depois de vinte anos, disfarçado de mendigo, e o primeiro a reconhecê-lo é o velho cão, Argos." Cerca de 13 s (22 palavras; antes estava 8 s). **[decisão sua]**)*
 
 *(Conferido em 10/12, 13h41: a frase antiga dizia "só o cão reconhece Odisseu". No poema, o filho, Telêmaco, já sabia, porque Odisseu se revelou a ele no canto XVI, e a ama Euricleia o reconhece depois, pela cicatriz, no canto XIX. Uma professora de história pode lembrar disso; "o primeiro a reconhecê-lo" é exato. Detalhes em `conferencia-respostas-ensaio.md`, parte 5.)*
 
@@ -256,7 +258,7 @@ Na ordem de quem sai primeiro, sem tocar nos casos que você marcou como centrai
 | Animação da castração (fica só o slide) | cerca de 50 s | A fala do slide 17 basta |
 | Slides 5 a 8 numa frase só | cerca de 1 min | A fala do slide 5 cobre os quatro |
 
-Cortando tudo, a defesa cai para cerca de 16 min (a mesma conta da folha do cronômetro). **Não corte a Katita nem a esporotricose.**
+Cortando tudo, a defesa cai para cerca de 16 min 30 s (a mesma conta da folha do cronômetro). **Não corte a Katita nem a esporotricose.**
 
 ## Depois do ensaio
 

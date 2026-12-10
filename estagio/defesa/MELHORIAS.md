@@ -84,6 +84,7 @@ uma entrada no fim deste arquivo (nunca apaga as anteriores).
   - *10/12 10h41: a fala da Parte 1 (slides 1 a 11 de `ensaio-canva-v3.md`) conferida com o diário e com a tela da v3: cinco ajustes (2, "todos os dias"; 7, "todo animal"; 9, "ao lado"; 10, "cirurgias ortopédicas"; 11, doze casos e a cadela até o fim de novembro). A conta das 216 h fecha (27 dias × 8 h, sem 02/11 e 20/11); a capa diz "Profa. Dra.", não registrado (entrou no checklist). Em `ensaio/conferencia-respostas-ensaio.md`, parte 4.*
   - *10/12 13h41: a fala do fim (slides 26 a 30) conferida com o diário e com a tela: a fala inteira está conferida. Dois ajustes (26, "duas castrações" em 02/12 e 04/12; 27, Argos é "o primeiro a reconhecê-lo", não "o único", também na folha de emergência, que continua em uma página) e, na tela, "À Minha mãe" no slide 29 (entrou no checklist). Em `ensaio/conferencia-respostas-ensaio.md`, parte 5. Falta: os tempos reais dos ensaios.*
   - *10/12 16h41: a folha de uma página com as 8 correções que a banca vê na tela da v3, em ordem de slide (`ensaio/correcoes-na-tela-v3.html` e `.pdf`): 4 só suas, 4 esperando a Fran ou a Cláudia, cada uma com uma saída segura se a resposta não vier. A v3 relida no Canva às 16h41: nada mudou ainda. Falta: os tempos reais dos ensaios.*
+  - *10/12 19h41: as quatro folhas de papel conferidas com a fala corrigida: a conta do tempo, recontada palavra por palavra, subiu 19 s (20:27; marcos ◆ novos no cronômetro e no roteiro do ensaio); a folha de emergência ganhou as respostas dos slides 4 (216 h) e 24 (as sessões) e continua em uma página. Em `ensaio/conferencia-respostas-ensaio.md`, parte 6. Falta: os tempos reais dos ensaios.*
 - [ ] **Montar os slides definitivos (depois do coelho, do site e do filhote, decisão de 26/11).** Um bloco por execução, em PR em rascunho, seguindo o roteiro e o protótipo. Não começar antes de o Felipe liberar.
 
 ## Registro das execuções
@@ -1335,3 +1336,29 @@ Sem commit novo no branch principal desde as 13h41 (o último é o merge do PR l
 **PR:** lipedubas-tech/MK#156 (só `estagio/defesa/`, juntado).
 
 **Próxima sugestão (19h41):** se a Cláudia ou a Fran responderem, registrar as confirmações e atualizar a folha das correções. Se não, revisar a folha de emergência e a do cronômetro para a impressão de sexta (11/12): conferir que as duas batem com a fala conferida hoje (slides 1 a 30) e que nenhuma diz algo que a fala já corrigiu.
+
+### 10/12/2026 — 19h41
+
+Sem commit novo no branch principal desde as 16h41 (o último é o merge do PR lipedubas-tech/MK#156). Os PRs abertos são os mesmos (#1, #125, #127, #129). As respostas da Cláudia e da Fran ainda não chegaram, então esta execução fez a sugestão anterior.
+
+**Feito:**
+- **As folhas de papel conferidas com a fala corrigida (slides 1 a 30)**, antes da impressão de sexta (11/12).
+- **O achado: a conta do tempo estava baixa.** As conferências de hoje estimaram "cerca de 3 s" e "2 s" a mais, sem recontar. Recontadas as palavras (mesmo método da tabela), oito slides mudaram (2, 7, 9, 10, 11, 22, 23 e 25): **+ 19 s, de 20 min 08 s para 20 min 27 s.** Os marcos ◆ passam a 5:16, 8:58, 14:31, 17:45, 18:37 e 20:27. A frase opcional de Argos custa cerca de 13 s, não 8 s.
+- **`ensaio/folha-cronometro-v3.html` e `.pdf`:** tempos novos, Argos + 0:13, medicações de 04/12 + 0:08, jeito B − 0:37, "cortando tudo, cerca de 16 min 30 s", e as frases dos termos (+ 1:07) entre o que pode entrar.
+- **`ensaio/roteiro-ensaio-12-12.html` e `.pdf`:** os 6 marcos novos.
+- **`ensaio/respostas-de-emergencia.html` e `.pdf`:** duas respostas que faltavam para o que a banca vê: **4**, "Como deu 216 horas?" (27 dias × 8 h, a confirmar no termo), e **24**, "Quantas sessões?" (29/10 e 25/11; a terceira a confirmar). Para caber, só o espaçamento das linhas diminuiu.
+- **`ensaio/folha-termos-v3.html` e `.pdf`, `termos-para-a-banca.md`:** a nota do 24 avisa que o diário registra duas sessões; a conta com os termos foi para cerca de 21 min 34 s.
+- **`ensaio/ensaio-canva-v3.md`:** a tabela recontada e o total. **`ensaio/checklist-vespera.md`:** um lembrete para imprimir as versões de hoje.
+- Os quatro PDFs têm uma página A4 e foram conferidos em tons de cinza. Registro em `ensaio/conferencia-respostas-ensaio.md`, parte 6.
+- Nada foi alterado no Canva, nos slides, no site, no código ou nas informações puras.
+
+**Perguntas para o Felipe:**
+- Você esteve na clínica em 02/11 ou 20/11? A resposta da folha para "como deu 216 horas?" depende disso.
+- A Cláudia confirmou a terceira sessão da cadela de 17 anos? Se não, a saída segura é "duas sessões" na tela do slide 24.
+- Qual linha de fonte para os slides 6, 7 e 8, e qual legenda para a pintura do 27? A Fran é doutora? Quem está na banca e qual o tempo da defesa?
+- Quem vai fazer o papel da banca no sábado?
+- Continuam abertas: quais frases dos termos entram, por que Argos fecha a defesa, a clínica já viu o site?, o CSS da Tamiris (35), a OSH da cesariana (31), as notas no modo apresentador, e juntar os PRs #127 e #129.
+
+**PR:** (preenchido depois do merge)
+
+**Próxima sugestão (22h41):** se a Cláudia ou a Fran responderem, registrar as confirmações e atualizar as folhas. Se não, conferir o `simulado-banca/simulado.md` (seção 13 e as respostas que ainda não passaram pela folha de emergência) com a fala corrigida, ou preparar uma versão de uma página do "o que dizer se o link 3D não abrir" para cada um dos três links, se ainda não estiver no checklist da véspera.
