@@ -215,7 +215,9 @@
 ### 26. Dificuldades encontradas
 
 *O slide agora lista três itens: "Acompanhar a rotina intensa", "A questão emocional" e "A eutanásia", com a foto do consultório e o link "Site". A fala abaixo é a da versão de 29 slides, que só cobre os dois primeiros itens; **a fala nova é sua**. O que o seu material já tem para cada item:*
-> **Acompanhar a rotina intensa:** mais de 4 horas na cirurgia da Katita (29/10), sem almoço; dias com várias cirurgias seguidas (02/12 e 04/12).
+> **Acompanhar a rotina intensa:** mais de 4 horas na cirurgia da Katita (29/10), sem almoço; duas castrações em 02/12 (uma gata e um cachorro) e duas em 04/12 (dois gatos).
+>
+> *Conferido em 10/12, 13h41: antes dizia "dias com várias cirurgias seguidas"; o diário registra duas cirurgias em cada um desses dias, sem dizer se foram seguidas.*
 > **A questão emocional:** o golden retriever no ultrassom, com a família presente (28/10); o Gatito (03/12), se entrar, contado do seu jeito.
 > **A eutanásia:** a do cão idoso, depois da longa conversa com a dona (28/10), e a de 19/11.
 
@@ -228,12 +230,16 @@
 *(O texto é o seu, que está no slide. Leia devagar; é o fim.)*
 > "Dizer apenas que me preparei pro mercado de trabalho seria uma besteira tão grande. O que eu vi: aprendi sobre humanidade, propósito, ética, e vi a forma de amor mais pura. Tive o privilégio de testemunhar várias vezes o amor animal. Tenho certeza que isso vai me marcar pra sempre."
 
-*(Se quiser, uma frase sobre a imagem: "Na Odisseia, depois de vinte anos fora, só o cão, Argos, reconhece Odisseu." Cerca de 8 s. **[decisão sua]**)*
+*(Se quiser, uma frase sobre a imagem: "Na Odisseia, Odisseu volta para casa depois de vinte anos, disfarçado de mendigo, e o primeiro a reconhecê-lo é o velho cão, Argos." Cerca de 8 s. **[decisão sua]**)*
+
+*(Conferido em 10/12, 13h41: a frase antiga dizia "só o cão reconhece Odisseu". No poema, o filho, Telêmaco, já sabia, porque Odisseu se revelou a ele no canto XVI, e a ama Euricleia o reconhece depois, pela cicatriz, no canto XIX. Uma professora de história pode lembrar disso; "o primeiro a reconhecê-lo" é exato. Detalhes em `conferencia-respostas-ensaio.md`, parte 5.)*
 
 *(A legenda da pintura, "1885" ou "1873", e o acento em "Rivière" continuam em aberto: pendência 33, em `notas-apresentador-v3.md`.)*
 
 ### 28–30. Dúvidas, agradecimentos e colagem ◆
 > "Agradeço à minha mãe e ao meu padrasto, à professora Franciele, à Cláudia e a toda a equipe da Mundo Animal. Estou à disposição para as perguntas."
+
+*(Conferido em 10/12, 13h41, com a tela do slide 29: confere. A nota do Canva agradece também "à banca pela escuta"; se quiser, acrescente "e à banca" no fim (+ 1 s). **Na tela:** "À **M**inha mãe", com M maiúsculo, entrou no `checklist-vespera.md`.)*
 
 *(Na v3, "Dúvidas e perguntas?" (28) vem antes dos "Agradecimentos" e da colagem. É comum agradecer antes de abrir as perguntas. **[decisão sua: trocar a ordem ou não]**)*
 

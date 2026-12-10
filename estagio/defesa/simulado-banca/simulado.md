@@ -258,7 +258,7 @@ A lista completa de perguntas para cada pessoa é o próximo item da fila (9h41)
 - Odisseu deixa de ser só enfeite: uma professora de história pode perguntar pela obra e pelo contexto, então é preciso dominar o crédito e a cena.
 
 **12.1 De onde vem a cena de Odisseu e Argos?**
-> Do canto XVII da *Odisseia*, de Homero. Odisseu volta para casa disfarçado depois de 20 anos; ninguém o reconhece, só o velho cão Argos, que abana a cauda e morre logo depois. A imagem é de John Flaxman (1755–1826), ilustração para a *Odisseia*, em domínio público (detalhes em `odisseu-argos/LEIAME.md`). **Pesquisar:** em que época se situa e quando a *Odisseia* foi composta, para responder com segurança se ela perguntar.
+> Do canto XVII da *Odisseia*, de Homero. Odisseu volta para casa disfarçado depois de 20 anos; o primeiro a reconhecê-lo é o velho cão Argos, que abana a cauda e morre logo depois (o filho, Telêmaco, já sabia, porque Odisseu se revelou a ele no canto XVI; a ama Euricleia o reconhece depois, pela cicatriz, no canto XIX; ajuste de 10/12, 13h41). A imagem é de John Flaxman (1755–1826), ilustração para a *Odisseia*, em domínio público (detalhes em `odisseu-argos/LEIAME.md`). **Pesquisar:** em que época se situa e quando a *Odisseia* foi composta, para responder com segurança se ela perguntar.
 
 **12.2 Por que São Francisco?**
 > Ele aparece numa prateleira da clínica, ao lado de um crucifixo (fotos de 24/11). E liga com a reflexão do dia 1: o trabalho do veterinário é quase mais com pessoas do que com animais, mais perto de São Francisco do que de um "tratador". **Pesquisar:** por que ele é o padroeiro dos animais (datas e a história principal).
