@@ -178,3 +178,13 @@ Na seção "Privacidade", a colagem é o **slide 30** (o 29 agora é dos agradec
 A tabela "O que aparece na tela" acima virou uma folha de uma página para imprimir ou deixar aberta ao lado do Canva: `correcoes-na-tela-v3.html` e `.pdf`. Antes de montar a folha, a v3 foi lida de novo no Canva (somente leitura, 16h41): **os oito itens continuam iguais na tela**. A folha separa as 4 correções que só dependem de você (data da capa, fonte dos slides 6 a 8, legenda do 27, "Minha" do 29) das 4 que esperam resposta (banca e "Dra." na capa, Fran; slides 11 e 24, Cláudia) e dá, para estas, uma saída segura se a resposta não vier até domingo.
 
 - [ ] Fazer as 4 correções que só dependem de você antes do ensaio de sábado (12/12), se possível.
+
+## Atualização de 10/12/2026, às 19h41: as folhas prontas para imprimir na sexta
+
+As quatro folhas de papel (cronômetro, termos, roteiro do ensaio e emergência) foram conferidas com a fala dos 30 slides
+e refeitas: cada PDF continua com **uma página A4**, conferida em tons de cinza. A conta do tempo subiu **19 s**
+(20:27 em vez de 20:08), porque a fala corrigida hoje ficou um pouco mais longa; os marcos ◆ do cronômetro e do roteiro
+já estão com os tempos novos. A folha de emergência ganhou as respostas dos slides 4 (216 horas) e 24 (as sessões).
+Detalhes em `conferencia-respostas-ensaio.md`, parte 6.
+
+- [ ] Sexta, 11/12: imprimir as versões de hoje (o rodapé do cronômetro diz "recontado em 10/12"). Se imprimiu antes, os marcos ◆ estão até 19 s adiantados.

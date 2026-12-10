@@ -9,7 +9,7 @@
 - **Já explicados na fala (12):** pequenos animais, internamento, autoclave, osteotomia do olécrano, criocirurgia, vesicante, fecaloma, esporotricose, zoonose (rodapé do slide 19), "sem raça definida" (SRD), fetos mumificados, cesariana. Não precisa mexer.
 - **Faltam explicar, prioridade alta (8):** os que estão no centro do slide e a fala usa sem explicar. **Parvovirose (22)** é o mais importante: a fala nunca diz o que é.
 - **Faltam, prioridade média (7):** aparecem só no texto do slide ou numa legenda; a banca lê, mas você não fala. Basta saber responder se perguntarem.
-- **Custo:** as 8 frases de prioridade alta somam 104 palavras, ou **cerca de 1 min** (no ritmo da folha, 100 palavras por minuto). Com elas e a frase do slide 11, a conta da folha do cronômetro passa de cerca de 20 min 08 s para **cerca de 21 min 10 s**. Só a parvovirose custa cerca de 11 s.
+- **Custo:** as 8 frases de prioridade alta somam 104 palavras, ou **cerca de 1 min** (no ritmo da folha, 100 palavras por minuto). Com elas e a frase do slide 11, a conta da folha do cronômetro passa de cerca de 20 min 27 s para **cerca de 21 min 34 s** (recontado em 10/12, 19h41, com a fala conferida; antes: de 20 min 08 s para 21 min 10 s). Só a parvovirose custa cerca de 11 s.
 - **Um cuidado de ordem:** os slides 10 e 11 mostram vários nomes (fluidoterapia, nodulectomia, criocirurgia, esporotricose, fecaloma, parvovirose, miíase) **antes** do slide de cada caso. Não precisa explicar ali; uma frase no slide 11 resolve: *"Vou explicar cada termo quando chegar no caso."* (cerca de 3 s).
 
 ## Prioridade alta: a fala usa e não explica
