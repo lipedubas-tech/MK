@@ -1256,6 +1256,6 @@ Sem commit novo no branch principal desde as 22h41 de ontem (o último é o merg
 - Quem vai fazer o papel da banca no sábado? A Fran já disse quem está na banca e o tempo da defesa?
 - Continuam abertas: quais frases dos termos entram, por que Argos fecha a defesa, a clínica já viu o site?, o CSS da Tamiris (35), as sessões da cadela de 17 anos (32), a legenda da pintura (33), a OSH da cesariana (31), as notas no modo apresentador, e juntar os PRs #127 e #129.
 
-**PR:** (preenchido após o push)
+**PR:** lipedubas-tech/MK#153 (só `estagio/defesa/`, juntado).
 
 **Próxima sugestão (10h41):** se a Cláudia responder, registrar as confirmações. Se não, conferir com o diário a fala da Parte 1 (slides 1 a 11 de `ensaio/ensaio-canva-v3.md`: história do Rangel, serviços, estrutura, atividades e números da contagem), do mesmo jeito que esta execução fez com os casos.
