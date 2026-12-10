@@ -166,12 +166,18 @@
 *(A eutanásia de 19/11 saiu deste slide na v2/v3; a fala acompanha o slide.)*
 
 ### 22. Filhote com parvovirose
-> "A Cláudia me contou que, no ano passado, atendia parvovirose toda semana, e que hoje quase não aparece, por causa da vacina. No dia 25 apareceu este filhote. O teste rápido deu positivo, e ele foi para o isolamento. Depois de segurá-lo, troquei de roupa e não atendi mais ninguém naquele dia."
+> "A Cláudia me contou que, no ano passado, atendia parvovirose toda semana, e que no começo do meu estágio a clínica não tinha nenhum caso. No dia 25 apareceu este filhote. O teste rápido deu positivo, e ele foi para o isolamento. Depois de segurá-lo, troquei de roupa e não atendi mais ninguém naquele dia."
 
 *(A evolução do filhote continua **a confirmar**; o slide diz "No dia seguinte, ainda estava no internamento".)*
 
+*(Ajustada em 10/12 para não dizer mais do que o diário; veja `ensaio/conferencia-respostas-ensaio.md`, parte 3.)* Antes: "hoje quase não aparece, por causa da vacina". O diário registra a vacina como o motivo só para a **cinomose**; para a parvovirose, registra os casos semanais e "hoje a clínica não tem casos" (09/11), sem a causa. Se a Cláudia confirmar que foi a vacina, a frase antiga volta **[a confirmar com a Cláudia]**.
+
 ### 23. Coelho com miíase
-> "Perto das seis da tarde, na hora de ir embora, chegou um coelho com miíase, o primeiro coelho do estágio. Tinha feridas cheias de larvas. A Cláudia normalmente não atende coelhos, mas atendeu porque ele estava sofrendo muito. A retirada do pelo mostrou o tamanho das feridas. Limpamos, tiramos as larvas, ele recebeu soro na veia da orelha, porque estava muito desidratado, e uma pomada. Depois do atendimento, eu o vi comer no internamento."
+> "Perto das seis da tarde, na hora de ir embora, chegou um coelho com miíase, o primeiro coelho do estágio. Tinha feridas cheias de larvas. A Cláudia normalmente não atende coelhos, mas atendeu porque ele estava sofrendo muito. A retirada do pelo mostrou o tamanho das feridas. Limpamos, tiramos as larvas, ele recebeu soro na veia da orelha, porque estava muito desidratado, e um spray de rifamicina, o laranja da foto. Depois do atendimento, eu o vi comer no internamento."
+
+*(Ajustada em 10/12 para não dizer mais do que o diário; veja `ensaio/conferencia-respostas-ensaio.md`, parte 3.)* Antes: "e uma pomada" (o diário e as fotos 06 e 07 de `fotos/dia-25-11/` mostram **spray** de rifamicina). O "eu o vi comer" fica: está no texto do slide e na sua foto 09 de 25/11, às 18h45.
+
+*(Conferido também, somente leitura, o Canva: o texto na tela dos slides 22 e 23 não fala de vacina nem de pomada; as notas do apresentador também não. O ajuste é só da fala.)*
 
 *(Os detalhes do tratamento seguem **a confirmar** com a Cláudia, como em `casos/coelho-miiase.md`.)*
 
@@ -185,7 +191,7 @@
 *O slide mostra só o título e a foto (a gata no soro, no internamento, antes da cirurgia, às 17h22 de 30/11). São três jeitos de passar por ele; **a escolha é sua** (pendência 34).*
 
 **Jeito A, contar (cerca de 50 s).** O texto é o do simulado, seção 13, montado com as suas palavras da nota do slide e do diário de 30/11:
-> "Antes, um aviso: é um caso em que a paciente morreu. Em 30/11, uma gata chegou sem conseguir concluir o parto. Na anestesia, ela teve convulsão e parada respiratória. Na cesariana, dois filhotes saíram com o coração batendo, e eu tentei reanimar um deles. Os dois morreram, e a gata não voltou a respirar. Me afetou bastante; era uma gata tão linda."
+> "Antes, um aviso: é um caso em que a paciente morreu. Em 30/11, uma gata chegou sem conseguir concluir o parto. Na anestesia, ela teve convulsão e parada respiratória. Na cesariana, os dois filhotes do útero saíram com o coração batendo, e eu tentei reanimar um deles. Os dois morreram, e a gata não voltou a respirar. Me afetou bastante; era uma gata tão linda."
 
 **Jeito B, uma frase (cerca de 15 s):**
 > "Este é o último caso, de 30 de novembro. Prefiro deixá-lo só registrado."

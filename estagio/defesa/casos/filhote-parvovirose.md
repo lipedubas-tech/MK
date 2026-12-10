@@ -39,6 +39,7 @@ No começo do estágio, a Cláudia contou que **no ano passado atendia parvoviro
   - **Frase-afirmação:** "A parvovirose ficou rara. Não sumiu."
   - **Prova:** a foto 12 (o filhote olhando para a câmera), mais uma linha embaixo: **ano passado, casos toda semana (Cláudia) → no estágio, 1 caso (25/11)**. Use números de verdade se a Cláudia passar.
   - **Fala:** "A Cláudia me contou que, no ano passado, atendia parvovirose toda semana, e que hoje quase não aparece, por causa da vacina. No dia 25 apareceu este filhote. O teste rápido deu positivo, e ele foi para o isolamento. Depois de segurá-lo, troquei de roupa e não atendi mais ninguém naquele dia."
+  - *Nota de 10/12/2026:* a fala proposta para o slide 22 da v3 passou a dizer "e que no começo do meu estágio a clínica não tinha nenhum caso" no lugar de "hoje quase não aparece, por causa da vacina": o diário liga a vacina só à cinomose. A frase "ficou rara" também generaliza a partir de uma clínica; "Não sumiu" continua de pé. Detalhes em `ensaio/conferencia-respostas-ensaio.md`, parte 3. **[a confirmar com a Cláudia: a vacina explica a queda da parvovirose?]**
 - **Ligação:** combina com a esporotricose (Saúde Única, prevenção) e com a cinomose da mesma conversa.
 
 ## Perguntas prováveis da banca (respostas a confirmar)

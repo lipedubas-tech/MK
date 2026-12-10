@@ -16,7 +16,7 @@
 
 | Slide | Termo | Onde aparece primeiro | A fala explica? | Frase curta proposta |
 |---|---|---|---|---|
-| 22 | **parvovirose** | grade do slide 11; fala do 22 | **Não.** A fala diz que a vacina fez ela quase sumir, mas não o que é. | "A parvovirose é uma doença causada por um vírus, muito contagiosa, que ataca o intestino dos filhotes." **(definição geral)** É por isso que ele foi para o isolamento e você trocou de roupa: a fala já tem a consequência, falta a causa. |
+| 22 | **parvovirose** | grade do slide 11; fala do 22 | **Não.** A fala diz que a clínica atendia toda semana e depois não tinha casos, mas não o que é (em 10/12 saiu "por causa da vacina", que o diário não registra para a parvo). | "A parvovirose é uma doença causada por um vírus, muito contagiosa, que ataca o intestino dos filhotes." **(definição geral)** É por isso que ele foi para o isolamento e você trocou de roupa: a fala já tem a consequência, falta a causa. |
 | 13 | **úmero** e **côndilos** | fala do 13 ("o úmero se partiu em três... o corpo do osso e os dois côndilos") | **Não.** "Perto do cotovelo" ajuda, mas "côndilos" fica solto. | "O úmero é o osso do braço; os côndilos são as duas pontas arredondadas dele que formam o cotovelo." **(definição geral)** |
 | 13 | **ulna** | fala do 13 ("cortou a ponta da ulna") | Em parte: diz que cortou, não o que é. | "...a ulna, um dos ossos do antebraço." **(definição geral)** Cerca de 2 s. |
 | 10, 24 | **fluidoterapia** | fala do 10; de novo no 24 ("três sessões de fluidoterapia") | **Não.** O slide 8 fala em "soro", mas não liga as duas palavras. | No 10 ou no 24: "fluidoterapia, que é o soro." Se a banca perguntar se era na veia ou embaixo da pele, na cadela de 17 anos: **[a confirmar com a Cláudia]**. |
