@@ -83,6 +83,7 @@ uma entrada no fim deste arquivo (nunca apaga as anteriores).
   - *10/12 7h41: o simulado alinhado com a folha de emergência (7 respostas) e a fala dos casos (slides 12 a 25 de `ensaio-canva-v3.md`) conferida com o diário: três ajustes na fala (22, a parvo "por causa da vacina"; 23, "pomada" em vez de spray de rifamicina; 25, "os dois filhotes do útero"), em `ensaio/conferencia-respostas-ensaio.md`, parte 3. Falta: os tempos reais dos ensaios.*
   - *10/12 10h41: a fala da Parte 1 (slides 1 a 11 de `ensaio-canva-v3.md`) conferida com o diário e com a tela da v3: cinco ajustes (2, "todos os dias"; 7, "todo animal"; 9, "ao lado"; 10, "cirurgias ortopédicas"; 11, doze casos e a cadela até o fim de novembro). A conta das 216 h fecha (27 dias × 8 h, sem 02/11 e 20/11); a capa diz "Profa. Dra.", não registrado (entrou no checklist). Em `ensaio/conferencia-respostas-ensaio.md`, parte 4.*
   - *10/12 13h41: a fala do fim (slides 26 a 30) conferida com o diário e com a tela: a fala inteira está conferida. Dois ajustes (26, "duas castrações" em 02/12 e 04/12; 27, Argos é "o primeiro a reconhecê-lo", não "o único", também na folha de emergência, que continua em uma página) e, na tela, "À Minha mãe" no slide 29 (entrou no checklist). Em `ensaio/conferencia-respostas-ensaio.md`, parte 5. Falta: os tempos reais dos ensaios.*
+  - *10/12 16h41: a folha de uma página com as 8 correções que a banca vê na tela da v3, em ordem de slide (`ensaio/correcoes-na-tela-v3.html` e `.pdf`): 4 só suas, 4 esperando a Fran ou a Cláudia, cada uma com uma saída segura se a resposta não vier. A v3 relida no Canva às 16h41: nada mudou ainda. Falta: os tempos reais dos ensaios.*
 - [ ] **Montar os slides definitivos (depois do coelho, do site e do filhote, decisão de 26/11).** Um bloco por execução, em PR em rascunho, seguindo o roteiro e o protótipo. Não começar antes de o Felipe liberar.
 
 ## Registro das execuções
@@ -1313,3 +1314,24 @@ Sem commit novo no branch principal desde as 10h41 (o último é o merge do PR l
 **PR:** lipedubas-tech/MK#155 (só `estagio/defesa/`, juntado).
 
 **Próxima sugestão (16h41):** se a Cláudia responder, registrar as confirmações. Se não, juntar numa folha de uma página tudo o que a banca vê na tela e ainda precisa mudar no Canva antes do PDF de 14/12 (capa, 6–8, 11, 24, 27, 29), em ordem de slide, para o Felipe corrigir de uma vez.
+
+### 10/12/2026 — 16h41
+
+Sem commit novo no branch principal desde as 13h41 (o último é o merge do PR lipedubas-tech/MK#155). Os PRs abertos são os mesmos (#1, #125, #127, #129). As respostas da Cláudia ainda não chegaram, então esta execução fez a sugestão anterior.
+
+**Feito:**
+- **A folha das correções na tela** (`ensaio/correcoes-na-tela-v3.html` e `.pdf`, uma página A4, conferida em tons de cinza): as 8 coisas que a banca vê na v3 e ainda precisam mudar no Canva, em ordem de slide, com o texto que está na tela, o que pôr no lugar e de quem depende. As 4 que esperam resposta (banca e "Dra." na capa; slides 11 e 24) têm uma saída segura se a resposta não vier até domingo (por exemplo, "Profa. Franciele de Oliveira" sem título; "duas sessões", 29/10 e 25/11, como no diário). Embaixo, as 4 notas mais importantes para o modo apresentador e o que fazer depois de corrigir.
+- **A v3 relida no Canva às 16h41 (somente leitura):** capa, 6, 7, 8, 11, 24, 27 e 29 continuam iguais; nenhuma correção foi feita ainda.
+- **`ensaio/checklist-vespera.md`:** uma seção curta apontando para a folha, com a sugestão de fazer as 4 correções suas antes do ensaio de sábado.
+- Nada foi alterado no Canva, nos slides, no site, no código ou nas informações puras.
+
+**Perguntas para o Felipe:**
+- Qual linha de fonte para os slides 6, 7 e 8, e qual legenda para a pintura do 27? São as duas escolhas que só você faz e que a banca vê.
+- A Fran é doutora? A Fran já disse quem está na banca e o tempo da defesa?
+- A Cláudia confirmou a terceira sessão da cadela de 17 anos e se a parvovirose caiu por causa da vacina?
+- Quem vai fazer o papel da banca no sábado?
+- Continuam abertas: quais frases dos termos entram, por que Argos fecha a defesa, a clínica já viu o site?, o CSS da Tamiris (35), a OSH da cesariana (31), as notas no modo apresentador, o seu horário (9h às 18h?), e juntar os PRs #127 e #129.
+
+**PR:** lipedubas-tech/MK#156 (só `estagio/defesa/`, juntado).
+
+**Próxima sugestão (19h41):** se a Cláudia ou a Fran responderem, registrar as confirmações e atualizar a folha das correções. Se não, revisar a folha de emergência e a do cronômetro para a impressão de sexta (11/12): conferir que as duas batem com a fala conferida hoje (slides 1 a 30) e que nenhuma diz algo que a fala já corrigiu.

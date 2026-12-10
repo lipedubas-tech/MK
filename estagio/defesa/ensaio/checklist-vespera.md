@@ -172,3 +172,9 @@ Na seção "Privacidade", a colagem é o **slide 30** (o 29 agora é dos agradec
 - [ ] A linha "Fonte" dos slides 6, 7 e 8 corrigida (três fotos são da Yasmin).
 - [ ] Se for usar o modo apresentador: as notas dos slides 13, 10, 11 e 24 coladas (as outras, se der tempo).
 - [ ] Segunda, 14/12: baixar PDF e PPTX **só depois** de tudo isso.
+
+## Atualização de 10/12/2026, às 16h41: a folha das correções na tela
+
+A tabela "O que aparece na tela" acima virou uma folha de uma página para imprimir ou deixar aberta ao lado do Canva: `correcoes-na-tela-v3.html` e `.pdf`. Antes de montar a folha, a v3 foi lida de novo no Canva (somente leitura, 16h41): **os oito itens continuam iguais na tela**. A folha separa as 4 correções que só dependem de você (data da capa, fonte dos slides 6 a 8, legenda do 27, "Minha" do 29) das 4 que esperam resposta (banca e "Dra." na capa, Fran; slides 11 e 24, Cláudia) e dá, para estas, uma saída segura se a resposta não vier até domingo.
+
+- [ ] Fazer as 4 correções que só dependem de você antes do ensaio de sábado (12/12), se possível.
