@@ -79,6 +79,7 @@ uma entrada no fim deste arquivo (nunca apaga as anteriores).
   - *09/12 13h41: a v3 no Canva conferida (somente leitura): nenhuma nota proposta em 07/12 foi colada. No `checklist-vespera.md`, a lista do que falta mudar, separando o que a banca vê na tela (a capa ainda mostra "Banca: [a confirmar]"; slides 11, 24 e 27) do que fica só nas notas, e o lembrete de corrigir antes de baixar o PDF de 14/12.*
   - *09/12 16h41: o roteiro do ensaio de 12/12 em uma página (`ensaio/roteiro-ensaio-12-12.html` e `.pdf`): preparo, passada sem parar com os 6 marcos, banca de mentira com seis perguntas da folha de emergência, o que anotar e mandar, e o ensaio de domingo. Falta: os tempos reais dos ensaios.*
   - *09/12 19h41: as seis respostas da banca de mentira (e a do Gatito) conferidas com o diário (`ensaio/conferencia-respostas-ensaio.md`): três conferem, quatro ajustadas na folha de emergência para não dizer mais do que está registrado (slides 10, 25, 26 e o site); a folha continua em uma página.*
+  - *09/12 22h41: as outras nove respostas da folha de emergência conferidas com o diário (`ensaio/conferencia-respostas-ensaio.md`, parte 2): quatro ajustadas (18, 20, 22 e as fotos). Achado na tela: os slides 6, 7 e 8 da v3 dizem "Fonte: O autor, 2026", mas três fotos são recortes das da Yasmin (entrou no checklist). A folha continua em uma página.*
 - [ ] **Montar os slides definitivos (depois do coelho, do site e do filhote, decisão de 26/11).** Um bloco por execução, em PR em rascunho, seguindo o roteiro e o protótipo. Não começar antes de o Felipe liberar.
 
 ## Registro das execuções
@@ -1210,3 +1211,26 @@ Sem commit novo no branch principal desde as 16h41 (o último é o merge do PR l
 **PR:** lipedubas-tech/MK#151 (só `estagio/defesa/`, juntado).
 
 **Próxima sugestão (22h41):** se a Cláudia responder, registrar as confirmações. Se não, fazer a mesma conferência com o diário para as outras respostas da folha de emergência que não estão no ensaio (slides 2, 14, 15–16, 17, 18, 20 e 22).
+
+### 09/12/2026 — 22h41
+
+Sem commit novo no branch principal desde as 19h41 (o último é o merge do PR lipedubas-tech/MK#151). Os PRs abertos são os mesmos (#1, #125, #127, #129). As respostas da Cláudia ainda não chegaram, então esta execução fez a sugestão anterior.
+
+**Feito:**
+- **`ensaio/conferencia-respostas-ensaio.md` (parte 2):** as respostas da folha de emergência que não estão no ensaio (slides 2, 6–8, 14, 15–16, 17, 18, 20 e 22) conferidas com o diário, a exportação, o LEIAME da nodulectomia e o texto da v3 no Canva (somente leitura). Cinco conferem; quatro foram ajustadas para não dizer mais do que está registrado:
+  - **18:** "não foi enviada" virou "não foi para o histopatológico; outro exame? [a confirmar]" (a sua correção de 19/11 deixa essa pergunta aberta). O mesmo na lista "Nunca diga".
+  - **20:** "a decisão foi do Rangel e da Cláudia" virou "operou o Rangel, com a Cláudia na anestesia" (quem decidiu operar não está registrado).
+  - **22:** "ficou rara por causa da vacinação" virou o que a Cláudia disse: semanal no ano passado, nenhum caso em 09/11, e o filhote de 25/11. O diário liga a vacina à cinomose, não à parvovirose.
+  - **2, 6–8:** a resposta agora diz quais fotos são da Yasmin.
+- **Achado que a banca vê:** comparei as miniaturas dos slides 6, 7 e 8 da v3 com a defesa da Yasmin. **Banho e tosa (6), espera e pesagem (7) e sala de cirurgia (8) são recortes das fotos dela**, mas a linha embaixo diz "Fonte: O autor, 2026." (a decisão de 24/11 diz que não). Recepção e pet shop são novas; consultório e internamento são suas. Entrou no `ensaio/checklist-vespera.md`, na tabela do que está na tela, e no checklist.
+- **`ensaio/respostas-de-emergencia.html` e `.pdf`:** as quatro respostas; o rodapé ficou mais curto para a folha continuar em **uma página** (conferida em tons de cinza).
+- Nada foi alterado no Canva, nos slides, no site, no código ou nas informações puras.
+
+**Perguntas para o Felipe:**
+- Slides 6, 7 e 8: que linha de fonte usar ("Fotos cedidas", crédito à Yasmin, nenhuma linha) ou você troca as três fotos? Se você refotografou esses ambientes no mesmo ângulo, diga, e a folha volta a dizer "são minhas".
+- Quem vai fazer o papel da banca no sábado? A Fran já disse quem está na banca e o tempo da defesa?
+- Continuam abertas: quais frases dos termos entram, por que Argos fecha a defesa, a clínica já viu o site?, o CSS da Tamiris (35), as sessões da cadela de 17 anos (32), a legenda da pintura (33), a OSH da cesariana (31), as notas no modo apresentador, e juntar os PRs #127 e #129.
+
+**PR:** (preencher)
+
+**Próxima sugestão (amanhã, 7h41):** se a Cláudia responder, registrar as confirmações. Se não, levar os ajustes das duas conferências para o `simulado-banca/simulado.md` (o Gatito "já em parada", a peça da axila, o fecaloma, a parvovirose), para que o simulado e a folha digam a mesma coisa.
