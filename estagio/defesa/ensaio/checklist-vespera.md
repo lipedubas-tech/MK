@@ -136,6 +136,7 @@ Lido direto da v3 no Canva (**somente leitura**, nada foi alterado): "Defesa —
 | **1 (capa)** | **"Banca: [a confirmar]"**, em laranja, e "data: 15/12" numa linha solta embaixo de "dezembro de 2026" | trocar pelos nomes da banca; se quiser, juntar a data na linha de cima ("Santa Rosa do Sul, 15 de dezembro de 2026") | os nomes: a Fran |
 | **24** | "29 de outubro a 27 de novembro" e "**três sessões** de fluidoterapia" | o diário registra duas datas (29/10 e 25/11). Confirmar a terceira sessão; se não houver, trocar por "duas sessões" e "25 de novembro" (pendência 32) | a Cláudia ou você |
 | **11** | "29/10 a 27/11 · Soro na Cadela de 17 anos" | acompanhar a decisão do slide 24 | idem |
+| **6, 7 e 8** | "Fonte: O autor, 2026." embaixo das três fotos, mas **banho e tosa (6), espera e pesagem (7) e sala de cirurgia (8) são recortes das fotos da defesa da Yasmin** (conferido em 09/12, 22h41, em `conferencia-respostas-ensaio.md`, parte 2) | trocar a linha da fonte nesses slides (decisão de 24/11: não "O autor"), por exemplo "Fotos: o autor, 2026, e cedidas (2025)", ou trocar as três fotos por suas | você |
 | **27** | "BRITON RIVIERE - ULISSES E ARGOS, **1885**" | escolher a legenda (pendência 33): manter, "Briton Rivière, *Argus*, 1873", ou sem o ano. O nome leva acento: Rivière | você |
 
 ### Só nas notas (a banca não vê; importa se usar o modo apresentador)
@@ -165,5 +166,6 @@ Na seção "Privacidade", a colagem é o **slide 30** (o 29 agora é dos agradec
 - [ ] Até sábado, 12/12 (antes do primeiro ensaio): a capa sem "[a confirmar]", se a Fran já tiver dito quem é a banca.
 - [ ] Depois da resposta da Cláudia: os slides 11 e 24 com o número certo de sessões.
 - [ ] A legenda do slide 27 escolhida.
+- [ ] A linha "Fonte" dos slides 6, 7 e 8 corrigida (três fotos são da Yasmin).
 - [ ] Se for usar o modo apresentador: as notas dos slides 13, 10, 11 e 24 coladas (as outras, se der tempo).
 - [ ] Segunda, 14/12: baixar PDF e PPTX **só depois** de tudo isso.

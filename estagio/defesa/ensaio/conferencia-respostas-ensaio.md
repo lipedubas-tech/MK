@@ -39,3 +39,36 @@ diário registra. Nenhuma das quatro mudou o sentido; só tirou um detalhe que n
   Gatito chegou já sem batimento), diga, e entra no diário como acréscimo. Aí a folha volta a dizer isso.
 - Quantos filhotes eram ao todo na gata de 30/11 continua sendo pergunta para a Cláudia (pendência já
   registrada no diário).
+
+---
+
+## Parte 2: as outras respostas da folha (09/12/2026, 22h41)
+
+As respostas da folha de emergência que não estão no ensaio (slides 2, 6–8, 14, 15–16, 17, 18, 20 e 22)
+foram conferidas da mesma forma. Fontes: o diário (`informacoes-do-estagio.md`, seções 3, 4.3, 4.4 e 4.9),
+`exportacao-claude/notas/estagio-diario.md` (17/11), `animacao-nodulectomia/LEIAME.md`,
+`casos/filhote-parvovirose.md` e o texto e as miniaturas dos slides 2, 6, 7, 8, 14 e 17 a 22 da v3 no
+Canva (lidos **somente leitura**). Nada foi mudado nas informações puras nem no Canva.
+
+| Slide | Pergunta | Situação | O que mudou na folha |
+|---|---|---|---|
+| 2 | Por que pequenos animais? / A relação mudou? | **Confere.** O Rangel "queria grande porte, mas só havia demanda para pet" (diário, 18/11). Os 150 a 160 milhões vêm da Agência Senado (`perguntas-da-professora-talita.md`). | Nada. |
+| 2, 6–8 | Essas fotos da clínica são suas? | **Ajustada, e com um achado na tela (abaixo).** Comparei as miniaturas da v3 com as páginas 7, 10 e 12 da defesa da Yasmin: **espera e pesagem (slide 7), banho e tosa (slide 6) e sala de cirurgia (slide 8) são recortes das fotos dela** (mesmo ângulo, mesmos objetos). Recepção e pet shop são novas (logotipo novo, árvore de Natal), e consultório e internamento são suas (`fotos/dia-24-11/`). | "Espera, banho e tosa e sala de cirurgia são da defesa de 2025, cedidas pela Yasmin". |
+| 14 | Melanoma é sempre maligno? | **Confere.** É a frase do diário (seção 4.4). Se houve citologia neste caso continua a confirmar. | Nada. |
+| 15–16 | Por que seringa? Por que 21 dias? | **Confere em parte.** Seringa, dose pequena, arrancar o acesso, vesicante e 21 dias estão no diário (4.3). O porquê dos 21 dias não está: a folha já marca **[oncologista]**. | Nada. |
+| 17 | O que eram os fetos mumificados? | **Confere.** O diário diz "havia fetos mumificados no útero" numa OSH (retirada de ovários e útero). A definição é geral; o slide diz que foram três (reflexão de 19/11). | Nada. |
+| 18 | A peça foi para análise? | **Ajustada.** A correção do Felipe (19/11) diz que a peça **não foi para o formol nem para o histopatológico**, e "a confirmar com a Cláudia se foi para algum exame". A folha dizia "não foi enviada", o que fecha uma pergunta que está aberta. O mesmo na lista "Nunca diga". | "Não foi para o histopatológico." Outro exame? [a confirmar]. |
+| 20 | Por que não laxante ou enema? | **Ajustada.** A folha dizia "a decisão foi do Rangel e da Cláudia". O diário registra quem operou (Rangel) e quem anestesiou (Cláudia), não quem decidiu operar. | Frase 2. "Operou o Rangel, com a Cláudia na anestesia." |
+| 22 | A parvovirose não tinha acabado? | **Ajustada.** A folha dizia "ficou rara por causa da vacinação". O diário liga a vacinação à **cinomose**; da parvovirose diz só que a Cláudia atendia toda semana no ano passado e que, em 09/11, a clínica não tinha casos. "Rara" generaliza a partir de uma clínica, e a causa não está registrada. | "Na clínica, era semanal no ano passado; em 09/11 não havia casos. Mas não sumiu: em 25/11 vi um filhote." |
+
+**Em resumo:** com as duas partes, 16 das 19 linhas da tabela da folha foram conferidas com o registro. As três restantes não dependem do diário: a história da profissão (slide 10, fontes em `perguntas-da-professora-talita.md`), quem decide a eutanásia (slide 26, regra geral) e as animações (3D). Nesta parte, quatro de nove
+foram ajustadas para não dizer mais do que o registro. O PDF foi refeito e conferido em tons de cinza: continua
+em **uma página** (o rodapé ficou mais curto para caber).
+
+### O achado na tela: "Fonte: O autor, 2026" nos slides 6, 7 e 8
+
+Os três slides de ambientes da v3 têm uma linha só, "Fonte: O autor, 2026.", mas três das nove fotos são da
+Yasmin. A decisão de 24/11 diz que essas fotos não levam "Fonte: O autor"; a forma de legenda ("Fotos
+cedidas", crédito à Yasmin ou nenhuma linha) é escolha sua. Se a banca conhecer a defesa de 2025 (é a mesma
+clínica e o mesmo curso), a pergunta vem. Entrou no `checklist-vespera.md`, na tabela do que a banca vê.
+Se você tiver tirado essas três fotos de novo no mesmo ângulo, é só dizer, e a folha volta a dizer "são minhas".
