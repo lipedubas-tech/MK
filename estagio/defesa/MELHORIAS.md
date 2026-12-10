@@ -1310,6 +1310,6 @@ Sem commit novo no branch principal desde as 10h41 (o último é o merge do PR l
 - Quem vai fazer o papel da banca no sábado? A Fran já disse quem está na banca e o tempo da defesa?
 - Continuam abertas: quais frases dos termos entram, por que Argos fecha a defesa, a clínica já viu o site?, o CSS da Tamiris (35), as sessões da cadela de 17 anos (32), a legenda da pintura (33), a OSH da cesariana (31), as notas no modo apresentador, e juntar os PRs #127 e #129.
 
-**PR:** (número a seguir)
+**PR:** lipedubas-tech/MK#155 (só `estagio/defesa/`, juntado).
 
 **Próxima sugestão (16h41):** se a Cláudia responder, registrar as confirmações. Se não, juntar numa folha de uma página tudo o que a banca vê na tela e ainda precisa mudar no Canva antes do PDF de 14/12 (capa, 6–8, 11, 24, 27, 29), em ordem de slide, para o Felipe corrigir de uma vez.
