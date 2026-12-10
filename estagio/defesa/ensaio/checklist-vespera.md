@@ -134,6 +134,7 @@ Lido direto da v3 no Canva (**somente leitura**, nada foi alterado): "Defesa —
 | Slide | O que está na tela | O que fazer | De quem depende |
 |---|---|---|---|
 | **1 (capa)** | **"Banca: [a confirmar]"**, em laranja, e "data: 15/12" numa linha solta embaixo de "dezembro de 2026" | trocar pelos nomes da banca; se quiser, juntar a data na linha de cima ("Santa Rosa do Sul, 15 de dezembro de 2026") | os nomes: a Fran |
+| **1 (capa)** | "Orientadora: Profa. **Dra.** Franciele de Oliveira": o título de doutora não está registrado (conferido em 10/12, 10h41) | confirmar; se ela não for doutora, deixar "Profa. Franciele de Oliveira" | você ou a Fran |
 | **24** | "29 de outubro a 27 de novembro" e "**três sessões** de fluidoterapia" | o diário registra duas datas (29/10 e 25/11). Confirmar a terceira sessão; se não houver, trocar por "duas sessões" e "25 de novembro" (pendência 32) | a Cláudia ou você |
 | **11** | "29/10 a 27/11 · Soro na Cadela de 17 anos" | acompanhar a decisão do slide 24 | idem |
 | **6, 7 e 8** | "Fonte: O autor, 2026." embaixo das três fotos, mas **banho e tosa (6), espera e pesagem (7) e sala de cirurgia (8) são recortes das fotos da defesa da Yasmin** (conferido em 09/12, 22h41, em `conferencia-respostas-ensaio.md`, parte 2) | trocar a linha da fonte nesses slides (decisão de 24/11: não "O autor"), por exemplo "Fotos: o autor, 2026, e cedidas (2025)", ou trocar as três fotos por suas | você |

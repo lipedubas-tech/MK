@@ -79,7 +79,9 @@
 > "Boa tarde. Eu sou o Felipe de Oliveira Dubas Pires, do Técnico em Agropecuária, e vou apresentar o meu estágio na Mundo Animal Clínica Veterinária, em Sombrio. A orientação foi da professora Franciele de Oliveira, e a supervisão, da veterinária Cláudia Helena Bratti da Silva."
 
 ### 2. Histórico da clínica
-> "O Rangel queria trabalhar com bois e cavalos, mas a região pedia cães e gatos. Ele se formou e, em 2005, abriu um consultório para pequenos animais. Quase vinte anos depois, ele se afastou das consultas pelo peso de ter a vida dos animais nas mãos todos os dias. Hoje ele não atende mais consultas, mas ainda opera. Eu vi ele operar um gato no dia 18 de novembro."
+> "O Rangel queria trabalhar com bois e cavalos, mas a região pedia cães e gatos. Ele se formou e, em 2005, abriu um consultório para pequenos animais. Quase vinte anos depois, ele se afastou das consultas pelo peso de ter a vida dos animais nas mãos. Hoje ele não atende mais consultas, mas ainda opera. Eu vi ele operar um gato no dia 18 de novembro."
+
+*(10/12, 10h41: tirado "todos os dias", que o diário não registra; o resto confere com a conversa de 18/11, seção 1. 2005 → há 2 anos = 19 anos: "quase vinte" confere.)*
 
 ### 3. Informações do estagiário e da empresa
 > "A Mundo Animal fica no centro de Sombrio. A razão social é Comercial Agropecuária Rangel, e o responsável legal é o Rangel Ramos Cardoso. A clínica ainda não tem site; o contato é pelo telefone e pelo Instagram."
@@ -89,6 +91,8 @@
 ### 4. Área do estágio
 > "O estágio foi de 28 de outubro a 7 de dezembro, no setor de clínica médica e cirúrgica de pequenos animais. Foram 40 horas por semana, das nove às dezoito, num total de 216 horas, sob a supervisão da Cláudia."
 
+*(10/12, 10h41: o diário diz "08:00–13:00 e 13:00–18:00" e pede para confirmar a carga; a tela diz 9h às 18h, 40 h e 216 h. A tela fecha na conta: de 28/10 a 07/12 há 29 dias úteis; sem os feriados de 02/11 (Finados) e 20/11 (Consciência Negra), que não têm registro no diário, são 27 dias × 8 h = 216 h, e 8 h × 5 = 40 h. **[a confirmar no termo de estágio]** Se a banca perguntar como deu 216 h, é essa a conta.)*
+
 ### 5. Serviços: consultas e exames
 > "Num mesmo prédio, a clínica faz consultas, exames de sangue e exames de imagem, com raio-X e ultrassom. Não vou descrever cada serviço, porque os casos vão mostrar cada um deles funcionando."
 
@@ -96,23 +100,31 @@
 > "Ela também faz cirurgias, vacinas e banho e tosa. Ou seja, o mesmo animal pode entrar pelo pet shop, ser vacinado no consultório e, se precisar, ser operado ali mesmo."
 
 ### 7. Infraestrutura: recepção e áreas de apoio
-> "Do balcão para dentro: a recepção, a sala de espera com a balança, onde todo animal é pesado, e o pet shop, que fica no mesmo espaço da clínica."
+> "Do balcão para dentro: a recepção, a sala de espera com a balança, onde os animais são pesados, porque o peso é a base do cálculo das doses, e o pet shop, que fica no mesmo espaço da clínica."
+
+*(10/12, 10h41: "onde todo animal é pesado" virou a legenda da foto 28: o peso é a base do cálculo das doses.)*
 
 ### 8. Infraestrutura: ambientes clínicos
 > "E os ambientes clínicos: o consultório, onde é feito o atendimento, o internamento, onde os animais ficam em recuperação e no soro, e a sala de cirurgia."
 
 ### 9. Equipamentos
-> "O que não se vê a olho nu, a clínica vê com raio-X digital, ultrassom, analisador de sangue e microscópio. Ao lado ficam as autoclaves, que esterilizam os instrumentos com vapor sob pressão, e a geladeira das vacinas. Esses equipamentos vão aparecer nos casos: o raio-X da Katita, o ultrassom e os testes rápidos."
+> "O que não se vê a olho nu, a clínica vê com raio-X digital, ultrassom, analisador de sangue e microscópio. Na biossegurança, as autoclaves esterilizam os instrumentos com vapor sob pressão, e a geladeira guarda as vacinas no frio. Esses equipamentos vão aparecer nos casos: o raio-X da Katita, o ultrassom e os testes rápidos."
+
+*(10/12, 10h41: "ao lado ficam as autoclaves" dizia uma posição que não está registrada (o diário põe as autoclaves na sala de esterilização e não diz que a geladeira fica ao lado delas). A fala agora segue a tela: "Biossegurança". "Raio-X digital" está na tela; o diário descreve gerador portátil, detector na mesa e imagem no notebook.)*
 
 *(O slide diz "geladeira de vacinas a 6 °C"; a fala antiga dizia "entre 2 e 8 graus". Os dois batem: 6 °C está dentro da faixa. Se a banca perguntar, a faixa é a resposta. **[a confirmar com a Cláudia]**)*
 
 ### 10. Atividades realizadas ◆
-> "De 28 de outubro a 7 de dezembro, eu acompanhei e auxiliei, sempre sob supervisão da médica veterinária, a rotina inteira da clínica: consultas, internamento e fluidoterapia; cirurgias ortopédicas, castrações, nodulectomias e criocirurgia; exames de sangue, testes rápidos, raio-X e ultrassom; quimioterapia e uma transfusão de sangue; vacinas e a esterilização dos instrumentos. Incisão, sutura e eutanásia são atos do veterinário; o meu papel foi auxiliar."
+> "De 28 de outubro a 7 de dezembro, eu acompanhei e auxiliei, sempre sob supervisão da médica veterinária, a rotina inteira da clínica: consultas, internamento e fluidoterapia; a cirurgia ortopédica da Katita, castrações, nodulectomias, criocirurgia e odontologia; exames de sangue, testes rápidos, raio-X e ultrassom; quimioterapia e uma transfusão de sangue; vacinas, antiparasitários e a esterilização dos instrumentos. Incisão, sutura e eutanásia são atos do veterinário; o meu papel foi auxiliar."
+
+*(10/12, 10h41: a fala dizia "cirurgias ortopédicas", no plural; a única registrada é a da Katita. Entraram odontologia e antiparasitários, que estão na tela. Se quiser dizer o que você mesmo fez, a frase registrada é: "e, no último dia, a Cláudia me deixou aplicar medicações subcutâneas em animais anestesiados" (+ 6 s). **[decisão sua]**)*
 
 *(**[confirmar com a Fran como dizer o papel do estagiário]**, pendência antiga. A contagem atualizada até 04/12 está em `parte1-clinica/atividades-contagem.md`, se a banca pedir números.)*
 
 ### 11. Seleção de casos
-> "Desses atendimentos, escolhi onze casos, na ordem em que aconteceram: da Katita, no dia 29 de outubro, até o filhote com parvovirose e o coelho, no fim de novembro. A cadela de 17 anos eu acompanhei do começo ao fim do estágio."
+> "Desses atendimentos, escolhi doze casos, na ordem em que aconteceram, do dia 29 de outubro até a cesariana do dia 30 de novembro. A cadela de 17 anos foi a que eu acompanhei por mais tempo, de 29 de outubro até o fim de novembro."
+
+*(10/12, 10h41: a fala passou para os doze casos da tela, e "do começo ao fim do estágio" saiu: o diário registra a cadela de 17 anos de 29/10 a 25/11, não até 07/12.)*
 
 *(A grade do slide agora tem doze casos e termina na cesariana de 30/11. A versão da fala que bate com o slide, da `notas-apresentador-v3.md`: "Desses, escolhi doze casos, na ordem em que aconteceram, do dia 29 de outubro até a cesariana do dia 30 de novembro." Troque se quiser.)*
 
