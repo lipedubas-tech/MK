@@ -1,0 +1,78 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<title>Correções na tela da v3</title>
+<style>
+  @page { size: A4; margin: 11mm 12mm; }
+  * { box-sizing: border-box; }
+  body { font-family: "DejaVu Sans", Arial, sans-serif; font-size: 8.6pt; line-height: 1.28; color: #111; margin: 0; }
+  h1 { font-size: 14pt; margin: 0 0 1mm; }
+  .sub { font-size: 8pt; color: #444; margin: 0 0 2.5mm; }
+  .passos { display: grid; grid-template-columns: repeat(3, 1fr); gap: 1.8mm; margin-bottom: 2.5mm; }
+  .passos div { border: 1.2pt solid #111; border-radius: 1.6mm; padding: 1.3mm 1.8mm; font-size: 7.9pt; }
+  .passos b { display: block; font-size: 8.8pt; }
+  table { width: 100%; border-collapse: collapse; }
+  td, th { border-bottom: .6pt solid #bbb; padding: 1.1mm 1.3mm; vertical-align: top; text-align: left; }
+  th { font-size: 7.8pt; background: #eee; }
+  td.ok { width: 6mm; font-size: 11pt; text-align: center; }
+  td.n { width: 10mm; font-weight: bold; text-align: center; font-size: 10pt; }
+  td.quem { width: 25mm; font-size: 7.8pt; }
+  .agora { font-family: "DejaVu Sans Mono", monospace; font-size: 7.8pt; background: #f3f3f3; padding: 0 .8mm; }
+  .para { font-weight: bold; }
+  .esp { display: inline-block; border: .8pt solid #111; border-radius: 1mm; padding: 0 1mm; font-size: 7pt; font-weight: bold; }
+  tr.dep td { background: #fafafa; }
+  h2 { font-size: 9.6pt; margin: 3mm 0 1.2mm; border-bottom: .8pt solid #111; padding-bottom: .4mm; }
+  ul { margin: 0; padding-left: 0; list-style: none; }
+  li { margin-bottom: .7mm; }
+  .duas { display: grid; grid-template-columns: 1fr 1fr; gap: 5mm; }
+  .rodape { margin-top: 2.5mm; font-size: 7.2pt; color: #444; border-top: .5pt solid #bbb; padding-top: 1mm; }
+</style>
+</head>
+<body>
+<h1>O que a banca vê e ainda precisa mudar no Canva (v3, 30 slides)</h1>
+<p class="sub">Lido no Canva em 10/12/2026, às 16h41 (somente leitura): os itens abaixo continuam iguais na tela. Ordem de slide, para corrigir de uma vez. Detalhes e motivos em <code>checklist-vespera.md</code> e <code>conferencia-respostas-ensaio.md</code>.</p>
+
+<div class="passos">
+  <div><b>1. Faça de uma vez</b>Abra a v3 no Canva e vá descendo a tabela. Marque ☐ ao terminar cada linha.</div>
+  <div><b>2. O que depende de alguém</b>As linhas marcadas <span class="esp">ESPERA</span> só mudam com a resposta. Se não vier até domingo, use a saída da coluna "Se não houver resposta".</div>
+  <div><b>3. Só depois baixe</b>O PDF e o PPTX de segunda, 14/12, são uma cópia do Canva naquele momento. O que mudar depois não vai para o pendrive.</div>
+</div>
+
+<table>
+  <tr><th></th><th>Slide</th><th>Na tela agora → o que pôr</th><th>De quem depende</th></tr>
+  <tr class="dep"><td class="ok">☐</td><td class="n">1</td><td><span class="agora">Banca: [a confirmar]</span> (em laranja) → <span class="para">os nomes da banca</span>. <span class="esp">ESPERA</span><br><i>Se não houver resposta:</i> apagar a linha; nunca apresentar com "[a confirmar]".</td><td class="quem">a Fran</td></tr>
+  <tr><td class="ok">☐</td><td class="n">1</td><td><span class="agora">dezembro de 2026 data: 15/12</span> (linha solta) → <span class="para">Santa Rosa do Sul, 15 de dezembro de 2026</span> (opcional).</td><td class="quem">você</td></tr>
+  <tr class="dep"><td class="ok">☐</td><td class="n">1</td><td><span class="agora">Profa. Dra. Franciele de Oliveira</span>: o título de doutora não está registrado. <span class="esp">ESPERA</span><br><i>Se não houver resposta:</i> <span class="para">Profa. Franciele de Oliveira</span> (sem título não erra).</td><td class="quem">você ou a Fran</td></tr>
+  <tr><td class="ok">☐</td><td class="n">6, 7, 8</td><td><span class="agora">Fonte: O autor, 2026.</span>, mas banho e tosa (6), espera e pesagem (7) e sala de cirurgia (8) são recortes das fotos da Yasmin (decisão de 24/11: nunca "O autor" nelas) → por exemplo <span class="para">Fotos: o autor, 2026, e cedidas (2025).</span>, ou trocar as três fotos por suas.</td><td class="quem">você (escolha a frase)</td></tr>
+  <tr class="dep"><td class="ok">☐</td><td class="n">11</td><td><span class="agora">29/10 a 27/11 · Soro na Cadela de 17 anos</span> → acompanha o slide 24. <span class="esp">ESPERA</span><br><i>Se não houver resposta:</i> <span class="para">29/10 e 25/11</span> (as duas datas do diário).</td><td class="quem">a Cláudia</td></tr>
+  <tr class="dep"><td class="ok">☐</td><td class="n">24</td><td><span class="agora">29 de outubro a 27 de novembro</span> e <span class="agora">três sessões de fluidoterapia</span>: o diário registra duas (29/10 e 25/11). <span class="esp">ESPERA</span><br><i>Se não houver resposta:</i> <span class="para">29 de outubro e 25 de novembro</span> e <span class="para">em duas sessões</span>.</td><td class="quem">a Cláudia (pendência 32)</td></tr>
+  <tr><td class="ok">☐</td><td class="n">27</td><td><span class="agora">BRITON RIVIERE - ULISSES E ARGOS, 1885</span> → escolha uma: manter o ano, <span class="para">Briton Rivière, <i>Argus</i>, 1873</span>, ou <span class="para">Briton Rivière, Ulisses e Argos</span> (sem ano). Em todas: <b>Rivière</b>, com acento.</td><td class="quem">você (pendência 33)</td></tr>
+  <tr><td class="ok">☐</td><td class="n">29</td><td><span class="agora">À Minha mãe e meu padrasto</span> → <span class="para">À minha mãe e ao meu padrasto</span></td><td class="quem">você</td></tr>
+</table>
+
+<div class="duas">
+  <div>
+    <h2>Só nas notas (a banca não vê)</h2>
+    <p style="margin:0 0 1mm">Importa só se usar o modo apresentador. Texto para colar: <code>notas-apresentador-v3.md</code>, seção 2. Prioridade:</p>
+    <ul>
+      <li>☐ <b>13</b> (Katita): ainda fala do "desenho de como o osso rachou"; a imagem é o raio-X depois da cirurgia.</li>
+      <li>☐ <b>10</b>: números até 26/11 (11 procedimentos); a contagem até 04/12 é 16.</li>
+      <li>☐ <b>11</b>: "29/10 a 25/11" e sem a cesariana.</li>
+      <li>☐ <b>24</b>: "dois registros", e o slide diz "três sessões".</li>
+    </ul>
+  </div>
+  <div>
+    <h2>Depois de corrigir</h2>
+    <ul>
+      <li>☐ Passe os 30 slides em modo apresentação: nada em laranja, nenhum "[a confirmar]".</li>
+      <li>☐ Segunda, 14/12: baixe o <b>PDF</b> e o <b>PPTX</b> e abra os dois antes de guardar no pendrive.</li>
+      <li>☐ O PDF não leva as notas: leve a folha do cronômetro e a de emergência no papel.</li>
+      <li>☐ Se mudou a ordem dos slides, peça a folha do cronômetro refeita.</li>
+    </ul>
+  </div>
+</div>
+
+<p class="rodape">8 linhas na tela: 4 só suas (podem ser feitas hoje), 4 esperando resposta (Fran e Cláudia), cada uma com uma saída segura se a resposta não vier. Nenhuma correção acima foi feita no Canva por esta folha.</p>
+</body>
+</html>
