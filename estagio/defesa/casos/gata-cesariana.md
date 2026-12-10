@@ -39,6 +39,7 @@ Contas pelo mesmo método do roteiro: 100 palavras por minuto, mais 5 s por slid
 - **Título:** Gata com distocia: cesariana e castração de emergência · 30/11 *(o termo "distocia" a confirmar com a Cláudia)*
 - **Foto:** a 02 de `fotos/dia-30-11/`, a gata no soro antes da cirurgia. Não mostra rostos nem nomes.
 - **Texto (cerca de 60 palavras):** "Gata em trabalho de parto que não conseguiu concluir. Na anestesia teve convulsão e parada respiratória. A equipe fez a cesariana e a castração. Dois filhotes saíram com o coração batendo; eu tentei reanimar um deles, aquecendo e limpando. Os dois filhotes morreram, e a gata não voltou a respirar depois da cirurgia."
+  - *Nota de 10/12/2026:* na fala do ensaio e no simulado, "dois filhotes saíram" virou "os dois filhotes do útero saíram", porque havia também o filhote que estava saindo e o total está a confirmar (`ensaio/conferencia-respostas-ensaio.md`).
 
 Para as opções A e B, uma frase basta: "No fim do estágio, numa cesariana de emergência, tentei reanimar um filhote que saiu com o coração batendo. Ele não resistiu, nem a mãe."
 

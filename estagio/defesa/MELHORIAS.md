@@ -80,6 +80,7 @@ uma entrada no fim deste arquivo (nunca apaga as anteriores).
   - *09/12 16h41: o roteiro do ensaio de 12/12 em uma página (`ensaio/roteiro-ensaio-12-12.html` e `.pdf`): preparo, passada sem parar com os 6 marcos, banca de mentira com seis perguntas da folha de emergência, o que anotar e mandar, e o ensaio de domingo. Falta: os tempos reais dos ensaios.*
   - *09/12 19h41: as seis respostas da banca de mentira (e a do Gatito) conferidas com o diário (`ensaio/conferencia-respostas-ensaio.md`): três conferem, quatro ajustadas na folha de emergência para não dizer mais do que está registrado (slides 10, 25, 26 e o site); a folha continua em uma página.*
   - *09/12 22h41: as outras nove respostas da folha de emergência conferidas com o diário (`ensaio/conferencia-respostas-ensaio.md`, parte 2): quatro ajustadas (18, 20, 22 e as fotos). Achado na tela: os slides 6, 7 e 8 da v3 dizem "Fonte: O autor, 2026", mas três fotos são recortes das da Yasmin (entrou no checklist). A folha continua em uma página.*
+  - *10/12 7h41: o simulado alinhado com a folha de emergência (7 respostas) e a fala dos casos (slides 12 a 25 de `ensaio-canva-v3.md`) conferida com o diário: três ajustes na fala (22, a parvo "por causa da vacina"; 23, "pomada" em vez de spray de rifamicina; 25, "os dois filhotes do útero"), em `ensaio/conferencia-respostas-ensaio.md`, parte 3. Falta: os tempos reais dos ensaios.*
 - [ ] **Montar os slides definitivos (depois do coelho, do site e do filhote, decisão de 26/11).** Um bloco por execução, em PR em rascunho, seguindo o roteiro e o protótipo. Não começar antes de o Felipe liberar.
 
 ## Registro das execuções
@@ -1234,3 +1235,27 @@ Sem commit novo no branch principal desde as 19h41 (o último é o merge do PR l
 **PR:** lipedubas-tech/MK#152 (só `estagio/defesa/`, juntado).
 
 **Próxima sugestão (amanhã, 7h41):** se a Cláudia responder, registrar as confirmações. Se não, levar os ajustes das duas conferências para o `simulado-banca/simulado.md` (o Gatito "já em parada", a peça da axila, o fecaloma, a parvovirose), para que o simulado e a folha digam a mesma coisa.
+
+### 10/12/2026 — 7h41
+
+Sem commit novo no branch principal desde as 22h41 de ontem (o último é o merge do PR lipedubas-tech/MK#152). Os PRs abertos são os mesmos (#1, #125, #127, #129). As respostas da Cláudia ainda não chegaram, então esta execução fez a sugestão anterior e foi um passo além.
+
+**Feito:**
+- **`simulado-banca/simulado.md`:** os ajustes das duas conferências de ontem levados para o simulado, para que ele e a folha de emergência digam a mesma coisa: 6.3 (a peça da axila), 6.5 (fecaloma), 8.4 (cinomose e parvovirose: a vacina só para a cinomose; ✅ virou ⚠️), 11.3 (as fotos da Yasmin agora nos slides 6, 7 e 8 da v3), 13.1 e o jeito A ("os dois filhotes do útero"), 13.12 (o Gatito, sem o "já em parada") e 13.20 (sem "com ela do lado").
+- **A fala dos casos conferida com o diário (slides 12 a 25 de `ensaio/ensaio-canva-v3.md`):** é o que você vai dizer em voz alta. Dez slides conferem; três foram ajustados:
+  - **22 (parvovirose):** a fala punha na boca da Cláudia "hoje quase não aparece, por causa da vacina". O diário liga a vacina só à cinomose. Agora: "e que no começo do meu estágio a clínica não tinha nenhum caso".
+  - **23 (coelho):** "e uma pomada" virou "e um spray de rifamicina, o laranja da foto" (diário e fotos 06 e 07 de 25/11).
+  - **25 (cesariana, jeito A):** "os dois filhotes do útero".
+- O Canva foi lido **somente leitura**: o texto na tela e as notas dos slides 22 e 23 não têm "vacina" nem "pomada"; o ajuste é só na fala.
+- Notas (sem apagar o texto antigo) em `casos/filhote-parvovirose.md` e `casos/gata-cesariana.md`; linha da parvovirose em `ensaio/termos-para-a-banca.md`. Tudo registrado em `ensaio/conferencia-respostas-ensaio.md`, parte 3.
+- Nada foi alterado no Canva, nos slides, no site, no código ou nas informações puras. A folha de emergência não mudou.
+
+**Perguntas para o Felipe:**
+- A Cláudia disse que a parvovirose caiu **por causa da vacina**? Se sim, entra no diário como acréscimo e a frase volta para a fala do slide 22.
+- Slides 6, 7 e 8: que linha de fonte usar para as três fotos da Yasmin (ou você troca as fotos)?
+- Quem vai fazer o papel da banca no sábado? A Fran já disse quem está na banca e o tempo da defesa?
+- Continuam abertas: quais frases dos termos entram, por que Argos fecha a defesa, a clínica já viu o site?, o CSS da Tamiris (35), as sessões da cadela de 17 anos (32), a legenda da pintura (33), a OSH da cesariana (31), as notas no modo apresentador, e juntar os PRs #127 e #129.
+
+**PR:** lipedubas-tech/MK#153 (só `estagio/defesa/`, juntado).
+
+**Próxima sugestão (10h41):** se a Cláudia responder, registrar as confirmações. Se não, conferir com o diário a fala da Parte 1 (slides 1 a 11 de `ensaio/ensaio-canva-v3.md`: história do Rangel, serviços, estrutura, atividades e números da contagem), do mesmo jeito que esta execução fez com os casos.

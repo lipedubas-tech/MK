@@ -72,3 +72,52 @@ Yasmin. A decisão de 24/11 diz que essas fotos não levam "Fonte: O autor"; a f
 cedidas", crédito à Yasmin ou nenhuma linha) é escolha sua. Se a banca conhecer a defesa de 2025 (é a mesma
 clínica e o mesmo curso), a pergunta vem. Entrou no `checklist-vespera.md`, na tabela do que a banca vê.
 Se você tiver tirado essas três fotos de novo no mesmo ângulo, é só dizer, e a folha volta a dizer "são minhas".
+
+---
+
+## Parte 3: o simulado e a fala dos casos (10/12/2026, 7h41)
+
+Duas coisas nesta parte. Primeiro, os ajustes das partes 1 e 2 foram levados para o
+`simulado-banca/simulado.md`, para que o simulado e a folha digam a mesma coisa. Depois, a mesma pergunta
+("diz mais do que está registrado?") foi feita à **fala** dos slides de casos (12 a 25) em
+`ensaio/ensaio-canva-v3.md`, que é o que você vai dizer em voz alta, não só responder se perguntarem.
+Fontes: o diário (`informacoes-do-estagio.md`, seções 3, 4.3, 4.4, 4.9 e 10.12) e os LEIAME. Nada foi
+mudado nas informações puras nem no Canva.
+
+### O simulado alinhado com a folha
+
+| Pergunta do simulado | Antes | Agora |
+|---|---|---|
+| 6.3 A peça foi para análise? | "não foi enviada; não sei o motivo" | "Não foi para o histopatológico." Outro exame: "isso eu não sei" [a confirmar] |
+| 6.5 Fecaloma (ponto frágil) | só "perguntar ao Rangel ou à Cláudia" | mais a resposta da folha: "Não sei. Operou o Rangel, com a Cláudia na anestesia." |
+| 8.4 Cinomose e parvovirose | "pela vacinação", para as duas | a vacina só para a cinomose; para a parvo, os números da Cláudia e o filhote de 25/11, sem a causa; ✅ virou ⚠️ |
+| 11.3 Essas fotos são suas? | slides 2, 4 e 5 da apresentação de novembro | slides 6, 7 e 8 da v3, com as três fotos da Yasmin e a resposta da folha (o texto antigo ficou como "texto anterior") |
+| 13.1 e o texto do jeito A | "tirou dois filhotes" / "dois filhotes saíram" | "os dois filhotes do útero"; o jeito A passou de 62 para 64 palavras |
+| 13.12 Do que o Gatito morreu? | "voltou do gatil já em parada cardíaca" | "Teve alta para o gatil; em 03/12 voltou com parada cardíaca e morreu. A causa eu não sei." |
+| 13.20 Você aplicou medicação? | "com ela do lado" | sem essa parte: quem estava ao lado não está registrado |
+
+### A fala dos casos conferida (slides 12 a 25)
+
+| Slide | Situação | O que mudou na fala |
+|---|---|---|
+| 12 Primeiro dia | **Confere** (pastora alemã, golden no ultrassom com a família, eutanásia após conversa com a dona). | Nada. |
+| 13 Katita | **Confere** (7 anos, 35 kg, atropelamento, 26/10 e 29/10, mais de 4 h, o almoço pulado). Lado e pinos continuam [Thiago]. | Nada. |
+| 14 Criocirurgia | **Confere** (05/11, traseiro, lesão pequena, −196 °C, inchar, sangrar, cai em algumas semanas, seção 4.4). | Nada. |
+| 15–16 Quimioterapia | **Confere** (12/11, 17 anos, 7 meses, oncologista, 21 dias, seringa, vesicante, avental, respirador e protetor). | Nada. |
+| 17 Castração | **Confere** (11/11 e 17/11; a pinça no útero; três fetos mumificados). | Nada. |
+| 18 Nodulectomia | **Confere** (17/11, axila, cadela idosa, inteira com a pele, sutura). | Nada. |
+| 19 Esporotricose | **Confere** (pata em 28/10; olho e pescoço em 18/11); a transmissão é conhecimento geral, já marcada na parte 1. | Nada. |
+| 20 Fecaloma | **Confere** (Rangel, Cláudia na anestesia, pão, terceira cirurgia). | Nada. |
+| 21 Filhotes | **Confere** (sete, quatro mortos por um cachorro, três internados; os três fetos dois dias antes). | Nada. |
+| 22 Parvovirose | **Ajustada.** A fala punha na boca da Cláudia "hoje quase não aparece, **por causa da vacina**". O diário registra a vacina como motivo só da cinomose; da parvo, "no ano passado atendia toda semana; hoje a clínica não tem casos". | "...e que no começo do meu estágio a clínica não tinha nenhum caso." Se a Cláudia confirmar a vacina, a frase antiga volta. |
+| 23 Coelho | **Ajustada.** A fala dizia "e uma pomada": o diário e as fotos 06 e 07 de 25/11 mostram **spray** de rifamicina. "Eu o vi comer" confere (texto do slide e a sua foto 09, 18h45). | "...e um spray de rifamicina, o laranja da foto." |
+| 24 Cadela de 17 anos | Continua a divergência já anotada (slide: três sessões até 27/11; diário: 29/10 e 25/11). | Nada novo. |
+| 25 Cesariana (jeito A) | **Ajustada**, como na folha. | "os dois filhotes do útero". |
+
+Também receberam uma nota (sem apagar o texto antigo): `casos/filhote-parvovirose.md` (a fala do slide
+próprio) e `casos/gata-cesariana.md` (o texto de 60 palavras). Em `ensaio/termos-para-a-banca.md`, a
+linha da parvovirose foi atualizada.
+
+**Para o Felipe:** se você lembra de a Cláudia ter dito que a parvo caiu por causa da vacina, diga: entra no diário como acréscimo e a fala volta.
+O Canva foi lido (somente leitura): na tela e nas notas dos slides 22 e 23 não há "vacina" nem "pomada",
+então o ajuste é só na fala que você diz. 

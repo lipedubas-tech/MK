@@ -108,14 +108,14 @@
 > Já tinha rompido a pele, estava ulcerado e infeccionado. Foi retirado inteiro, com margem de pele, e a pele foi fechada com sutura contínua de náilon.
 
 **6.3 A peça foi para análise?** ⚠️
-> **Não foi para o formol nem para o histopatológico** (correção sua de 19/11). Se perguntarem por que não, diga a verdade: "não foi enviada; não sei o motivo". **Perguntar à Cláudia.**
+> **Não foi para o formol nem para o histopatológico** (correção sua de 19/11). Resposta: "Não foi para o histopatológico." Se perguntarem se foi para outro exame: "isso eu não sei" **[a confirmar com a Cláudia]**. Não diga "não foi enviada": a sua correção de 19/11 deixa aberto se foi para algum exame. *(Ajustada em 10/12 para dizer o mesmo que a folha de emergência; veja `ensaio/conferencia-respostas-ensaio.md`.)*
 
 **6.4 Como foi feita a hemostasia na nodulectomia?** ⚠️
 > Pelo que você contou, a principal forma foi a cauterização, além da gaze. **Confirmar com a Cláudia** que cauterizador foi usado e se houve ligadura.
 
 **6.5 Fecaloma: o que é e por que operar?** ✅
 > É uma massa de fezes ressecadas e endurecidas que o gato não consegue eliminar. Neste gato, de estômago sensível e com prisão de ventre, a causa foi ter comido pão, e foi a terceira cirurgia dele. A massa foi retirada do intestino.
-> **Ponto frágil:** "por que não resolveram com laxante ou enema?" ❓ Perguntar ao Rangel ou à Cláudia.
+> **Ponto frágil:** "por que não resolveram com laxante ou enema?" ❓ Perguntar ao Rangel ou à Cláudia. Até lá: "Não sei. Operou o Rangel, com a Cláudia na anestesia." Quem decidiu operar não está registrado. *(Ajustada em 10/12 para dizer o mesmo que a folha de emergência; veja `ensaio/conferencia-respostas-ensaio.md`.)*
 
 ---
 
@@ -142,10 +142,10 @@ As respostas completas estão em [`../casos/esporotricose.md`](../casos/esporotr
 **8.3 Como foi a transfusão?** ⚠️
 > Foi na Mel Serafina, uma gata com anemia grave (provável FeLV, a confirmar), com mucosas brancas e dificuldade para ficar de pé. Os donos consideraram a eutanásia, mas antes escolheram tentar a transfusão. **Tipagem e compatibilidade do sangue: perguntar à Cláudia.**
 
-**8.4 Por que cinomose e parvovirose quase não aparecem mais?** ✅
-> Pela vacinação. A Cláudia estava sem atender cinomose havia 1 ano e disse que a parvo era semanal no ano anterior e hoje não aparece. **Números concretos: pedir à Cláudia.**
+**8.4 Por que cinomose e parvovirose quase não aparecem mais?** ⚠️
+> Cinomose: a Cláudia estava sem atender nenhum caso havia 1 ano, **pela eficácia da vacinação** (é o que o diário diz). Parvovirose: ela atendia toda semana no ano passado, e em 09/11 a clínica não tinha casos; **a causa dessa queda não está registrada**, então não diga "pela vacinação" para a parvo. Resposta: "Na clínica, a parvo era semanal no ano passado; em 09/11 não havia casos. Mas não sumiu: em 25/11 vi um filhote." **Números concretos: pedir à Cláudia.** *(Ajustada em 10/12 para dizer o mesmo que a folha de emergência; veja `ensaio/conferencia-respostas-ensaio.md`.)*
 >
-> **Atualização de 26/11:** em 25/11 apareceu um filhote com parvovirose (teste rápido). Então a resposta muda para "ficou rara, mas não sumiu: no estágio vi um caso". Se a banca perguntar se ele era vacinado, a resposta está **a confirmar** com a Cláudia (`casos/filhote-parvovirose.md`).
+> **Atualização de 26/11:** em 25/11 apareceu um filhote com parvovirose (teste rápido). Então a resposta muda para "não sumiu: no estágio vi um caso" (evite "ficou rara": generaliza a partir de uma clínica). Se a banca perguntar se ele era vacinado, a resposta está **a confirmar** com a Cláudia (`casos/filhote-parvovirose.md`).
 
 ---
 
@@ -196,7 +196,8 @@ As respostas completas estão em [`../casos/esporotricose.md`](../casos/esporotr
 > **O modelo do cão (nodulectomia e corpo do estágio) não tem origem nem licença registradas no repositório.** Descubra antes da defesa. Se não achar, não mostre o cão sem crédito.
 
 **11.3 Essas fotos da clínica são suas?** ⚠️ hoje, não
-> Nos slides 2, 4 e 5 atuais, as fotos dos ambientes vêm da defesa da Yasmin, mas estão com "Fonte: O autor". **Resolva antes da banca:** tire as suas fotos ou dê o crédito (`privacidade/checklist-fotos.md`). Se a banca perguntar e o crédito estiver lá, a resposta é simples: "estas são da defesa de 2025, com crédito; as dos casos são minhas".
+> **Na v3 do Canva (10/12):** nos slides 6, 7 e 8, **banho e tosa, espera e pesagem e sala de cirurgia** são recortes das fotos da Yasmin; recepção e pet shop são novas, e consultório e internamento são suas (`fotos/dia-24-11/`). A linha embaixo dos três slides diz "Fonte: O autor, 2026." A forma da legenda é escolha sua (decisão de 24/11). Resposta da folha: "As dos casos são minhas. Espera, banho e tosa e sala de cirurgia são da defesa de 2025, cedidas pela Yasmin; os ambientes não mudaram."
+> *Texto anterior (apresentação de novembro):* nos slides 2, 4 e 5 atuais, as fotos dos ambientes vêm da defesa da Yasmin, mas estão com "Fonte: O autor". **Resolva antes da banca:** tire as suas fotos ou dê o crédito (`privacidade/checklist-fotos.md`). Se a banca perguntar e o crédito estiver lá, a resposta é simples: "estas são da defesa de 2025, com crédito; as dos casos são minhas".
 
 **11.4 Você tinha autorização para fotografar pacientes e cirurgias?** ❓
 > O material registra só a autorização do Rangel para a cirurgia de 18/11 e para contar a história dele. **Pergunte à Cláudia** se a clínica autoriza o uso das outras fotos na defesa. Os tutores não aparecem em nenhuma foto, e nenhum nome de tutor aparece nos slides.
@@ -238,7 +239,7 @@ As respostas completas estão em [`../casos/esporotricose.md`](../casos/esporotr
 | Média | Diagnóstico e tratamento da esporotricose | Cláudia |
 | Média | Peça da nodulectomia e cauterização | Cláudia |
 | Média | Protocolo da eutanásia | Cláudia |
-| **Alta (nova, 21/11)** | Autoria das fotos dos slides 2, 4 e 5 (Yasmin) | Você |
+| **Alta (nova, 21/11)** | Autoria das fotos dos slides 2, 4 e 5 (Yasmin); na v3, slides 6, 7 e 8 | Você |
 | **Alta (nova, 21/11)** | Como explicar o uso de IA nas animações (11.1) | Você e a Fran |
 | Média (nova, 21/11) | Origem e licença do modelo 3D do cão | Você (de onde veio o `cao.glb`?) |
 | Média (nova, 21/11) | Autorização da clínica para usar as fotos | Cláudia |
@@ -286,7 +287,7 @@ A lista completa de perguntas para cada pessoa é o próximo item da fila (9h41)
 ### A gata da cesariana (30/11) — se ela entrar
 
 **13.1 O que aconteceu com essa gata?** ✅
-> "Ela chegou em trabalho de parto e não conseguia parir; o filhote que estava saindo já estava contaminado com miíase. Na anestesia ela teve convulsão e parada respiratória. A Cláudia fez a cesariana e a castração e tirou dois filhotes com o coração batendo. Eu tentei reanimar um deles e uma colega do banho e tosa, o outro. Os dois morreram, e a gata terminou a cirurgia viva, mas não voltou a respirar."
+> "Ela chegou em trabalho de parto e não conseguia parir; o filhote que estava saindo já estava contaminado com miíase. Na anestesia ela teve convulsão e parada respiratória. A Cláudia fez a cesariana e a castração, e os dois filhotes do útero saíram com o coração batendo. Eu tentei reanimar um deles e uma colega do banho e tosa, o outro. Os dois morreram, e a gata terminou a cirurgia viva, mas não voltou a respirar."
 > **Cuidado:** foi cesariana com castração, não "bariátrica" (você corrigiu isso em 02/12). Não diga o nome técnico do problema do parto sem confirmar: "distocia" é o termo provável **[a confirmar com a Cláudia]**.
 
 **13.2 Por que ela não conseguiu parir? Há quanto tempo estava em trabalho de parto?** ❓
@@ -323,7 +324,7 @@ A lista completa de perguntas para cada pessoa é o próximo item da fila (9h41)
 > Antibiótico, vermífugo, antipulgas e dexametasona (diário de 29/10). Os nomes dos produtos e as doses não estão no material: **não cite.**
 
 **13.12 Do que ele morreu?** ❓
-> O material registra só que ele voltou em 03/12 com parada cardíaca, recebeu acesso venoso e morreu no mesmo dia. **Não há causa nem diagnóstico.** Resposta: "Ele voltou do gatil já em parada cardíaca. A causa eu não sei." **Perguntar à Cláudia** o que aconteceu no gatil e se houve diagnóstico.
+> O material registra só que ele voltou em 03/12 com parada cardíaca, recebeu acesso venoso e morreu no mesmo dia. **Não há causa nem diagnóstico.** Resposta: "Teve alta para o gatil; em 03/12 voltou com parada cardíaca e morreu. A causa eu não sei." Não diga "já em parada": o diário não diz se ele chegou em parada ou parou depois. *(Ajustada em 10/12 para dizer o mesmo que a folha de emergência; veja `ensaio/conferencia-respostas-ensaio.md`.)* **Perguntar à Cláudia** o que aconteceu no gatil e se houve diagnóstico.
 
 **13.13 Ele foi testado para FeLV?** ⚠️
 > No internamento de 29/10, **não foi feito o teste de FeLV** (está no diário). Se fizeram depois, não está registrado. Não ligue a morte ao FeLV: seria um palpite **[a confirmar]**.
@@ -354,7 +355,7 @@ A lista completa de perguntas para cada pessoa é o próximo item da fila (9h41)
 > Não está registrado. Até a confirmação, a palavra é **"acompanhei"**. Em 04/12, quem operou foi a Cláudia.
 
 **13.20 Você aplicou medicação? Podia?** ⚠️
-> "Sim, em 04/12 a Cláudia me deixou aplicar algumas medicações por via subcutânea, em animais anestesiados, com ela do lado." Diga **sob supervisão** e **com a permissão dela**.
+> "Sim, em 04/12 a Cláudia me deixou aplicar algumas medicações por via subcutânea, em animais anestesiados." Quem estava ao seu lado não está registrado; não acrescente. *(Ajustada em 10/12 para dizer o mesmo que a folha de emergência; veja `ensaio/conferencia-respostas-ensaio.md`.)* Diga **sob supervisão** e **com a permissão dela**.
 > **Ponto frágil:** "quais medicações, e para quê?". O material não tem os nomes nem os animais. **Perguntar hoje à Cláudia**; sem isso, responda "medicações que ela prescreveu, aplicadas sob a orientação dela".
 
 ### O que perguntar hoje (07/12, último dia)
@@ -383,8 +384,8 @@ Estas perguntas já estão, em parte, no bloco "Acrescentadas em 07/12" de `perg
 | **B. Uma frase** | "Uma cesariana de emergência, em 30/11. Foi um caso difícil, e a paciente não sobreviveu; se a banca quiser, eu conto depois." | cerca de 10 s |
 | **C. Passar em silêncio** | Nada. | cerca de 5 s |
 
-**Texto do jeito A** (das suas palavras na nota do slide e no diário de 30/11; 62 palavras):
-> "Antes, um aviso: é um caso em que a paciente morreu. Em 30/11, uma gata chegou sem conseguir concluir o parto. Na anestesia, ela teve convulsão e parada respiratória. Na cesariana, dois filhotes saíram com o coração batendo, e eu tentei reanimar um deles. Os dois morreram, e a gata não voltou a respirar. Me afetou bastante; era uma gata tão linda."
+**Texto do jeito A** (das suas palavras na nota do slide e no diário de 30/11; 64 palavras):
+> "Antes, um aviso: é um caso em que a paciente morreu. Em 30/11, uma gata chegou sem conseguir concluir o parto. Na anestesia, ela teve convulsão e parada respiratória. Na cesariana, os dois filhotes do útero saíram com o coração batendo, e eu tentei reanimar um deles. Os dois morreram, e a gata não voltou a respirar. Me afetou bastante; era uma gata tão linda."
 
 **Se escolher B ou C, as perguntas mais prováveis** são, nesta ordem: **13.1** ("o que aconteceu com essa gata?"; responda com o texto do jeito A), **13.3** (a causa da parada; não arrisque), **13.5** ("estagiário pode reanimar?"; sob supervisão) e **13.9** (como você lidou). No jeito C, a 13.1 é quase certa.
 
