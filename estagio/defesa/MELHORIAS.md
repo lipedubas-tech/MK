@@ -81,6 +81,7 @@ uma entrada no fim deste arquivo (nunca apaga as anteriores).
   - *09/12 19h41: as seis respostas da banca de mentira (e a do Gatito) conferidas com o diário (`ensaio/conferencia-respostas-ensaio.md`): três conferem, quatro ajustadas na folha de emergência para não dizer mais do que está registrado (slides 10, 25, 26 e o site); a folha continua em uma página.*
   - *09/12 22h41: as outras nove respostas da folha de emergência conferidas com o diário (`ensaio/conferencia-respostas-ensaio.md`, parte 2): quatro ajustadas (18, 20, 22 e as fotos). Achado na tela: os slides 6, 7 e 8 da v3 dizem "Fonte: O autor, 2026", mas três fotos são recortes das da Yasmin (entrou no checklist). A folha continua em uma página.*
   - *10/12 7h41: o simulado alinhado com a folha de emergência (7 respostas) e a fala dos casos (slides 12 a 25 de `ensaio-canva-v3.md`) conferida com o diário: três ajustes na fala (22, a parvo "por causa da vacina"; 23, "pomada" em vez de spray de rifamicina; 25, "os dois filhotes do útero"), em `ensaio/conferencia-respostas-ensaio.md`, parte 3. Falta: os tempos reais dos ensaios.*
+  - *10/12 10h41: a fala da Parte 1 (slides 1 a 11 de `ensaio-canva-v3.md`) conferida com o diário e com a tela da v3: cinco ajustes (2, "todos os dias"; 7, "todo animal"; 9, "ao lado"; 10, "cirurgias ortopédicas"; 11, doze casos e a cadela até o fim de novembro). A conta das 216 h fecha (27 dias × 8 h, sem 02/11 e 20/11); a capa diz "Profa. Dra.", não registrado (entrou no checklist). Em `ensaio/conferencia-respostas-ensaio.md`, parte 4.*
 - [ ] **Montar os slides definitivos (depois do coelho, do site e do filhote, decisão de 26/11).** Um bloco por execução, em PR em rascunho, seguindo o roteiro e o protótipo. Não começar antes de o Felipe liberar.
 
 ## Registro das execuções
@@ -1259,3 +1260,30 @@ Sem commit novo no branch principal desde as 22h41 de ontem (o último é o merg
 **PR:** lipedubas-tech/MK#153 (só `estagio/defesa/`, juntado).
 
 **Próxima sugestão (10h41):** se a Cláudia responder, registrar as confirmações. Se não, conferir com o diário a fala da Parte 1 (slides 1 a 11 de `ensaio/ensaio-canva-v3.md`: história do Rangel, serviços, estrutura, atividades e números da contagem), do mesmo jeito que esta execução fez com os casos.
+
+### 10/12/2026 — 10h41
+
+Sem commit novo no branch principal desde as 7h41 (o último é o merge do PR lipedubas-tech/MK#153). Os PRs abertos são os mesmos (#1, #125, #127, #129). As respostas da Cláudia ainda não chegaram, então esta execução fez a sugestão anterior.
+
+**Feito:**
+- **A fala da Parte 1 conferida (slides 1 a 11 de `ensaio/ensaio-canva-v3.md`)** com o diário, a contagem e o texto da v3 no Canva (somente leitura). Seis conferem; cinco foram ajustados para não dizer mais do que está registrado, cada um com uma nota curta embaixo:
+  - **2:** sem "todos os dias" (o peso de ter a vida dos animais nas mãos).
+  - **7:** "onde todo animal é pesado" virou "onde os animais são pesados, porque o peso é a base do cálculo das doses" (legenda da foto 28).
+  - **9:** "ao lado ficam as autoclaves... e a geladeira" virou a palavra da tela, "biossegurança".
+  - **10:** "cirurgias ortopédicas" virou "a cirurgia ortopédica da Katita"; entraram odontologia e antiparasitários, que estão na tela. Opcional: a frase das medicações subcutâneas de 04/12.
+  - **11:** "onze casos" virou doze, como na tela, e a cadela de 17 anos vai "até o fim de novembro", não "até o fim do estágio".
+- **Slide 4, a carga horária:** o diário diz 8h às 18h; a tela, 9h às 18h, 40 h e 216 h. A tela fecha na conta: 29 dias úteis menos 02/11 e 20/11 (feriados, sem registro no diário) = 27 dias × 8 h = 216 h. Entrou como nota, para responder se a banca perguntar.
+- **Achado na tela:** a capa diz "Profa. **Dra.** Franciele de Oliveira"; o título não está registrado. Entrou no `ensaio/checklist-vespera.md`, na tabela do que a banca vê.
+- Registro em `ensaio/conferencia-respostas-ensaio.md`, parte 4. Tempo: cerca de 3 s a mais; a folha do cronômetro não muda.
+- Nada foi alterado no Canva, nos slides, no site, no código ou nas informações puras.
+
+**Perguntas para o Felipe:**
+- A Fran é doutora? Se não, tire o "Dra." da capa antes de baixar o PDF de 14/12.
+- O seu horário era das 9h às 18h, com uma hora de almoço? Você esteve na clínica em 02/11 ou 20/11?
+- A Cláudia disse que a parvovirose caiu por causa da vacina? Slides 6, 7 e 8: que linha de fonte para as fotos da Yasmin?
+- Quem vai fazer o papel da banca no sábado? A Fran já disse quem está na banca e o tempo da defesa?
+- Continuam abertas: quais frases dos termos entram, por que Argos fecha a defesa, a clínica já viu o site?, o CSS da Tamiris (35), as sessões da cadela de 17 anos (32), a legenda da pintura (33), a OSH da cesariana (31), as notas no modo apresentador, e juntar os PRs #127 e #129.
+
+**PR:** PR_AQUI
+
+**Próxima sugestão (13h41):** se a Cláudia responder, registrar as confirmações. Se não, conferir com o diário a fala dos slides 26 a 30 (dificuldades, considerações finais, Argos e agradecimentos), fechando a conferência da fala inteira.

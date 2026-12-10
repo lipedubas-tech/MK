@@ -121,3 +121,32 @@ linha da parvovirose foi atualizada.
 **Para o Felipe:** se você lembra de a Cláudia ter dito que a parvo caiu por causa da vacina, diga: entra no diário como acréscimo e a fala volta.
 O Canva foi lido (somente leitura): na tela e nas notas dos slides 22 e 23 não há "vacina" nem "pomada",
 então o ajuste é só na fala que você diz. 
+
+## Parte 4 — a fala da Parte 1 conferida (10/12/2026, 10h41)
+
+A fala dos slides 1 a 11 de `ensaio-canva-v3.md` (a clínica, o estágio e as atividades) foi conferida com o
+diário (seções 1, 2, 6 e 10 de `informacoes-do-estagio.md`), com `parte1-clinica/atividades-contagem.md` e
+com o texto da v3 no Canva, lido **somente leitura** (slides 1 a 4, 7, 9 e 10). Nada foi mudado no Canva nem
+nas informações puras.
+
+| Slide | Situação | O que mudou na fala |
+|---|---|---|
+| 1 Capa | **Confere** com a tela ("Franciele de Oliveira"; o diário diz "Fran Oliveira" e "professora Franciele"). **Na tela:** "Profa. **Dra.** Franciele de Oliveira": o título de doutora não está registrado. | Nada. Confirmar o "Dra." (entrou no checklist). |
+| 2 Histórico | **Ajustada.** "o peso de ter a vida dos animais nas mãos **todos os dias**": o "todos os dias" não está na conversa de 18/11. 2005 e "há 2 anos" = 19 anos: "quase vinte" confere. | Sem "todos os dias". |
+| 3 Empresa | **Confere** (razão social, responsável legal, centro de Sombrio, telefone; o Instagram é o da clínica, usado no site). | Nada. |
+| 4 Área | **Diverge do diário, mas fecha na conta.** Diário: 08:00–13:00 e 13:00–18:00, carga "a confirmar". Tela: 9h às 18h, 40 h/semana, 216 h. De 28/10 a 07/12 são 29 dias úteis; sem 02/11 (Finados) e 20/11 (Consciência Negra), dias sem nenhum registro no diário, ficam 27 dias × 8 h = **216 h**. | Nada na fala; a conta entrou como nota para responder à banca. **[a confirmar no termo de estágio]** |
+| 5 e 6 Serviços | **Confere** com a lista de serviços da seção 1. | Nada. |
+| 7 Recepção | **Ajustada.** "onde **todo** animal é pesado" diz mais que o registro. | "onde os animais são pesados, porque o peso é a base do cálculo das doses" (legenda da foto 28). |
+| 8 Ambientes | **Confere.** | Nada. |
+| 9 Equipamentos | **Ajustada.** "**Ao lado** ficam as autoclaves... e a geladeira": a posição não está registrada. "Raio-X digital" está na tela; o diário descreve detector e imagem no notebook. 6 °C confere (foto 26). | "Na biossegurança, as autoclaves esterilizam... e a geladeira guarda as vacinas no frio" (a palavra da tela). |
+| 10 Atividades | **Ajustada.** "cirurgias **ortopédicas**", no plural: só a da Katita está registrada. A tela tem odontologia e antiparasitários, que a fala não dizia. | "a cirurgia ortopédica da Katita", "odontologia", "antiparasitários". Opcional: a frase das medicações subcutâneas de 04/12 (+ 6 s). |
+| 11 Seleção | **Ajustada.** A fala dizia "onze casos" (a tela tem doze) e que a cadela de 17 anos foi acompanhada "do começo ao fim do estágio": o diário a registra de 29/10 a 25/11. | "doze casos... até a cesariana do dia 30 de novembro"; "de 29 de outubro até o fim de novembro". |
+
+**Tempo:** as mudanças somam cerca de 3 s (slides 7 e 10 um pouco mais longos, slide 2 mais curto). A
+folha do cronômetro não muda.
+
+**Para o Felipe:**
+- A Fran é doutora? Se não, tire o "Dra." da capa antes de baixar o PDF de 14/12.
+- O seu horário era das 9h às 18h, com uma hora de almoço? O diário diz das 8h às 18h. Se o termo de estágio
+  disser 216 h, a conta de 27 dias × 8 h é a resposta para "como deu 216 horas?".
+- Você esteve na clínica em 02/11 ou 20/11? Se esteve, a conta muda.
