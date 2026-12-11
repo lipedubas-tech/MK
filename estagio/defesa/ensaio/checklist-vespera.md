@@ -197,3 +197,10 @@ Uma folha de uma página para deixar ao lado do computador: `se-o-link-nao-abrir
 
 - [ ] Imprimir `se-o-link-nao-abrir.pdf` com as outras folhas (1 cópia, para ficar ao lado do computador; em cinza fica legível).
 - [ ] Na véspera, abrir os três vídeos uma vez e pular para os minutos da folha (0:19, 0:24 e 0:25), para ver se o player do computador da sala aceita o pulo.
+
+## Atualização de 11/12/2026, às 13h41: o reteste do plano B
+
+- As três versões do computador (Katita, castração, nodulectomia) abriram sem internet com os arquivos de hoje, e os quatro vídeos (três do PR #127 e o do Gatito, do PR #129) decodificam inteiros. Tabela em `plano-b/teste-offline.md`, reteste de 11/12.
+- **Na véspera, teste só isso:** os 4 links da v3 na rede da sala, as 3 versões do computador com o wi-fi desligado e os 4 vídeos. A linha do tempo, o corpo do estágio, a quimio e o Odisseu em HTML não estão na v3.
+- **Katita:** a animação não para entre as etapas. Clique na etapa 3 e pause (espaço) no fim da 6, cerca de 51 s. **Castração e nodulectomia:** cada cena para; use a seta → para passar.
+- A v3 relida no Canva às 13h41 (slides 1, 6, 7, 8, 11, 24, 27 e 29): as 8 correções da folha `correcoes-na-tela-v3` continuam por fazer.
