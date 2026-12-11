@@ -215,3 +215,31 @@ tem 22 palavras: cerca de 13 s, não 8 s. A frase das medicações de 04/12, cer
 **Conferido sem mudança:** a folha de emergência já tinha os ajustes do dia (22 sem "por causa da vacina", 25
 "os dois filhotes do útero", 26 duas castrações em cada dia, 27 "o primeiro a reconhecer"); a folha dos termos
 não fala de vacina, pomada nem "só o cão"; a folha das correções na tela (16h41) bate com o checklist.
+
+## Parte 7 — o simulado conferido com a fala e com a tela da v3 (10/12/2026, 22h41)
+
+O `simulado-banca/simulado.md` foi lido inteiro e comparado com a fala corrigida (partes 3 a 6), com a folha de
+emergência e com a conta do tempo. A parte 3 já tinha alinhado sete respostas. Esta parte achou o que ainda
+estava velho por causa da v3 (30 slides) e não das correções do diário. Nada foi apagado: cada resposta antiga
+ganhou uma nota logo abaixo. Nada foi mudado no Canva nem nas informações puras.
+
+| Pergunta | O que estava velho | Nota acrescentada |
+|---|---|---|
+| 1.2 Carga horária | "falta no material" | A conta da folha (27 dias × 8 h = 216 h) e a tela do slide 4 (9h às 18h). [a confirmar no termo] |
+| 1.4 O que você fez de fato | Só a castração de 11/11 | Mais as medicações subcutâneas de 04/12, como na folha |
+| Bloco 3 (Bob) e 11.5, 11.6 | Tratavam o Bob como caso | Na v3 o Bob não tem slide: só se você falar dele |
+| 11.12 Por que tanta animação? | "3 minutos em 26"; citava a quimio | Cerca de 2 min em 20 (13, 17 e 18); a quimio não tem link na v3 |
+| 12.1 A cena de Odisseu | A gravura de Flaxman | A pintura de Briton Rivière no slide 27; ano [a confirmar] |
+| 13 (tempo do slide 25) | Jeito A de 40 s, 64 palavras, marco 18:20 | 65 palavras, cerca de 52 s, marco 18:37; B economiza 37 s |
+| Tabela de pendências | Carga horária em aberto | Linha nova com o que falta conferir |
+
+**Perguntas novas (seção 14):** 14.1, "quantas sessões de fluidoterapia?" (slide 24, a mesma resposta da folha,
+mais o que o diário diz da frequência: 3 por semana em 29/10, uma por semana em 25/11), e 14.2, "o site está no
+ar?" (slides 3 e 26, a resposta da folha).
+
+**Conferido sem mudança:** Katita (2.x), quimioterapia (4.x), criocirurgia (5.x), castração, nodulectomia e
+fecaloma (6.x), esporotricose (7.x), parvovirose (8.4), eutanásia (9.1, cloreto de potássio está no diário),
+fotos (11.3), Gatito e cesariana (13.x). Batem com a fala e com a folha.
+
+**Fora do simulado, ainda com o texto antigo:** `roteiro/fala-completa.md` (de 20/11, anterior à v3). Não foi
+mudado, porque a versão de trabalho é `ensaio-canva-v3.md`.
