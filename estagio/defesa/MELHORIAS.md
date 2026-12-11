@@ -1428,6 +1428,6 @@ Sem commit novo no branch principal desde as 7h41 (o último é o merge do PR li
 - Quer que o vídeo da Katita do plano B seja regravado da versão atual (com o olécrano e os pinos)? Seria no PR #127, em rascunho.
 - Continuam abertas: 02/11 ou 20/11 (as 216 h), a terceira sessão da cadela de 17 anos, a fonte dos slides 6 a 8, a legenda do 27, "Dra." e a banca, o tempo da defesa, quem faz a banca no sábado, as frases dos termos, juntar os PRs #127 e #129.
 
-**PR:** (preenchido depois do merge)
+**PR:** lipedubas-tech/MK#160 (só `estagio/defesa/`, juntado).
 
 **Próxima sugestão (13h41):** se a Cláudia ou a Fran responderem, registrar as confirmações e atualizar as folhas. Se não, conferir a folha `correcoes-na-tela-v3` com a v3 no Canva (somente leitura) para ver se alguma correção já foi feita, e repassar o `teste-offline.md` do plano B com as peças que a v3 realmente usa (só os três links 3D e os vídeos do PR #127), para a véspera testar só o que importa.
