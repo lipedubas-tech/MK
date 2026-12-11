@@ -59,6 +59,7 @@ Os três abrem e têm a duração inteira. **São os vídeos completos**: na def
 ## No dia 15/12, antes de começar
 
 - [ ] Abrir os 3 links 3D e o "Site" em abas, com tudo já carregado (no site, conferir que o botão no canto diz "ocultos").
+- [ ] **A ordem das abas, numa linha** (11/12, 16h41): **1** Canva (v3) · **2** Katita (13) · **3** Castração (17) · **4** Nodulectomia (18) · **5** Site (26) · **6, 7, 8** as versões do computador da Katita, da castração e da nodulectomia. No slide, **Ctrl + o número da aba**; para voltar, **Ctrl + 1**. A Katita fica parada no início: no slide 13, clique na etapa 3 e pause no fim da 6. *Testar no ensaio de 13/12 se o Canva continua em tela cheia ao voltar; se sair, clique em "Apresentar" de novo.* **[testar]**
 - [ ] Deixar o PDF da v3 e a pasta dos vídeos abertos, minimizados.
 - [ ] Água e a folha do ensaio com os marcos (◆): a cópia limpa da `folha-cronometro-v3.pdf` (ver "As folhas de papel", no fim).
 - [ ] No bolso: a `respostas-de-emergencia.pdf` impressa em 14/12.

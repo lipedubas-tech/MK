@@ -32,7 +32,7 @@ Em ordem de prioridade: as ★ têm um dado errado ou de uma versão antiga; as 
 
 **Proposta:**
 > "A Katita, uma cadela de 7 anos e 35 quilos, foi atropelada. No raio-X de cima, de 26/10, o úmero se partiu em três perto do cotovelo esquerdo: o corpo do osso e os dois côndilos, como um Y."
-> [Clicar no título: animação 3D, etapas 2, 3, 5 e 6, cerca de 48 s. Voltar ao Canva.]
+> [Clicar no título: animação 3D, clicar na etapa 3 e pausar (barra de espaço) no fim da 6, cerca de 51 s. Voltar ao Canva.] *(11/12, 16h41: antes dizia "etapas 2, 3, 5 e 6, cerca de 48 s"; a animação não para entre as etapas, e a fala narra a 4, o parafuso.)*
 > "Embaixo, o raio-X depois da cirurgia, de 29/10, com as placas e o parafuso. Foram mais de quatro horas de cirurgia."
 > Opcional (pendência 29): controle de 30 dias, ainda sem apoiar a pata, fisioterapia recomendada pelo Thiago; o caso continua em aberto.
 > [a confirmar com o Thiago: o lado, o número de pinos, a leitura do raio-X de 30 dias]
