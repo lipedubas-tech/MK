@@ -86,6 +86,7 @@ uma entrada no fim deste arquivo (nunca apaga as anteriores).
   - *10/12 16h41: a folha de uma página com as 8 correções que a banca vê na tela da v3, em ordem de slide (`ensaio/correcoes-na-tela-v3.html` e `.pdf`): 4 só suas, 4 esperando a Fran ou a Cláudia, cada uma com uma saída segura se a resposta não vier. A v3 relida no Canva às 16h41: nada mudou ainda. Falta: os tempos reais dos ensaios.*
   - *10/12 19h41: as quatro folhas de papel conferidas com a fala corrigida: a conta do tempo, recontada palavra por palavra, subiu 19 s (20:27; marcos ◆ novos no cronômetro e no roteiro do ensaio); a folha de emergência ganhou as respostas dos slides 4 (216 h) e 24 (as sessões) e continua em uma página. Em `ensaio/conferencia-respostas-ensaio.md`, parte 6. Falta: os tempos reais dos ensaios.*
   - *10/12 22h41: o simulado conferido com a fala e com a tela da v3 (`simulado-banca/simulado.md`): seis respostas velhas ganharam nota (216 h, medicações de 04/12, o Bob sem slide, animações em 13, 17 e 18, a pintura de Rivière, o tempo do slide 25) e duas perguntas novas (sessões do 24 e o site). Em `ensaio/conferencia-respostas-ensaio.md`, parte 7. Falta: os tempos reais dos ensaios.*
+  - *11/12 7h41: a folha de uma página "se o link 3D não abrir" (`ensaio/se-o-link-nao-abrir.html` e `.pdf`): para os slides 13, 17 e 18, a regra dos 15 s, a versão do computador, o vídeo do plano B com o minuto de cada cena (medido segundo a segundo) e uma frase para falar só com as fotos do slide. Achado: o vídeo da Katita é de uma versão antiga, com 5 etapas, e termina nas placas, sem o olécrano voltando com pinos e fio. Falta: os tempos reais dos ensaios.*
 - [ ] **Montar os slides definitivos (depois do coelho, do site e do filhote, decisão de 26/11).** Um bloco por execução, em PR em rascunho, seguindo o roteiro e o protótipo. Não começar antes de o Felipe liberar.
 
 ## Registro das execuções
@@ -1385,3 +1386,25 @@ Sem commit novo no branch principal desde as 19h41 (o último é o merge do PR l
 
 **Próxima sugestão (11/12, 7h41):** sexta é o dia de imprimir a folha do cronômetro e a dos termos. Se a Cláudia ou a Fran responderem, registrar as confirmações e atualizar as folhas antes da impressão. Se não, fazer a última passada nas duas folhas de sexta (datas, números de slide, tudo legível em cinza) e preparar uma página de "o que dizer se o link 3D não abrir" para os slides 13, 17 e 18, com a frase de cada um sem a animação.
 
+### 11/12/2026 — 7h41
+
+Sem commit novo no branch principal desde as 22h41 (o último é o merge do PR lipedubas-tech/MK#158). Os PRs abertos são os mesmos (#1, #125, #127, #129). As respostas da Cláudia e da Fran ainda não chegaram, então esta execução fez a sugestão anterior. A v3 no Canva foi lida (somente leitura, slides 13, 17 e 18): continua com 30 slides, e os três slides batem com a fala.
+
+**Feito:**
+- **`ensaio/se-o-link-nao-abrir.html` e `.pdf`** (uma página A4, conferida em tons de cinza): o que fazer se o link 3D dos slides 13, 17 ou 18 não abrir. A regra ("conte até 15": no teste, os modelos levaram de 9 a 13 s) e três saídas em ordem: (1) a versão do computador, já aberta numa aba; (2) o vídeo do plano B, com o minuto de início e fim de cada cena que a fala usa, medido segundo a segundo nos vídeos do PR #127 (Katita 0:19, castração 0:24 / 0:45 / 1:11, nodulectomia 0:25 / 0:45 / 1:16, e a cauterização em 1:25 se for a opção B); (3) uma frase de 15 a 25 s para contar só com as fotos que estão no slide, tirada da fala conferida, sem nada clínico novo.
+- **Achado:** o `katita-3d.mp4` do plano B é de uma versão antiga da animação, com 5 etapas, e termina nas placas (1:26). O olécrano voltando com pinos e fio, que a fala do slide 13 narra, não está no vídeo. A folha diz para falar essa frase olhando o raio-X de baixo. Se quiser um vídeo completo, ele pode ser regravado da versão atual (`katita-3d/dist/katita-offline.html`), mas isso mexe no PR #127, que é seu.
+- **`ensaio/checklist-vespera.md`:** a atualização de hoje, com a folha nova na lista de impressão e o teste do pulo no vídeo na véspera.
+- As quatro folhas de sexta (cronômetro, termos, roteiro do ensaio e emergência) não mudaram desde a conferência de ontem às 19h41: pode imprimir as versões que estão no branch principal.
+- Nada foi alterado no Canva, nos slides, no site, nos vídeos, no código ou nas informações puras.
+
+**Perguntas para o Felipe:**
+- Quer que o vídeo da Katita do plano B seja regravado da versão atual (com o olécrano e os pinos)? Seria no PR #127, em rascunho.
+- Você esteve na clínica em 02/11 ou 20/11? A conta das 216 h depende disso.
+- A Cláudia confirmou a terceira sessão da cadela de 17 anos? Se não, "duas sessões" na tela do slide 24.
+- Qual linha de fonte para os slides 6, 7 e 8, e qual legenda para a pintura do 27? A Fran é doutora? Quem está na banca e qual o tempo da defesa?
+- Quem vai fazer o papel da banca no sábado?
+- Continuam abertas: quais frases dos termos entram, por que Argos fecha a defesa, a clínica já viu o site?, o CSS da Tamiris (35), a OSH da cesariana (31), as notas no modo apresentador, e juntar os PRs #127 e #129.
+
+**PR:** lipedubas-tech/MK#159 (só `estagio/defesa/`, juntado).
+
+**Próxima sugestão (10h41):** se a Cláudia ou a Fran responderem, registrar as confirmações e atualizar as folhas. Se não, preparar a folha de anotação do ensaio de sábado (12/12) com os tempos por bloco já impressos, ou conferir a folha de emergência contra o simulado novo (seção 14) para ver se alguma resposta ficou só num dos dois.

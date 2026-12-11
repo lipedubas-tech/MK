@@ -1,0 +1,65 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<title>Se o link 3D não abrir</title>
+<style>
+  @page { size: A4; margin: 10mm 12mm; }
+  * { box-sizing: border-box; }
+  body { font-family: "DejaVu Sans", Arial, sans-serif; font-size: 9pt; line-height: 1.25; color: #111; margin: 0; }
+  h1 { font-size: 15pt; margin: 0 0 1mm; }
+  .sub { font-size: 8.4pt; color: #444; margin: 0 0 2.5mm; }
+  .regra { border: 1.6pt solid #111; border-radius: 2mm; padding: 2mm 3mm; font-size: 10pt; margin-bottom: 3mm; }
+  .regra b { font-size: 11pt; }
+  .slide { border: .9pt solid #111; border-radius: 2mm; padding: 2mm 3mm 2.2mm; margin-bottom: 2.6mm; break-inside: avoid; }
+  .slide h2 { font-size: 11.5pt; margin: 0 0 1.2mm; }
+  .slide h2 span { font-weight: normal; font-size: 8.6pt; color: #444; }
+  .saidas { display: grid; grid-template-columns: 1fr 1fr; gap: 2.5mm; margin-bottom: 1.4mm; }
+  .saidas div { background: #eee; border-radius: 1.5mm; padding: 1.4mm 2mm; font-size: 8.4pt; }
+  .saidas div > b:first-child { display: block; font-size: 8.8pt; margin-bottom: .4mm; }
+  .fala { font-size: 9.4pt; margin: 0; padding-left: 3mm; border-left: 2.2pt solid #111; }
+  .fala b { font-style: normal; }
+  .obs { font-size: 8pt; color: #333; margin: 1.2mm 0 0; }
+  .conf { color: #8a4b00; font-weight: bold; }
+  .rodape { margin-top: 1.5mm; font-size: 7.6pt; color: #444; }
+  code { font-size: 7.8pt; }
+</style>
+</head>
+<body>
+<h1>Se o link 3D não abrir (slides 13, 17 e 18)</h1>
+<p class="sub">Para ler na véspera (14/12) e deixar ao lado do computador no dia 15/12. As frases saem da sua fala já conferida (<code>ensaio/ensaio-canva-v3.md</code>) e falam só do que a banca vê no slide da v3. Os tempos dos vídeos foram medidos segundo a segundo nos arquivos do plano B em 11/12 (± 1 s).</p>
+
+<div class="regra"><b>A regra: conte até 15.</b> No teste, os modelos levaram de 9 a 13 s para aparecer. Passou de 15 s com a tela em "Carregando" ou em branco: feche a aba (<b>Ctrl + W</b>), volte ao Canva e use a saída abaixo. Não peça desculpas por mais de uma frase: <i>"O modelo não abriu; eu conto pelas fotos."</i></div>
+
+<div class="slide">
+  <h2>13 · Katita <span>(o link vai a um site de fora do GitHub; animação prevista: etapas 2, 3, 5 e 6, 48 s)</span></h2>
+  <div class="saidas">
+    <div><b>Saída 1: a versão do computador</b><code>katita-3d/dist/katita-offline.html</code>, já aberta numa aba. Toque as etapas 2, 3, 5 e 6, como no ensaio.</div>
+    <div><b>Saída 2: o vídeo <code>katita-3d.mp4</code></b>Comece em <b>0:19</b> (a fratura em Y). 0:33 osteotomia · 0:56 parafuso · 1:10 placas · fim em 1:26. <b>O vídeo para nas placas:</b> o olécrano voltando com pinos e fio não está nele; diga essa frase olhando o raio-X de baixo.</div>
+  </div>
+  <p class="fala"><b>Saída 3, só o slide (cerca de 25 s):</b> "Em cima, o raio-X de antes: o úmero partido em Y perto do cotovelo. Para alcançar a articulação, o Thiago cortou a ponta da ulna, o olécrano, e abriu o cotovelo. Juntou os côndilos com um parafuso e os prendeu ao corpo do úmero com duas placas, que aparecem embaixo. No fim, o olécrano voltou para o lugar, preso com pinos e fio."</p>
+  <p class="obs">Depois, siga a fala normal ("Embaixo, o raio-X depois da cirurgia..."), sem repetir as placas. O lado, os pinos e a leitura do raio-X: <span class="conf">[confirmar com o Thiago]</span>.</p>
+</div>
+
+<div class="slide">
+  <h2>17 · Castração <span>(htmlpreview + GitHub; animação prevista: cenas 4, 6 e 8, 36 s)</span></h2>
+  <div class="saidas">
+    <div><b>Saída 1: a versão do computador</b><code>castracao-osh/osh-3d.html</code>, já aberta numa aba. Cenas 4, 6 e 8.</div>
+    <div><b>Saída 2: o vídeo <code>castracao-3d.mp4</code></b>Comece em <b>0:24</b> (localizar o útero, até 0:33). Pule para <b>0:45</b> (as três pinças, até 1:00) e para <b>1:11</b> (o corpo do útero, até 1:24). Pare aí.</div>
+  </div>
+  <p class="fala"><b>Saída 3, só o slide (cerca de 20 s):</b> "Numa castração de gata, a equipe localiza o útero, prende e corta os vasos do ovário com três pinças, dos dois lados, e retira o corpo do útero. Em cima, a sutura; embaixo, a gata depois da cirurgia. Na dela, em 17 de novembro, o útero tinha três fetos que já estavam mortos, mumificados."</p>
+</div>
+
+<div class="slide">
+  <h2>18 · Nodulectomia <span>(htmlpreview + GitHub + cdnjs: o link mais frágil; animação prevista: cenas 3, 5 e 7, 27 s)</span></h2>
+  <div class="saidas">
+    <div><b>Saída 1: a versão do computador</b><code>estagio/animacao-nodulectomia/index.html</code>, já aberta numa aba. Abriu sem internet nos testes de 20/11 e 07/12.</div>
+    <div><b>Saída 2: o vídeo <code>nodulectomia-3d.mp4</code></b>Comece em <b>0:25</b> (a incisão em elipse com margem, até 0:33). Pule para <b>0:45</b> (a dissecção pelo tecido sadio, até 0:59) e para <b>1:16</b> (a retirada em bloco, até 1:24). A cauterização, se for a opção B, está em 1:25 a 1:38.</div>
+  </div>
+  <p class="fala"><b>Saída 3, só o slide (cerca de 15 s):</b> "Na técnica, a incisão contorna o nódulo com uma margem de pele sadia, e a equipe solta tudo pelo tecido sadio, sem cortar o nódulo. Em cima, ele saiu inteiro, junto com a pele que o recobria; embaixo, a sutura da pele."</p>
+  <p class="obs">Não diga se o nódulo era benigno: a peça não foi para o histopatológico.</p>
+</div>
+
+<p class="rodape"><b>Antes de começar (15/12):</b> as três versões do computador abertas em abas, os três vídeos numa pasta à vista (estão no PR #127 até ele ser juntado). Se a saída 3 for usada, o tempo cai: cerca de −40 s no 13, −30 s no 17 e −25 s no 18, contra o cronômetro. O "Site" do slide 26 não tem animação: se não abrir, siga sem ele (+ 0 s).</p>
+</body>
+</html>

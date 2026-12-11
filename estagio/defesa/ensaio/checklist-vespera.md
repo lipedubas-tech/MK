@@ -188,3 +188,12 @@ já estão com os tempos novos. A folha de emergência ganhou as respostas dos s
 Detalhes em `conferencia-respostas-ensaio.md`, parte 6.
 
 - [ ] Sexta, 11/12: imprimir as versões de hoje (o rodapé do cronômetro diz "recontado em 10/12"). Se imprimiu antes, os marcos ◆ estão até 19 s adiantados.
+
+## Atualização de 11/12/2026, às 7h41: se o link 3D não abrir
+
+Uma folha de uma página para deixar ao lado do computador: `se-o-link-nao-abrir.html` e `.pdf`. Para os slides 13, 17 e 18, a regra ("conte até 15") e três saídas em ordem: a versão do computador, o vídeo do plano B (com o minuto exato de cada cena, medido segundo a segundo nos vídeos do PR #127) e uma frase de 15 a 25 s para falar só com as fotos do slide, tirada da fala conferida.
+
+**Achado ao medir os vídeos:** o `katita-3d.mp4` é de uma versão antiga da animação, com **5 etapas**, e termina nas placas (1:26). O olécrano voltando com pinos e fio (a etapa 6 da versão atual, que a fala do slide 13 narra) **não está no vídeo**. No plano B, diga essa frase olhando o raio-X de baixo, que mostra os pinos e o fio. Os vídeos da castração e da nodulectomia têm as cenas que a fala usa.
+
+- [ ] Imprimir `se-o-link-nao-abrir.pdf` com as outras folhas (1 cópia, para ficar ao lado do computador; em cinza fica legível).
+- [ ] Na véspera, abrir os três vídeos uma vez e pular para os minutos da folha (0:19, 0:24 e 0:25), para ver se o player do computador da sala aceita o pulo.
