@@ -1492,6 +1492,6 @@ Sem commit novo no branch principal desde as 16h41 (o último é o merge do PR l
 - O aviso "aos 15 min" do checklist: quer trocar por um dos marcos ◆, ou espera o tempo da defesa com a Fran?
 - Continuam abertas: o link do slide 13 (chatgpt.site) com o botão da etapa 3, regravar o vídeo da Katita, os três gatinhos e o filhote com parvo, a origem do modelo 3D do cão, a autorização das fotos, 02/11 ou 20/11 (as 216 h), a terceira sessão da cadela de 17 anos, a fonte dos slides 6 a 8, a legenda do 27, "Dra." e a banca, o tempo da defesa, as frases dos termos, juntar os PRs #127 e #129.
 
-**PR:** (preenchido depois do merge)
+**PR:** lipedubas-tech/MK#163 (só `estagio/defesa/`, juntado).
 
-**Próxima sugestão (22h41):** se a Cláudia ou a Fran responderem, registrar as confirmações e atualizar as folhas. Se não, uma folha de meia página para anotar o ensaio de sábado foi a outra ideia, mas o roteiro já tem o bloco 4 "o que anotar e mandar"; melhor preparar a próxima execução para receber os tempos: uma tabela pronta em `ensaio/` que, com os 6 tempos ◆ do sábado, mostra onde a fala ficou lenta ou rápida em relação ao previsto e qual item da lista de corte aplicar.
+**Próxima sugestão (22h41):** se a Cláudia ou a Fran responderem, registrar as confirmações e atualizar as folhas. Se não, preparar a chegada dos tempos do ensaio (o bloco 4 do roteiro já diz o que anotar): uma tabela pronta em `ensaio/` que, com os 6 tempos ◆ do sábado, mostra onde a fala ficou lenta ou rápida em relação ao previsto e qual item da lista de corte aplicar.
