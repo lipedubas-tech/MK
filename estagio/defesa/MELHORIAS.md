@@ -23,6 +23,7 @@ uma entrada no fim deste arquivo (nunca apaga as anteriores).
 - **26/11 — A ordem até a montagem.** Primeiro termina a animação do coelho, depois o site da Mundo Animal, e o acompanhamento do filhote com parvovirose segue junto. **Só depois disso começa a montagem dos slides definitivos** (em PR em rascunho, com a aprovação do Felipe).
 - **26/11 — Os casos não fecham em 30/11.** O Felipe não quer congelar os casos: o que aparecer no estágio até o fim (07/12) pode entrar. Cada caso novo entra no material (linha do tempo, contagem, rascunho em `casos/`) e o roteiro mostra quanto tempo ele custa e o que sairia para caber.
 - **19/11 — Material dos PRs abertos conta.** O Felipe pediu que o material dos pull requests em rascunho (#1, #6, #8, #9, #10, #12) seja considerado nas pesquisas e decisões. Cada execução deve olhar também os PRs abertos do repositório, não só o branch principal. Juntar esses PRs depende da aprovação dele.
+- **03/12 — O Gatito entra nas "Dificuldades encontradas".** É o gato de rua branco do dia 02, que morreu em 03/12. O Felipe vai contar a história dele nesse bloco e monta a homenagem ele mesmo. Há um slide só com as fotos e o vídeo em `homenagem-gatito/`. As execuções agendadas **não escrevem o texto da homenagem**: no máximo, guardam o lugar dela no roteiro e no tempo.
 
 ## Fila de ideias (a próxima execução escolhe daqui ou propõe outra)
 
