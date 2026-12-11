@@ -18,6 +18,7 @@
 
 **1.2 Qual foi a sua carga horária?** ❓
 > **Falta no material.** O horário anotado é das 8h às 18h. Confirme quantas horas contam por dia e o total; a Yasmin pôs 8 horas diárias e 216 horas no total.
+> **Na v3 (slide 4):** a tela diz 9h às 18h, 40 h por semana e 216 h. Resposta da folha de emergência: "27 dias de 8 horas, de 28/10 a 07/12, sem os feriados de 2 e 20 de novembro." **[a confirmar no termo de estágio]** A conta só fecha se você não esteve na clínica em 02/11 e 20/11 (o diário não tem registro desses dias). Se a banca notar que o diário diz das 8h: "a carga oficial é a do termo". *(Nota de 10/12, 22h41: alinhada com a v3 e a folha de emergência; veja `ensaio/conferencia-respostas-ensaio.md`, parte 7.)*
 
 **1.3 Por que uma clínica de pequenos animais num curso de Agropecuária?** ⚠️
 > Sugestão a partir do material: "Na região, a demanda é de pet. O próprio fundador queria trabalhar com grande porte e abriu para pequenos animais por causa disso. E muita coisa vale para os dois: biossegurança, vacinas e cadeia de frio, zoonoses como a esporotricose, e a relação com o tutor."
@@ -26,6 +27,7 @@
 **1.4 O que você fez de fato?** ⚠️
 > "Acompanhei a rotina e auxiliei sob supervisão: contenção, organização, preparo de material. Na castração do dia 11/11, segurei o útero com pinça enquanto a veterinária cortava e suturava."
 > **Ponto frágil, o mais importante:** incisão, ligadura, sutura, prescrição e eutanásia são atos **privativos do médico veterinário** (Lei 5.517/68). Diga sempre "acompanhei" e "auxiliei sob supervisão", nunca "fiz". **Confirme com a Fran** como enquadrar a castração.
+> **Acréscimo (v3, slide 10):** a folha de emergência junta uma segunda frase: "Em 04/12, a Cláudia me deixou aplicar medicações subcutâneas em animais anestesiados." Quais medicações: **[a confirmar]**; até lá, "as que ela prescreveu" (13.20). *(Nota de 10/12, 22h41: alinhada com a v3 e a folha de emergência; veja `ensaio/conferencia-respostas-ensaio.md`, parte 7.)*
 
 **1.5 Por que você escolheu esses casos e não outros?** ✅
 > "Escolhi os que mais me ensinaram e que contam uma história: da clínica para dentro do corpo do animal e do animal para as pessoas que cuidam dele." Esses são os eixos em camadas que você decidiu.
@@ -61,6 +63,8 @@
 ---
 
 ## 3. Bob: claudicação neurológica
+
+> **Na v3 (10/12), o Bob não tem slide.** As perguntas 3.1, 3.2, 11.5 e 11.6 só aparecem se você falar dele por conta própria. *(Nota de 10/12, 22h41: alinhada com a v3 e a folha de emergência; veja `ensaio/conferencia-respostas-ensaio.md`, parte 7.)*
 
 **3.1 Como se soube que era neurológico e não ortopédico?** ✅
 > No teste de encostar a pata na mesa, ele reagia com os olhos livres e não reagia com os olhos tapados. O raio-X mostrava uma fratura antiga já calcificada, que, segundo o Thiago, não explica a claudicação.
@@ -225,6 +229,7 @@ As respostas completas estão em [`../casos/esporotricose.md`](../casos/esporotr
 
 **11.12 Por que tanta animação?** ✅
 > "São cerca de 3 minutos em 26. Cada animação mostra uma coisa que a foto não mostra: como as placas entram no osso da Katita, ou por que a quimio é repetida a cada 21 dias. O resto é foto real."
+> **Na v3 (10/12), a resposta muda:** são 30 slides e cerca de 20 minutos de fala, e as animações entram por links em três slides: Katita (13, cerca de 48 s), castração (17, cerca de 36 s) e nodulectomia (18, cerca de 27 s). A da quimioterapia não tem link na v3. Resposta: "São cerca de dois minutos em vinte. Cada animação mostra uma coisa que a foto não mostra: como as placas entram no osso da Katita, como o pedículo do ovário é preso com três pinças e cortado na castração, e como o nódulo sai junto com a pele." *(Nota de 10/12, 22h41: alinhada com a v3 e a folha de emergência; veja `ensaio/conferencia-respostas-ensaio.md`, parte 7.)*
 
 ---
 
@@ -234,6 +239,7 @@ As respostas completas estão em [`../casos/esporotricose.md`](../casos/esporotr
 |---|---|---|
 | Alta | Como chamar a sua participação nas cirurgias (atos privativos) | Fran |
 | Alta | Carga horária e setor do estágio | Clínica ou Fran |
+| *(10/12)* | *Carga: a v3 diz 216 h (27 dias × 8 h); falta conferir no termo e se você esteve na clínica em 02/11 e 20/11 (1.2)* | *Você e o termo* |
 | Alta | Dose da quimio: não dizer número sem confirmar | Oncologista |
 | Média | Lado operado, anestesia e pinos da Katita | Thiago |
 | Média | Diagnóstico e tratamento da esporotricose | Cláudia |
@@ -259,6 +265,7 @@ A lista completa de perguntas para cada pessoa é o próximo item da fila (9h41)
 
 **12.1 De onde vem a cena de Odisseu e Argos?**
 > Do canto XVII da *Odisseia*, de Homero. Odisseu volta para casa disfarçado depois de 20 anos; o primeiro a reconhecê-lo é o velho cão Argos, que abana a cauda e morre logo depois (o filho, Telêmaco, já sabia, porque Odisseu se revelou a ele no canto XVI; a ama Euricleia o reconhece depois, pela cicatriz, no canto XIX; ajuste de 10/12, 13h41). A imagem é de John Flaxman (1755–1826), ilustração para a *Odisseia*, em domínio público (detalhes em `odisseu-argos/LEIAME.md`). **Pesquisar:** em que época se situa e quando a *Odisseia* foi composta, para responder com segurança se ela perguntar.
+> **Na v3, a imagem mudou:** o slide 27 usa a **pintura de Briton Rivière**, pintor inglês do século XIX conhecido por pintar animais, e não a gravura de Flaxman. Se perguntarem quem pintou: "Briton Rivière". O ano (1873 ou 1885) está **[a confirmar]**; se perguntarem, "fim do século XIX". O poema é atribuído a Homero, de por volta do século VIII a.C. (`ensaio/perguntas-da-professora-talita.md`). *(Nota de 10/12, 22h41: alinhada com a v3 e a folha de emergência; veja `ensaio/conferencia-respostas-ensaio.md`, parte 7.)*
 
 **12.2 Por que São Francisco?**
 > Ele aparece numa prateleira da clínica, ao lado de um crucifixo (fotos de 24/11). E liga com a reflexão do dia 1: o trabalho do veterinário é quase mais com pessoas do que com animais, mais perto de São Francisco do que de um "tratador". **Pesquisar:** por que ele é o padroeiro dos animais (datas e a história principal).
@@ -394,3 +401,18 @@ Estas perguntas já estão, em parte, no bloco "Acrescentadas em 07/12" de `perg
 - **"Por que um slide para um caso que não deu certo?"** É uma pergunta sobre a sua escolha; a resposta é sua. O que o material já tem: a sua reflexão de 30/11 (13.9) e a ligação com o par 17/11 → 19/11 em `casos/gata-cesariana.md`.
 
 **Tempo:** com o jeito A, o slide 25 fica no marco de cerca de 18 min 20 s da conta de `ensaio/notas-apresentador-v3.md`; com B ou C, a defesa termina cerca de 30 s antes.
+
+> **Tempo recontado (10/12, 19h41 e 22h41):** o texto do jeito A tem hoje **65 palavras, cerca de 52 s**, e o slide 25 fecha no marco ◆ **18:37** da folha do cronômetro (`ensaio/ensaio-canva-v3.md`). O jeito B economiza cerca de **37 s**; o C, cerca de 47 s. Vale a folha do cronômetro, não os números acima. *(Nota de 10/12, 22h41: alinhada com a v3 e a folha de emergência; veja `ensaio/conferencia-respostas-ensaio.md`, parte 7.)*
+
+## 14. O que a tela da v3 puxa e o simulado ainda não tinha (10/12/2026, 22h41)
+
+> **Execução de 10/12/2026, às 22h41.** O simulado foi conferido com a fala corrigida (slides 1 a 30 de `ensaio/ensaio-canva-v3.md`) e com a folha de emergência. As respostas antigas que ficaram desatualizadas receberam uma nota logo abaixo (1.2, 1.4, bloco 3, 11.12, 12.1 e o tempo do slide 25), sem apagar o texto anterior. Faltavam duas perguntas que a banca pode fazer só de olhar a tela; estão aqui, com a mesma resposta da folha. Detalhes em `ensaio/conferencia-respostas-ensaio.md`, parte 7.
+
+**14.1 (slide 24) Quantas sessões de fluidoterapia você acompanhou? Quando?** ⚠️
+> "Acompanhei as de 29 de outubro e de 25 de novembro." A tela e a sua fala dizem "três sessões, até o fim de novembro", mas o diário registra duas. **[a confirmar com a Cláudia a data da terceira]** Se não vier a confirmação, a saída segura é "duas sessões" na tela (folha das correções na tela) e na fala.
+> **Se perguntarem por que fluidoterapia:** o diário de 25/11 registra só a frase "os rins não funcionam mais". O diagnóstico, o volume e os exames estão **[a confirmar com a Cláudia]**: "a conduta foi da Cláudia".
+> **Se perguntarem com que frequência:** o diário registra soro 3 vezes por semana em 29/10 e uma sessão por semana em 25/11, já pela veia (confirmado por você em 25/11). Diga isso, sem explicar o motivo da troca além do que está lá.
+
+**14.2 (slides 3 e 26) O slide 3 diz "Site: não possui". O site que você mostrou está no ar? A clínica pediu?** ⚠️
+> "Não está publicado. É uma proposta que eu montei a partir do Instagram público da clínica, construída com o Claude. O que ainda depende da clínica (responsável técnico e CRMV, preços, entrega, equipe) está marcado para confirmar. Por isso a ficha diz que a clínica não possui site." Se a clínica já viu ou pediu, **[a confirmar]**: diga só o que aconteceu.
+
