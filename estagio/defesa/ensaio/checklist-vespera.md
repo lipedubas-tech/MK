@@ -28,7 +28,7 @@ O link dos slides 17 e 18 abre `modelos-3d.html` pelo site htmlpreview. Essa pá
 | `castracao-3d.mp4` | 1 min 59 s | 6,5 MB | 1280 × 720, H.264 |
 | `nodulectomia-3d.mp4` | 1 min 58 s | 11 MB | 1280 × 720, H.264 |
 
-Os três abrem e têm a duração inteira. **São os vídeos completos**: na defesa, a fala usa só um trecho (Katita 48 s, castração 36 s, nodulectomia 27 s). No plano B, adiante o vídeo até o trecho ou fale por cima e pare quando terminar. Os vídeos estão no PR #127, que ainda não foi juntado: **copie-os para o pendrive a partir dele** (ou junte o PR).
+Os três abrem e têm a duração inteira. **São os vídeos completos**: na defesa, a fala usa só um trecho (Katita 51 s, da etapa 3 ao fim da 6, desde 11/12; castração 36 s, nodulectomia 27 s). O vídeo da Katita é da versão antiga, de 5 etapas: ver a atualização de 11/12, 7h41. No plano B, adiante o vídeo até o trecho ou fale por cima e pare quando terminar. Os vídeos estão no PR #127, que ainda não foi juntado: **copie-os para o pendrive a partir dele** (ou junte o PR).
 
 ## Checklist do dia 14/12 (véspera)
 
@@ -51,7 +51,7 @@ Os três abrem e têm a duração inteira. **São os vídeos completos**: na def
 
 **Privacidade (ver `privacidade/checklist-fotos.md`)**
 - [ ] Nenhum raio-X com o nome do tutor (o da Katita na v3 já está recortado).
-- [ ] A colagem do slide 29: todos os que aparecem toparam?
+- [ ] A colagem do slide **30** (era o 29 antes da cesariana; corrigido em 11/12): todos os que aparecem toparam?
 - [ ] Nenhuma tela de computador com dados de tutor nas fotos.
 
 **Ainda nas notas do apresentador do Canva** (anotado no PR #127): as do slide 13 citam o desenho; as do 21 falam da eutanásia; as do 24 dizem "até 25/11". Corrija antes, se for usar o modo apresentador.
@@ -205,3 +205,34 @@ Uma folha de uma página para deixar ao lado do computador: `se-o-link-nao-abrir
 - **Na véspera, teste só isso:** os 4 links da v3 na rede da sala, as 3 versões do computador com o wi-fi desligado e os 4 vídeos. A linha do tempo, o corpo do estágio, a quimio e o Odisseu em HTML não estão na v3.
 - **Katita:** a animação não para entre as etapas. Clique na etapa 3 e pause (espaço) no fim da 6, cerca de 51 s. **Castração e nodulectomia:** cada cena para; use a seta → para passar.
 - A v3 relida no Canva às 13h41 (slides 1, 6, 7, 8, 11, 24, 27 e 29): as 8 correções da folha `correcoes-na-tela-v3` continuam por fazer.
+
+## Atualização de 11/12/2026, às 19h41: todas as folhas numa tabela só
+
+As folhas de papel foram aparecendo em atualizações separadas (09/12, 10/12 e 11/12). Esta tabela junta tudo e substitui as listas de impressão de cima. Foi conferida com o `roteiro-ensaio-12-12`: os dois agora dizem o mesmo.
+
+| Folha (`ensaio/`) | Imprimir | Cópias | Sábado e domingo (ensaios) | Terça, 15/12 |
+|---|---|---|---|---|
+| `folha-cronometro-v3.pdf` | **hoje, 11/12** (versão de 11/12, 16h41: marcos 9:01, 14:34…) | 2 | uma, para anotar os dois ensaios | a outra, limpa, na mesa (refazer antes se a ordem dos slides mudar) |
+| `folha-termos-v3.pdf` | hoje | 2 | uma sua, uma da pessoa de fora | não vai |
+| `roteiro-ensaio-12-12.pdf` | hoje (**versão de 11/12, 19h41**) | 1 | é o roteiro dos dois dias | não vai |
+| `respostas-de-emergencia.pdf` (frente) | hoje, rascunho; **segunda, 14/12**, a final | 1 + 1 | o rascunho fica com a pessoa de fora (bloco 3) | a final, no bolso |
+| `respostas-de-emergencia-verso.pdf` | hoje, solta; segunda, no verso da final | 1 + 1 | responda à mão as 5 perguntas pessoais **antes** do sábado | no verso da final; copie à mão o que escreveu |
+| `se-o-link-nao-abrir.pdf` | hoje (versão de 11/12, 16h41, com a ordem das abas no rodapé) | 1 | ao lado do computador, se um link travar | ao lado do computador |
+| `correcoes-na-tela-v3.pdf` | opcional | 1 | ao lado do Canva, enquanto corrige | não vai |
+
+**Hoje são 8 páginas** (9 com a das correções); **na segunda, 1 folha frente e verso** (mais o cronômetro limpo, se for refeito).
+
+**O que o roteiro não dizia e agora diz** (o PDF foi refeito e continua em uma página, conferida em cinza):
+- no bloco 2, que na Katita se clica na **etapa 3** e se pausa no fim da 6, e que um link parado por 15 s manda para a folha *Se o link não abrir*;
+- na caixa da folha de emergência, que o **verso** é para responder à mão antes;
+- no domingo, a **ordem das abas** do dia 15 (antes dizia "os três links"; são cinco abas com o Site) e o teste da tela cheia ao voltar ao Canva.
+
+**Três números velhos corrigidos em outros lugares:**
+- `ensaio-canva-v3.md`, slide 13: a indicação de cena ainda dizia "etapas 2, 3, 5 e 6, cerca de 48 s" (a tabela já estava certa); agora diz etapa 3 até o fim da 6, cerca de 51 s. Em "O que a conta mostra", os 3 links passam de 2 min 35 s para **2 min 39 s** e a Katita de 2 min 30 s para **2 min 34 s**.
+- Neste checklist, no item dos vídeos: "Katita 48 s" → 51 s; e, em "Privacidade", a colagem como slide **30** na própria linha.
+
+**Um ponto que fica para você:** em "No computador da sala", o item do cronômetro fala em "alguém avisando aos 15 min". Com a fala em cerca de 20 min 30 s, os 15 min caem perto do fim do slide 19 (marco 14:34). Se quiser um aviso que sirva de corte, os marcos da folha do cronômetro são mais úteis; o minuto do aviso depende do tempo da defesa, que a Fran ainda não confirmou.
+
+**Para levar:**
+- **Sábado:** roteiro, cronômetro, as 2 folhas dos termos, o rascunho da emergência, o verso já respondido, *Se o link não abrir*, caneta e celular para o cronômetro.
+- **Terça, 15/12:** cronômetro limpo, emergência (frente e verso) no bolso, *Se o link não abrir* ao lado do computador, o pendrive (PDF e PPTX da v3, as pastas e os 4 vídeos, ver "Material" acima), água.
