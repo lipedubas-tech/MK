@@ -1471,7 +1471,7 @@ Sem commit novo no branch principal desde as 13h41 (o último é o merge do PR l
 - Quer que o vídeo da Katita do plano B seja regravado da versão atual (com o olécrano e os pinos)? Seria no PR #127, em rascunho.
 - Continuam abertas: os três gatinhos e o filhote com parvo, a origem do modelo 3D do cão, a autorização das fotos, 02/11 ou 20/11 (as 216 h), a terceira sessão da cadela de 17 anos, a fonte dos slides 6 a 8, a legenda do 27, "Dra." e a banca, o tempo da defesa, quem faz a banca no sábado, as frases dos termos, juntar os PRs #127 e #129.
 
-**PR:** (preencher)
+**PR:** lipedubas-tech/MK#162 (só `estagio/defesa/`, juntado).
 
 **Próxima sugestão (19h41):** se a Cláudia ou a Fran responderem, registrar as confirmações e atualizar as folhas. Se não, uma folha de meia página para anotar o ensaio de sábado (o que travou, as perguntas da banca de mentira, os slides que passaram do tempo), ou conferir se o `roteiro-ensaio-12-12` e o `checklist-vespera` dizem o mesmo sobre o que levar e o que imprimir.
 
