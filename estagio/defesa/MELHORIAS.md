@@ -87,6 +87,7 @@ uma entrada no fim deste arquivo (nunca apaga as anteriores).
   - *10/12 19h41: as quatro folhas de papel conferidas com a fala corrigida: a conta do tempo, recontada palavra por palavra, subiu 19 s (20:27; marcos ◆ novos no cronômetro e no roteiro do ensaio); a folha de emergência ganhou as respostas dos slides 4 (216 h) e 24 (as sessões) e continua em uma página. Em `ensaio/conferencia-respostas-ensaio.md`, parte 6. Falta: os tempos reais dos ensaios.*
   - *10/12 22h41: o simulado conferido com a fala e com a tela da v3 (`simulado-banca/simulado.md`): seis respostas velhas ganharam nota (216 h, medicações de 04/12, o Bob sem slide, animações em 13, 17 e 18, a pintura de Rivière, o tempo do slide 25) e duas perguntas novas (sessões do 24 e o site). Em `ensaio/conferencia-respostas-ensaio.md`, parte 7. Falta: os tempos reais dos ensaios.*
   - *11/12 7h41: a folha de uma página "se o link 3D não abrir" (`ensaio/se-o-link-nao-abrir.html` e `.pdf`): para os slides 13, 17 e 18, a regra dos 15 s, a versão do computador, o vídeo do plano B com o minuto de cada cena (medido segundo a segundo) e uma frase para falar só com as fotos do slide. Achado: o vídeo da Katita é de uma versão antiga, com 5 etapas, e termina nas placas, sem o olécrano voltando com pinos e fio. Falta: os tempos reais dos ensaios.*
+  - *11/12 10h41: a folha de emergência comparada com o simulado: o verso de uma página (`ensaio/respostas-de-emergencia-verso.html` e `.pdf`) com as 9 perguntas que a tela puxa e a frente não tinha (slides 9, 11, 18, 19, 21, 22, 23, o modelo do cão e a autorização das fotos) e 5 perguntas pessoais com linhas para responder à mão antes do ensaio. Falta: os tempos reais dos ensaios.*
 - [ ] **Montar os slides definitivos (depois do coelho, do site e do filhote, decisão de 26/11).** Um bloco por execução, em PR em rascunho, seguindo o roteiro e o protótipo. Não começar antes de o Felipe liberar.
 
 ## Registro das execuções
@@ -1408,3 +1409,25 @@ Sem commit novo no branch principal desde as 22h41 (o último é o merge do PR l
 **PR:** lipedubas-tech/MK#159 (só `estagio/defesa/`, juntado).
 
 **Próxima sugestão (10h41):** se a Cláudia ou a Fran responderem, registrar as confirmações e atualizar as folhas. Se não, preparar a folha de anotação do ensaio de sábado (12/12) com os tempos por bloco já impressos, ou conferir a folha de emergência contra o simulado novo (seção 14) para ver se alguma resposta ficou só num dos dois.
+
+### 11/12/2026 — 10h41
+
+Sem commit novo no branch principal desde as 7h41 (o último é o merge do PR lipedubas-tech/MK#159). Os PRs abertos são os mesmos (#1, #125, #127, #129). As respostas da Cláudia e da Fran ainda não chegaram, então esta execução fez a segunda sugestão anterior. A primeira (uma folha de anotação do ensaio) já está coberta pela folha do cronômetro, que tem colunas para 12 e 13/12, e pelo roteiro do ensaio.
+
+**Feito:**
+- **A folha de emergência comparada com o simulado.** Toda linha da frente já tinha pergunta no simulado; o contrário, não. Nove perguntas que a tela da v3 pode puxar não tinham linha na frente: a geladeira (9), por que esses casos (11), a cadela da axila no retorno (18), o arranhão por gato com esporotricose (19), os três gatinhos (21), a evolução da parvo (22), o coelho (23), a origem do modelo 3D do cão e a autorização das fotos.
+- **`ensaio/respostas-de-emergencia-verso.html` e `.pdf`** (uma página A4, conferida em tons de cinza), para imprimir no verso da folha de emergência: as nove respostas seguras, tiradas do simulado e do diário, com o que não está registrado marcado **[a confirmar]**; e, embaixo, as cinco perguntas pessoais (a maior dificuldade, a eutanásia, o que você leva, o campus, seguir veterinária), com o material do diário ao lado e linhas em branco para você responder à mão. A folha não responde por você.
+- **`simulado-banca/simulado.md`:** seção 15 nova, com as duas perguntas que não existiam (os gatinhos e o filhote com parvo).
+- **`ensaio/conferencia-respostas-ensaio.md`**, parte 8 (a tabela da comparação), e o **`ensaio/checklist-vespera.md`**: imprimir a folha de emergência frente e verso em 14/12; o verso pode sair já hoje, para escrever antes de sábado.
+- A frente da folha de emergência não mudou. Nada foi alterado no Canva, nos slides, no site, nos vídeos, no código ou nas informações puras.
+
+**Perguntas para o Felipe:**
+- Os três gatinhos de 19/11 e o filhote com parvo: você sabe como terminaram? São as duas perguntas da tela que o diário não responde.
+- De onde veio o modelo 3D do cão da nodulectomia? Sem a origem, o simulado recomenda não mostrar o cão sem crédito.
+- A Cláudia autorizou o uso das fotos dos pacientes na defesa?
+- Quer que o vídeo da Katita do plano B seja regravado da versão atual (com o olécrano e os pinos)? Seria no PR #127, em rascunho.
+- Continuam abertas: 02/11 ou 20/11 (as 216 h), a terceira sessão da cadela de 17 anos, a fonte dos slides 6 a 8, a legenda do 27, "Dra." e a banca, o tempo da defesa, quem faz a banca no sábado, as frases dos termos, juntar os PRs #127 e #129.
+
+**PR:** (preenchido depois do merge)
+
+**Próxima sugestão (13h41):** se a Cláudia ou a Fran responderem, registrar as confirmações e atualizar as folhas. Se não, conferir a folha `correcoes-na-tela-v3` com a v3 no Canva (somente leitura) para ver se alguma correção já foi feita, e repassar o `teste-offline.md` do plano B com as peças que a v3 realmente usa (só os três links 3D e os vídeos do PR #127), para a véspera testar só o que importa.

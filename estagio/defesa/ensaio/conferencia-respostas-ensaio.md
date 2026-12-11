@@ -243,3 +243,26 @@ fotos (11.3), Gatito e cesariana (13.x). Batem com a fala e com a folha.
 
 **Fora do simulado, ainda com o texto antigo:** `roteiro/fala-completa.md` (de 20/11, anterior à v3). Não foi
 mudado, porque a versão de trabalho é `ensaio-canva-v3.md`.
+
+## Parte 8 — a folha de emergência contra o simulado (11/12/2026, 10h41)
+
+A frente da folha de emergência foi comparada com as 14 seções do `simulado-banca/simulado.md`. O caminho
+contrário (resposta da frente sem pergunta no simulado) já tinha sido fechado nas partes 3 e 7: toda linha da
+frente tem pergunta no simulado. O que faltava era o outro lado: perguntas do simulado sem linha na frente.
+
+| Do simulado | Por que não estava na frente | Onde ficou |
+|---|---|---|
+| 8.1 geladeira a 6 °C (slide 9) | a frente não tinha linha do slide 9 | verso |
+| 1.5 por que esses casos (slide 11) e 11.7 os exames | idem, slide 11 | verso |
+| 13.16 a cadela da axila | a frente do 18 só fala da peça | verso |
+| 11.11 arranhão por gato com esporotricose | ❓ no simulado; resposta segura: a prevenção, sem inventar protocolo | verso |
+| 13.15 o coelho sobreviveu? (slide 23) | a frente só tinha o "nunca diga" da miíase | verso |
+| os gatinhos de 19/11 (slide 21) e a evolução da parvo (22) | não havia pergunta; a tela puxa as duas | verso (e no simulado, abaixo) |
+| 11.2 origem do modelo do cão | ❓ no simulado | verso |
+| 11.4 autorização das fotos | ❓ no simulado | verso |
+| 9.2, 10.1, 10.2, 10.3, 10.4 (pessoais) | "resposta sua" | verso, com linhas para escrever à mão e o material do diário ao lado |
+| bloco 3 (Bob) | sem slide na v3 | fica de fora |
+
+**Arquivo novo:** `ensaio/respostas-de-emergencia-verso.html` e `.pdf` (uma página A4, conferida em tons de
+cinza), para imprimir no verso da folha de emergência. A frente não mudou. Nada clínico novo: as respostas são
+do simulado e do diário, e o que não está registrado ficou **[a confirmar]** ou cai na frase 3 da frente.
