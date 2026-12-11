@@ -416,3 +416,13 @@ Estas perguntas já estão, em parte, no bloco "Acrescentadas em 07/12" de `perg
 **14.2 (slides 3 e 26) O slide 3 diz "Site: não possui". O site que você mostrou está no ar? A clínica pediu?** ⚠️
 > "Não está publicado. É uma proposta que eu montei a partir do Instagram público da clínica, construída com o Claude. O que ainda depende da clínica (responsável técnico e CRMV, preços, entrega, equipe) está marcado para confirmar. Por isso a ficha diz que a clínica não possui site." Se a clínica já viu ou pediu, **[a confirmar]**: diga só o que aconteceu.
 
+
+## 15. Duas perguntas que a tela puxa e não tinham resposta (11/12/2026, 10h41)
+
+**15.1 (slide 21) Os três gatinhos sobreviveram?** ❓
+> O diário registra 19/11: internados, o creme com a ferida, o olho e a costela, "a veterinária está conduzindo o caso". A evolução não está registrada. Resposta segura: "Em 19/11 ficaram internados, e a veterinária conduziu o caso. Depois disso, não tenho registro seguro." **[evolução: a confirmar com a Cláudia]**
+
+**15.2 (slide 22) E o filhote com parvovirose?** ⚠️
+> Em 26/11 ainda estava no internamento, com acesso e soro (`casos/filhote-parvovirose.md`). Alta ou óbito: **[a confirmar com a Cláudia]**. A foto não é laudo: não diga que melhorou.
+
+*(As duas estão no verso da folha de emergência, `ensaio/respostas-de-emergencia-verso.pdf`.)*

@@ -122,7 +122,7 @@ Desde 07/12 a pasta `ensaio/` ganhou três folhas para imprimir. As três foram 
 - [ ] Sexta, 11/12: imprimir 2 folhas do cronômetro e 2 folhas dos termos (e, se quiser, 1 rascunho da de emergência para o ensaio).
 - [ ] Sexta, 11/12: imprimir também 1 cópia do `roteiro-ensaio-12-12.pdf` (09/12, 16h41: a ordem do ensaio de sábado em uma página, com as seis perguntas da banca de mentira).
 - [ ] Domingo, 13/12, depois do segundo ensaio: a ordem dos slides mudou? Se mudou, pedir a folha do cronômetro refeita.
-- [ ] Segunda, 14/12: imprimir a folha de emergência final (e a cópia limpa do cronômetro, se foi refeita).
+- [ ] Segunda, 14/12: imprimir a folha de emergência final, **frente e verso** (`respostas-de-emergencia-verso.pdf`, 11/12, 10h41: as perguntas do simulado sem linha na frente e cinco perguntas pessoais para responder à mão; se quiser, imprima o verso já hoje para escrever antes do ensaio de sábado) (e a cópia limpa do cronômetro, se foi refeita).
 - [ ] Terça, 15/12: cronômetro limpo na mesa, emergência no bolso.
 
 ## Atualização de 09/12/2026, às 13h41: o que ainda falta mudar no Canva
