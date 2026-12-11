@@ -36,30 +36,30 @@
 | 10 | Atividades realizadas | 71 | — | 0:48 | **5:16** ◆ | |
 | 11 | Seleção de casos | 45 | — | 0:32 | 5:48 | |
 | 12 | O primeiro dia (28/10) | 57 | — | 0:39 | 6:27 | |
-| 13 | Katita (+ link 3D) | 138 | 48 s de animação + 15 s para abrir e voltar | 2:31 | **8:58** ◆ | |
-| 14 | Criocirurgia | 62 | — | 0:42 | 9:40 | |
-| 15 | Quimioterapia | 38 | — | 0:28 | 10:08 | |
-| 16 | Quimioterapia: a aplicação | 52 | — | 0:36 | 10:44 | |
-| 17 | Castração (+ link 3D) | 73 | 36 s de animação + 15 s | 1:40 | 12:24 | |
-| 18 | Nodulectomia (+ link 3D) | 31 | 27 s de animação + 15 s | 1:06 | 13:30 | |
-| 19 | Esporotricose | 93 | — | 1:01 | **14:31** ◆ | |
-| 20 | Fecaloma | 54 | — | 0:37 | 15:08 | |
-| 21 | Filhotes | 44 | — | 0:31 | 15:39 | |
-| 22 | Filhote com parvovirose | 55 | — | 0:38 | 16:17 | |
-| 23 | Coelho com miíase | 80 | — | 0:53 | 17:10 | |
-| 24 | Cadela de 17 anos | 50 | — | 0:35 | **17:45** ◆ | |
-| 25 | Cesariana de emergência (slide novo) | 65 (jeito A, contar) | — | 0:52 | **18:37** ◆ | |
-| 26 | Dificuldades (três itens) | — * | — | 0:44 | 19:21 | |
-| 27 | Considerações finais | 50 | — | 0:35 | 19:56 | |
-| 28 | Dúvidas e perguntas? | — * | — | 0:08 | 20:04 | |
-| 29 | Agradecimentos | — * | — | 0:13 | 20:17 | |
-| 30 | Colagem | — | 10 s na colagem | 0:10 | **20:27** ◆ | |
+| 13 | Katita (+ link 3D) | 138 | 51 s de animação (etapa 3 até o fim da 6) + 15 s para abrir e voltar | 2:34 | **9:01** ◆ | |
+| 14 | Criocirurgia | 62 | — | 0:42 | 9:43 | |
+| 15 | Quimioterapia | 38 | — | 0:28 | 10:11 | |
+| 16 | Quimioterapia: a aplicação | 52 | — | 0:36 | 10:47 | |
+| 17 | Castração (+ link 3D) | 73 | 36 s de animação + 15 s | 1:40 | 12:27 | |
+| 18 | Nodulectomia (+ link 3D) | 31 | 27 s de animação + 15 s | 1:06 | 13:33 | |
+| 19 | Esporotricose | 93 | — | 1:01 | **14:34** ◆ | |
+| 20 | Fecaloma | 54 | — | 0:37 | 15:11 | |
+| 21 | Filhotes | 44 | — | 0:31 | 15:42 | |
+| 22 | Filhote com parvovirose | 55 | — | 0:38 | 16:20 | |
+| 23 | Coelho com miíase | 80 | — | 0:53 | 17:13 | |
+| 24 | Cadela de 17 anos | 50 | — | 0:35 | **17:48** ◆ | |
+| 25 | Cesariana de emergência (slide novo) | 65 (jeito A, contar) | — | 0:52 | **18:40** ◆ | |
+| 26 | Dificuldades (três itens) | — * | — | 0:44 | 19:24 | |
+| 27 | Considerações finais | 50 | — | 0:35 | 19:59 | |
+| 28 | Dúvidas e perguntas? | — * | — | 0:08 | 20:07 | |
+| 29 | Agradecimentos | — * | — | 0:13 | 20:20 | |
+| 30 | Colagem | — | 10 s na colagem | 0:10 | **20:30** ◆ | |
 
 **◆ = marco**: olhe o cronômetro nesse slide e anote.
 
 \* Slides 26, 28 e 29: a fala é sua e ainda não está escrita aqui, então o tempo previsto é o da `folha-cronometro-v3.pdf` (a estimativa de `notas-apresentador-v3.md`, seção 3), não uma contagem de palavras.
 
-**Total previsto: cerca de 20 min 27 s**, sem contar as perguntas da banca (a mesma conta da `folha-cronometro-v3.pdf`). No slide 25, o jeito B (uma frase) custa 0:15 e o jeito C (passar em silêncio) 0:05, o que tira cerca de 35 s a 45 s. Com o Gatito nas dificuldades (decisão de 03/12, PR lipedubas-tech/MK#129, ainda não juntado), some cerca de 45 s: **cerca de 21 min 12 s**. Com o trecho "30 dias depois" da Katita, mais 30 s.
+**Total previsto: cerca de 20 min 30 s** (11/12, 16h41: +3 s no slide 13, Katita da etapa 3 até o fim da 6), sem contar as perguntas da banca (a mesma conta da `folha-cronometro-v3.pdf`). No slide 25, o jeito B (uma frase) custa 0:15 e o jeito C (passar em silêncio) 0:05, o que tira cerca de 35 s a 45 s. Com o Gatito nas dificuldades (decisão de 03/12, PR lipedubas-tech/MK#129, ainda não juntado), some cerca de 45 s: **cerca de 21 min 15 s**. Com o trecho "30 dias depois" da Katita, mais 30 s.
 
 *(10/12, 19h41: a tabela foi recontada com a fala conferida hoje (partes 3 a 5 de `conferencia-respostas-ensaio.md`). Oito slides mudaram de palavras: 2 (69 → 66), 7 (29 → 39), 9 (54 → 55), 10 (66 → 71), 11 (42 → 45), 22 (52 → 55), 23 (74 → 80) e 25 (62 → 65). Somam 28 palavras, cerca de **19 s**, e não 3 s a 5 s, como as conferências estimaram: o total passou de 20 min 08 s para **20 min 27 s**. Mesma conta de antes: palavras × 0,6 s + 5 s por troca de slide.)*
 

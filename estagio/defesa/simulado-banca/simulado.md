@@ -402,7 +402,7 @@ Estas perguntas já estão, em parte, no bloco "Acrescentadas em 07/12" de `perg
 
 **Tempo:** com o jeito A, o slide 25 fica no marco de cerca de 18 min 20 s da conta de `ensaio/notas-apresentador-v3.md`; com B ou C, a defesa termina cerca de 30 s antes.
 
-> **Tempo recontado (10/12, 19h41 e 22h41):** o texto do jeito A tem hoje **65 palavras, cerca de 52 s**, e o slide 25 fecha no marco ◆ **18:37** da folha do cronômetro (`ensaio/ensaio-canva-v3.md`). O jeito B economiza cerca de **37 s**; o C, cerca de 47 s. Vale a folha do cronômetro, não os números acima. *(Nota de 10/12, 22h41: alinhada com a v3 e a folha de emergência; veja `ensaio/conferencia-respostas-ensaio.md`, parte 7.)*
+> **Tempo recontado (10/12, 19h41 e 22h41):** o texto do jeito A tem hoje **65 palavras, cerca de 52 s**, e o slide 25 fecha no marco ◆ **18:40** (era 18:37 até 11/12, 16h41: +3 s na Katita) da folha do cronômetro (`ensaio/ensaio-canva-v3.md`). O jeito B economiza cerca de **37 s**; o C, cerca de 47 s. Vale a folha do cronômetro, não os números acima. *(Nota de 10/12, 22h41: alinhada com a v3 e a folha de emergência; veja `ensaio/conferencia-respostas-ensaio.md`, parte 7.)*
 
 ## 14. O que a tela da v3 puxa e o simulado ainda não tinha (10/12/2026, 22h41)
 
