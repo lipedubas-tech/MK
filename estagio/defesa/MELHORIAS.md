@@ -90,6 +90,7 @@ uma entrada no fim deste arquivo (nunca apaga as anteriores).
   - *11/12 10h41: a folha de emergência comparada com o simulado: o verso de uma página (`ensaio/respostas-de-emergencia-verso.html` e `.pdf`) com as 9 perguntas que a tela puxa e a frente não tinha (slides 9, 11, 18, 19, 21, 22, 23, o modelo do cão e a autorização das fotos) e 5 perguntas pessoais com linhas para responder à mão antes do ensaio. Falta: os tempos reais dos ensaios.*
   - *11/12 13h41: o plano B retestado só com o que a v3 usa (`plano-b/teste-offline.md`): as 3 versões do computador abrem sem internet e os 4 vídeos estão inteiros. Achado: a Katita toca sem parar e a fala narra o parafuso (etapa 4), que o plano "2, 3, 5 e 6" pulava; proposta: etapa 3 até o fim da 6, cerca de 51 s (folha `se-o-link-nao-abrir` e fala do 13). A v3 relida no Canva: as 8 correções na tela continuam por fazer. Falta: os tempos reais dos ensaios.*
   - *11/12 16h41: as folhas de papel com o slide 13 em 51 s (2:34; os marcos ◆ passam a 9:01, 14:34, 17:48, 18:40 e 20:30) no cronômetro, no roteiro do ensaio e na fala; a nota proposta para o Canva no slide 13 corrigida ("etapas 3 a 6"); e a ordem das abas do dia 15 numa linha (checklist e folha `se-o-link-nao-abrir`). Falta: os tempos reais dos ensaios.*
+  - *11/12 19h41: o `roteiro-ensaio-12-12` e o `checklist-vespera` conferidos entre si: uma tabela só com as 7 folhas (o que imprimir hoje, quantas cópias, quando usar) e o que levar no sábado e no dia 15; o roteiro refeito em uma página (Katita da etapa 3, verso da emergência, ordem das abas no domingo); três números velhos corrigidos (fala do 13, 48 → 51 s; links 3D, 2:35 → 2:39; slide 30 da colagem). Falta: os tempos reais dos ensaios.*
 - [ ] **Montar os slides definitivos (depois do coelho, do site e do filhote, decisão de 26/11).** Um bloco por execução, em PR em rascunho, seguindo o roteiro e o protótipo. Não começar antes de o Felipe liberar.
 
 ## Registro das execuções
@@ -1475,3 +1476,22 @@ Sem commit novo no branch principal desde as 13h41 (o último é o merge do PR l
 
 **Próxima sugestão (19h41):** se a Cláudia ou a Fran responderem, registrar as confirmações e atualizar as folhas. Se não, uma folha de meia página para anotar o ensaio de sábado (o que travou, as perguntas da banca de mentira, os slides que passaram do tempo), ou conferir se o `roteiro-ensaio-12-12` e o `checklist-vespera` dizem o mesmo sobre o que levar e o que imprimir.
 
+
+### 11/12/2026 — 19h41
+
+Sem commit novo no branch principal desde as 16h41 (o último é o merge do PR lipedubas-tech/MK#162). Os PRs abertos são os mesmos (#1, #125, #127, #129). Nenhum e-mail novo seu, e as respostas da Cláudia e da Fran ainda não chegaram, então esta execução fez a sugestão anterior: conferir se o roteiro do ensaio e o checklist da véspera dizem o mesmo sobre o que imprimir e levar.
+
+**Feito:**
+- **`ensaio/checklist-vespera.md`, atualização de 11/12, 19h41:** uma tabela só com as 7 folhas de papel (imprimir hoje ou na segunda, cópias, uso nos ensaios e no dia 15), que substitui as listas espalhadas; hoje são 8 páginas. Embaixo, o que levar no sábado e na terça.
+- **`ensaio/roteiro-ensaio-12-12.html` e `.pdf`** (continua em uma página, conferida em cinza): o bloco 2 diz para clicar na etapa 3 da Katita e pausar no fim da 6, e manda para a folha *Se o link não abrir* se um link parar 15 s; a caixa da folha de emergência lembra o verso; o domingo dá a ordem das cinco abas do dia 15 (antes, "os três links") e o teste da tela cheia.
+- **Três números velhos corrigidos:** em `ensaio/ensaio-canva-v3.md`, a indicação de cena do slide 13 ainda dizia "etapas 2, 3, 5 e 6, cerca de 48 s" (a tabela estava certa), e "O que a conta mostra" passou a 2 min 39 s para os 3 links e 2 min 34 s para a Katita; no checklist, "Katita 48 s" → 51 s no item dos vídeos, e a colagem como slide 30 na linha da privacidade.
+- Nada foi alterado no Canva, nos slides, nas animações, nos vídeos, no código ou nas informações puras. A folha do cronômetro, a dos termos, a de emergência e a *Se o link não abrir* não mudaram: pode imprimir as do branch principal.
+
+**Perguntas para o Felipe:**
+- Se você já imprimiu o roteiro do ensaio antes desta noite, quer a versão nova (três linhas mudaram) ou anota à mão?
+- O aviso "aos 15 min" do checklist: quer trocar por um dos marcos ◆, ou espera o tempo da defesa com a Fran?
+- Continuam abertas: o link do slide 13 (chatgpt.site) com o botão da etapa 3, regravar o vídeo da Katita, os três gatinhos e o filhote com parvo, a origem do modelo 3D do cão, a autorização das fotos, 02/11 ou 20/11 (as 216 h), a terceira sessão da cadela de 17 anos, a fonte dos slides 6 a 8, a legenda do 27, "Dra." e a banca, o tempo da defesa, as frases dos termos, juntar os PRs #127 e #129.
+
+**PR:** lipedubas-tech/MK#163 (só `estagio/defesa/`, juntado).
+
+**Próxima sugestão (22h41):** se a Cláudia ou a Fran responderem, registrar as confirmações e atualizar as folhas. Se não, preparar a chegada dos tempos do ensaio (o bloco 4 do roteiro já diz o que anotar): uma tabela pronta em `ensaio/` que, com os 6 tempos ◆ do sábado, mostra onde a fala ficou lenta ou rápida em relação ao previsto e qual item da lista de corte aplicar.

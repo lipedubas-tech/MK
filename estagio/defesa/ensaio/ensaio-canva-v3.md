@@ -67,8 +67,8 @@
 
 ### O que a conta mostra
 
-- **Os 3 links 3D custam cerca de 2 min 35 s** (1 min 51 s de animação mais cerca de 45 s para abrir e voltar). É o trecho mais arriscado em tempo e o que mais depende da internet (ver o checklist da véspera).
-- **A Katita é o maior bloco** (cerca de 2 min 30 s), como o roteiro propunha para o caso principal.
+- **Os 3 links 3D custam cerca de 2 min 39 s** (1 min 54 s de animação, 51 + 36 + 27 s, mais cerca de 45 s para abrir e voltar; 11/12, 19h41: antes 2 min 35 s, com a Katita em 48 s). É o trecho mais arriscado em tempo e o que mais depende da internet (ver o checklist da véspera).
+- **A Katita é o maior bloco** (cerca de 2 min 34 s), como o roteiro propunha para o caso principal.
 - **A Parte 1 (slides 1 a 10) dá cerca de 5 min.** Os slides 3 e 4 são tabelas: a banca lê, e você só destaca o período e a carga horária.
 - **Folga:** se a defesa for de 25 a 30 min, sobram de 6 a 11 min, e o ensaio vai mostrar quanto disso o seu ritmo natural ocupa (a primeira vez costuma ser mais lenta do que a conta). Se for de 20 min, a conta já está no limite **[confirmar o tempo com a Fran; continua em aberto]**.
 - **Se sobrar tempo:** as opções que já existem são o trecho "30 dias depois" da Katita (30 s), a animação da quimio (cerca de 1 min) e explicar melhor os slides 5 a 9 com um exemplo do estágio cada. Escolha sua.
@@ -136,7 +136,7 @@
 ### 13. Katita (com o link 3D) ◆
 > "A Katita é uma cadela sem raça definida, de 7 anos e 35 quilos, que foi atropelada. No raio-X de cima, de 26 de outubro, o úmero se partiu em três perto do cotovelo esquerdo: o corpo do osso e os dois côndilos, como um Y."
 
-*(Clique no título, "Explorar a fratura em 3D". A animação toca as etapas 2, 3, 5 e 6, cerca de 48 s.)*
+*(Clique no título, "Explorar a fratura em 3D". Clique na etapa 3 e pause (barra de espaço) no fim da 6, cerca de 51 s.)* *(11/12, 19h41: antes dizia "toca as etapas 2, 3, 5 e 6, cerca de 48 s"; corrigido pela nota abaixo e pela tabela.)*
 
 *(Nota de 11/12, 13h41: a animação da Katita toca sem parar de uma etapa para a outra, e a fala acima narra as etapas 3, 4, 5 e 6 (osteotomia, parafuso, placas, pinos e fio). O mais simples: clicar na etapa 3 e pausar (barra de espaço) quando a 6 terminar, cerca de 51 s pelo código (+ 3 s). Se começar na 2, são 59 s. Medir no ensaio de 12/12. Na castração e na nodulectomia cada cena para no fim: a seta → passa de uma para a outra. Detalhes em `plano-b/teste-offline.md`, reteste de 11/12.)*
 > "Para alcançar a articulação, o Thiago, que é ortopedista, fez uma osteotomia do olécrano: cortou a ponta da ulna para abrir o cotovelo. Aqui os côndilos são juntados e presos por um parafuso. Depois, duas placas prendem os côndilos ao corpo do úmero. No fim, o olécrano volta para o lugar, preso com pinos e fio."
