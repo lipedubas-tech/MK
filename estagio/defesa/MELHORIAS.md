@@ -1451,6 +1451,6 @@ Sem commit novo no branch principal desde as 10h41 (o último é o merge do PR l
 - Os três gatinhos de 19/11 e o filhote com parvo: como terminaram? De onde veio o modelo 3D do cão? A Cláudia autorizou as fotos?
 - Continuam abertas: 02/11 ou 20/11 (as 216 h), a terceira sessão da cadela de 17 anos, a fonte dos slides 6 a 8, a legenda do 27, "Dra." e a banca, o tempo da defesa, quem faz a banca no sábado, as frases dos termos, juntar os PRs #127 e #129.
 
-**PR:** (a preencher)
+**PR:** lipedubas-tech/MK#161 (só `estagio/defesa/`, juntado).
 
 **Próxima sugestão (16h41):** se a Cláudia ou a Fran responderem, registrar as confirmações e atualizar as folhas. Se não, uma última passada nas folhas que serão impressas hoje (cronômetro e termos) com o slide 13 em 51 s, e a ordem de abertura das abas no dia 15 numa linha só, para o "Antes de começar".
