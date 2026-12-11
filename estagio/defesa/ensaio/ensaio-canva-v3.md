@@ -137,6 +137,8 @@
 > "A Katita é uma cadela sem raça definida, de 7 anos e 35 quilos, que foi atropelada. No raio-X de cima, de 26 de outubro, o úmero se partiu em três perto do cotovelo esquerdo: o corpo do osso e os dois côndilos, como um Y."
 
 *(Clique no título, "Explorar a fratura em 3D". A animação toca as etapas 2, 3, 5 e 6, cerca de 48 s.)*
+
+*(Nota de 11/12, 13h41: a animação da Katita toca sem parar de uma etapa para a outra, e a fala acima narra as etapas 3, 4, 5 e 6 (osteotomia, parafuso, placas, pinos e fio). O mais simples: clicar na etapa 3 e pausar (barra de espaço) quando a 6 terminar, cerca de 51 s pelo código (+ 3 s). Se começar na 2, são 59 s. Medir no ensaio de 12/12. Na castração e na nodulectomia cada cena para no fim: a seta → passa de uma para a outra. Detalhes em `plano-b/teste-offline.md`, reteste de 11/12.)*
 > "Para alcançar a articulação, o Thiago, que é ortopedista, fez uma osteotomia do olécrano: cortou a ponta da ulna para abrir o cotovelo. Aqui os côndilos são juntados e presos por um parafuso. Depois, duas placas prendem os côndilos ao corpo do úmero. No fim, o olécrano volta para o lugar, preso com pinos e fio."
 
 *(Volte ao Canva.)*

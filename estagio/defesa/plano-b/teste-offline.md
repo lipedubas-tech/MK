@@ -100,3 +100,34 @@ Retestei sem internet o que mudou desde 20/11, com o mesmo método (Chromium pel
 | **Katita 3D, com a etapa 8** (PR #116) | `katita-3d/dist/katita-offline.html` | ✅ | nenhum | 20 de 20, incluindo as 3 novas de 30 dias | nenhum |
 
 A galeria mostra as figuras 9 e 10, ambas da "etapa 8: Controle de 30 dias". **Continua valendo o ponto de atenção 1:** a página abre no relato de caso. Antes de apresentar, clique em "2. A cirurgia".
+
+## Reteste de 11/12/2026, às 13h41: só o que a v3 do Canva usa
+
+A v3 (30 slides) não abre mais as peças direto do computador: ela usa **três links 3D** (slides 13, 17 e 18) e, se falharem, as versões do computador e os vídeos do plano B (folha `ensaio/se-o-link-nao-abrir.pdf`). A linha do tempo, o corpo do estágio, a quimio e o Odisseu em HTML **não estão na v3**: não precisam de teste na véspera. Os links em si dependem de internet e são testados no `ensaio/checklist-vespera.md`.
+
+Mesmo método (Chromium pelo Playwright, modo offline, tela de 1280 × 720, placa de vídeo simulada), com os arquivos do branch principal de hoje:
+
+| Peça (saída 1 da folha) | Arquivo | Abriu? | Carregou em | Pedidos à internet | Erros | Cenas |
+|---|---|---|---|---|---|---|
+| Katita 3D (slide 13) | `katita-3d/dist/katita-offline.html` | ✅ desenhou o esqueleto na aba "A cirurgia" | 1,6 s | nenhum | nenhum | 8 etapas; 20 de 20 imagens |
+| Castração (slide 17) | `castracao-osh/osh-3d.html` | ✅ a gata em 3D, com o crédito do modelo | 0,7 s | nenhum | nenhum | 11 cenas |
+| Nodulectomia (slide 18) | `estagio/animacao-nodulectomia/index.html` | ✅ o cão em 3D | 1,1 s | nenhum | nenhum | 10 cenas |
+
+| Vídeo (saída 2) | Onde está | Duração | Tamanho | Decodifica do início ao fim? |
+|---|---|---|---|---|
+| `katita-3d.mp4` | PR #127 | 1 min 26 s | 4,3 MB | ✅ |
+| `castracao-3d.mp4` | PR #127 | 1 min 59 s | 6,5 MB | ✅ |
+| `nodulectomia-3d.mp4` | PR #127 | 1 min 58 s | 11 MB | ✅ |
+| `video-gatito-recorte.mp4` | PR #129 | 4,9 s | 0,5 MB | ✅ (sem som) |
+
+**Conclusão:** as três saídas 1 abrem sem internet, e os quatro vídeos estão inteiros. Os vídeos continuam só nos PRs #127 e #129: para o pendrive, copie de lá ou junte os PRs.
+
+### O achado: como cada animação avança
+
+Conferido no código e na tela, cena por cena:
+
+- **Katita: toca sem parar** de uma etapa para a outra (até a 8). As etapas são 1 esqueleto, **2 a fratura em Y**, **3 osteotomia do olécrano**, **4 redução e parafuso**, **5 placas e parafusos**, **6 banda de tensão e pinos**, 7 fechamento, 8 controle de 30 dias. O plano "etapas 2, 3, 5 e 6" (48 s) pularia a 4, mas a fala do slide 13 diz "aqui os côndilos são juntados e presos por um parafuso", que é a 4. E, como a animação não para sozinha, pular exige cliques no meio da fala. **Proposta:** clicar na etapa 3 e pausar (barra de espaço) quando a 6 terminar: 14 + 11 + 14 + 12 = **51 s pelo código (+ 3 s)**, e a tela acompanha a fala. Começando na 2, são 59 s. (No teste daqui, com a placa simulada, as etapas demoraram mais que no código; o tempo real sai do ensaio de 12/12.)
+- **Castração e nodulectomia: cada cena para no fim.** A seta → (ou "Próximo") vai para a cena seguinte. As cenas 4, 6 e 8 da castração são "Localizar o útero", "Pedículo ovariano" e "Corpo do útero" (11 + 13 + 12 = 36 s), e as 3, 5 e 7 da nodulectomia são "Marcação", "Dissecção" e "Retirada" (8 + 10 + 9 = 27 s): batem com a fala. Para pular a do meio, aperte → duas vezes.
+- O link do slide 13 vai a um site de fora (chatgpt.site), que não pôde ser testado daqui. Se ele for outra versão da Katita, as etapas podem ser diferentes: confira na rede da sala em 14/12.
+
+A folha `ensaio/se-o-link-nao-abrir` (html e pdf, uma página) e a nota do slide 13 em `ensaio/ensaio-canva-v3.md` já dizem isso. A folha do cronômetro não mudou (+ 3 s não mexem nos marcos).

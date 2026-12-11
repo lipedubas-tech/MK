@@ -88,6 +88,7 @@ uma entrada no fim deste arquivo (nunca apaga as anteriores).
   - *10/12 22h41: o simulado conferido com a fala e com a tela da v3 (`simulado-banca/simulado.md`): seis respostas velhas ganharam nota (216 h, medicações de 04/12, o Bob sem slide, animações em 13, 17 e 18, a pintura de Rivière, o tempo do slide 25) e duas perguntas novas (sessões do 24 e o site). Em `ensaio/conferencia-respostas-ensaio.md`, parte 7. Falta: os tempos reais dos ensaios.*
   - *11/12 7h41: a folha de uma página "se o link 3D não abrir" (`ensaio/se-o-link-nao-abrir.html` e `.pdf`): para os slides 13, 17 e 18, a regra dos 15 s, a versão do computador, o vídeo do plano B com o minuto de cada cena (medido segundo a segundo) e uma frase para falar só com as fotos do slide. Achado: o vídeo da Katita é de uma versão antiga, com 5 etapas, e termina nas placas, sem o olécrano voltando com pinos e fio. Falta: os tempos reais dos ensaios.*
   - *11/12 10h41: a folha de emergência comparada com o simulado: o verso de uma página (`ensaio/respostas-de-emergencia-verso.html` e `.pdf`) com as 9 perguntas que a tela puxa e a frente não tinha (slides 9, 11, 18, 19, 21, 22, 23, o modelo do cão e a autorização das fotos) e 5 perguntas pessoais com linhas para responder à mão antes do ensaio. Falta: os tempos reais dos ensaios.*
+  - *11/12 13h41: o plano B retestado só com o que a v3 usa (`plano-b/teste-offline.md`): as 3 versões do computador abrem sem internet e os 4 vídeos estão inteiros. Achado: a Katita toca sem parar e a fala narra o parafuso (etapa 4), que o plano "2, 3, 5 e 6" pulava; proposta: etapa 3 até o fim da 6, cerca de 51 s (folha `se-o-link-nao-abrir` e fala do 13). A v3 relida no Canva: as 8 correções na tela continuam por fazer. Falta: os tempos reais dos ensaios.*
 - [ ] **Montar os slides definitivos (depois do coelho, do site e do filhote, decisão de 26/11).** Um bloco por execução, em PR em rascunho, seguindo o roteiro e o protótipo. Não começar antes de o Felipe liberar.
 
 ## Registro das execuções
@@ -1431,3 +1432,25 @@ Sem commit novo no branch principal desde as 7h41 (o último é o merge do PR li
 **PR:** lipedubas-tech/MK#160 (só `estagio/defesa/`, juntado).
 
 **Próxima sugestão (13h41):** se a Cláudia ou a Fran responderem, registrar as confirmações e atualizar as folhas. Se não, conferir a folha `correcoes-na-tela-v3` com a v3 no Canva (somente leitura) para ver se alguma correção já foi feita, e repassar o `teste-offline.md` do plano B com as peças que a v3 realmente usa (só os três links 3D e os vídeos do PR #127), para a véspera testar só o que importa.
+
+### 11/12/2026 — 13h41
+
+Sem commit novo no branch principal desde as 10h41 (o último é o merge do PR lipedubas-tech/MK#160). Os PRs abertos são os mesmos (#1, #125, #127, #129). As respostas da Cláudia e da Fran ainda não chegaram, então esta execução fez a sugestão anterior.
+
+**Feito:**
+- **A v3 relida no Canva** (somente leitura, slides 1, 6, 7, 8, 11, 24, 27 e 29): **nenhuma das 8 correções da folha `correcoes-na-tela-v3` foi feita** (a capa ainda diz "Banca: [a confirmar]" e "Profa. Dra."; 6 a 8, "Fonte: O autor"; 11 e 24, "três sessões"; 27, "RIVIERE ... 1885"; 29, "À Minha mãe"). A folha ganhou só a data da releitura.
+- **O plano B retestado com o que a v3 realmente usa** (`plano-b/teste-offline.md`, reteste de 11/12): as versões do computador da Katita, da castração e da nodulectomia abriram sem internet (0,7 a 1,6 s, nenhum pedido à rede, nenhum erro), e os quatro vídeos (três do PR #127 e o do Gatito, do PR #129) decodificam do início ao fim. A linha do tempo, o corpo do estágio, a quimio e o Odisseu em HTML não estão na v3 e saem do teste da véspera.
+- **O achado:** a animação da Katita **toca sem parar** de uma etapa para a outra, e a fala do slide 13 narra o parafuso ("aqui os côndilos são juntados e presos por um parafuso"), que é a **etapa 4**, justamente a que o plano "etapas 2, 3, 5 e 6" pulava. Proposta: clicar na etapa 3 e pausar no fim da 6, **cerca de 51 s pelo código (+ 3 s)**, com a tela acompanhando a fala. Na castração e na nodulectomia, cada cena para no fim, e as cenas 4/6/8 e 3/5/7 batem com a fala (a seta → passa de uma para outra).
+- **`ensaio/se-o-link-nao-abrir.html` e `.pdf`** (continua em uma página, conferida em cinza): a saída 1 de cada slide diz como avançar. **`ensaio/ensaio-canva-v3.md`:** uma nota no slide 13. **`ensaio/checklist-vespera.md`:** o que testar na véspera, e a releitura do Canva.
+- A folha do cronômetro não mudou (+ 3 s não mexem nos marcos). A nota proposta para o Canva em `notas-apresentador-v3.md` (slide 13) ainda diz "etapas 2, 3, 5 e 6": se for colar, troque por "etapas 3 a 6".
+- Nada foi alterado no Canva, nos slides, nas animações, nos vídeos, no código ou nas informações puras.
+
+**Perguntas para o Felipe:**
+- O link do slide 13 (chatgpt.site) é a mesma Katita de 8 etapas? Não dá para abrir daqui; confira no ensaio de sábado se ela começa na etapa 3 como a do computador.
+- Quer que o vídeo da Katita do plano B seja regravado da versão atual (com o olécrano e os pinos)? Seria no PR #127, em rascunho.
+- Os três gatinhos de 19/11 e o filhote com parvo: como terminaram? De onde veio o modelo 3D do cão? A Cláudia autorizou as fotos?
+- Continuam abertas: 02/11 ou 20/11 (as 216 h), a terceira sessão da cadela de 17 anos, a fonte dos slides 6 a 8, a legenda do 27, "Dra." e a banca, o tempo da defesa, quem faz a banca no sábado, as frases dos termos, juntar os PRs #127 e #129.
+
+**PR:** lipedubas-tech/MK#161 (só `estagio/defesa/`, juntado).
+
+**Próxima sugestão (16h41):** se a Cláudia ou a Fran responderem, registrar as confirmações e atualizar as folhas. Se não, uma última passada nas folhas que serão impressas hoje (cronômetro e termos) com o slide 13 em 51 s, e a ordem de abertura das abas no dia 15 numa linha só, para o "Antes de começar".
