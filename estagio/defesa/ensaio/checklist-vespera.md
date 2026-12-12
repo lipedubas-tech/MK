@@ -255,3 +255,5 @@ Lido no Canva (somente leitura): a v3 foi salva hoje às 13h13 com **31 slides**
 - **Se você já imprimiu a folha do cronômetro:** some 0:45 só no último ◆ (20:30 → 21:15) e anote o Gatito entre o 29 e a colagem. Os outros cinco ◆ não mudam.
 - **Na seção "Privacidade":** a colagem agora é o **slide 31**. As fotos do Gatito mostram o seu rosto; nenhuma tem tutor ou tela.
 - As folhas dos termos, de emergência e *Se o link não abrir* não dependem dessa mudança.
+
+> **12/12, 16h41:** a v3 foi salva de novo às 13h42, sem mudança no texto. As notas do apresentador continuam as de 07/12. Em `notas-apresentador-v3.md`, seção 4: a tabela de onde está cada figura (1 a 46), as notas que falam de fotos conferidas com as legendas (a do slide 13 continua a primeira a colar; a do 17 ganhou uma troca mínima) e uma proposta de nota para o slide 30, só com o tempo, as deixas e os fatos do seu material. Nada para imprimir.
