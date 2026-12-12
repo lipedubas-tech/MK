@@ -1555,6 +1555,6 @@ Sem commit novo no branch principal desde as 7h41 (o último é o merge do PR li
 - O tempo máximo da defesa (com a Fran).
 - Continuam abertas: o link do slide 13 (chatgpt.site) com o botão da etapa 3, regravar o vídeo da Katita, os três gatinhos e o filhote com parvo, a origem do modelo 3D do cão, a autorização das fotos, 02/11 ou 20/11 (as 216 h), a terceira sessão da cadela de 17 anos, a fonte dos slides 6 a 8, a legenda do 27, "Dra." e a banca, juntar os PRs #127 e #129.
 
-**PR:** (preenchido após abrir)
+**PR:** lipedubas-tech/MK#166 (só `estagio/defesa/`, juntado).
 
 **Próxima sugestão (13h41):** se os tempos do ensaio ou as escolhas chegarem, preencher o JSON, gerar a folha do dia e fazer as mudanças de `depois-do-ensaio.md`. Se não, reler a v3 no Canva (somente leitura) para ver se alguma das 8 correções na tela foi feita, e conferir se a ordem dos slides continua a mesma da base do script.
