@@ -1513,6 +1513,6 @@ Sem commit novo no branch principal desde as 19h41 (o último é o merge do PR l
 - Quem faz a banca de mentira no sábado? Depois do ensaio, mande uma foto da folha do cronômetro (ou digite os ◆ na página).
 - Continuam abertas: o link do slide 13 (chatgpt.site) com o botão da etapa 3, regravar o vídeo da Katita, os três gatinhos e o filhote com parvo, a origem do modelo 3D do cão, a autorização das fotos, 02/11 ou 20/11 (as 216 h), a terceira sessão da cadela de 17 anos, a fonte dos slides 6 a 8, a legenda do 27, "Dra." e a banca, as frases dos termos, juntar os PRs #127 e #129.
 
-**PR:** lipedubas-tech/MK#PRNUM (só `estagio/defesa/`, juntado).
+**PR:** lipedubas-tech/MK#164 (só `estagio/defesa/`, juntado).
 
 **Próxima sugestão (12/12, 7h41, dia do primeiro ensaio):** se a Cláudia ou a Fran responderem, registrar as confirmações e atualizar as folhas. Se não, uma leitura final, de manhã, do que você leva para o ensaio (roteiro, cronômetro, termos, emergência frente e verso, *Se o link não abrir*): conferir que os números batem entre as cinco folhas e que nenhuma tem pendência velha. Se os tempos do sábado chegarem, refazer a conta com eles.
