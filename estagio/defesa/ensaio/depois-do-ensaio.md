@@ -42,3 +42,5 @@ Testada com escolhas de exemplo (ensaio 1 min 20 s acima da conta, 20 min de lim
 4. Avisa no e-mail se a folha do dia ainda é rascunho e o que falta.
 
 A cópia do dia sai **na segunda, 14/12**, junto com a folha de emergência final (`checklist-vespera.md`, "As folhas de papel").
+
+> **12/12, 13h41:** a v3 passou a 31 slides (o Gatito no 30, a colagem no 31). O script e o JSON já seguem a ordem nova: o 6º tempo ◆ é o **fim do slide 31**, a base soma **21:15** e o "gatito" saiu da lista de extras (agora é um slide da base, com 0:45 estimados; se o ensaio mostrar outro tempo, use `ajuste_por_slide`, por exemplo `{"30": -15}`).

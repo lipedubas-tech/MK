@@ -4,7 +4,7 @@
 Entrada: folha-dia15-escolhas.json (nesta pasta).
 Saída:   folha-cronometro-dia15.html e folha-cronometro-dia15.pdf (uma página A4).
 
-Os tempos de base são os da folha-cronometro-v3 (11/12, 16h41: total 20:30).
+Os tempos de base são os da folha-cronometro-v3 (11/12, 16h41: total 20:30; 12/12, 13h41: 31 slides, + 0:45 do slide do Gatito = 21:15).
 Não mexe em nenhum outro arquivo. Uso: python3 gerar-folha-dia15.py [--sem-pdf]
 """
 import json, sys, html, pathlib
@@ -42,12 +42,13 @@ BASE = [
     (27, "Considerações finais", 35, ""),
     (28, "Dúvidas e perguntas?", 8, ""),
     (29, "Agradecimentos", 13, ""),
-    (30, "Colagem", 10, ""),
+    (30, "O Gatito · Obrigado!!", 45, "slide novo; a fala é sua"),
+    (31, "Colagem", 10, ""),
 ]
-assert sum(s for _, _, s, _ in BASE) == 20 * 60 + 30, "a base deve somar 20:30, como a folha v3"
+assert sum(s for _, _, s, _ in BASE) == 21 * 60 + 15, "a base deve somar 21:15, como a folha v3 de 12/12"
 
-MARCOS = [10, 13, 19, 24, 25, 30]  # fim de cada trecho ◆
-TRECHOS = [(1, 10), (11, 13), (14, 19), (20, 24), (25, 25), (26, 30)]
+MARCOS = [10, 13, 19, 24, 25, 31]  # fim de cada trecho ◆
+TRECHOS = [(1, 10), (11, 13), (14, 19), (20, 24), (25, 25), (26, 31)]
 
 JEITO = {"A": (0, "jeito A: contar"), "B": (-37, "jeito B: uma frase"), "C": (-47, "jeito C: passar em silêncio")}
 
@@ -64,7 +65,6 @@ ORDEM_CORTES = ["animacao-nodulectomia", "slides-3-4-apontados", "slide-16-uma-f
                 "cesariana-B", "animacao-castracao", "slides-5-8-uma-frase"]
 
 EXTRAS = {
-    "gatito": ("O Gatito nas dificuldades", {26: 45}, "+ o Gatito"),
     "site": ("Abrir o “Site”", {26: 30}, "+ abrir o Site"),
     "katita-30-dias": ("Katita: “30 dias depois”", {13: 30}, "+ “30 dias depois”"),
     "animacao-quimio": ("Animação da quimio", {16: 60}, "+ animação da quimio"),
@@ -179,7 +179,7 @@ def montar(esc):
     for n, tit, _, _ in BASE:
         acum += tempo[n]
         soc = ""
-        if n in MARCOS and n != 30:
+        if n in MARCOS and n != 31:
             depois = [(rot, g) for sl, rot, g in socorro_pool if sl > n]
             escolha, ganho = [], 0
             for rot, g in depois:
@@ -267,7 +267,7 @@ Link parado 15 s: folha <i>Se o link não abrir</i>.<br>
 Abas: 1 Canva, 2 Katita, 3 Castração, 4 Nodulectomia, 5 Site (Ctrl + número).<br>
 {ritmo}</div>
 </div>
-<p class="rodape">Gerada por <code>ensaio/gerar-folha-dia15.py</code> a partir de <code>folha-dia15-escolhas.json</code>, sobre a conta da <code>folha-cronometro-v3</code> (11/12, 16h41: 20:30). Se a ordem dos slides mudar no Canva, a base do script precisa ser refeita.</p>
+<p class="rodape">Gerada por <code>ensaio/gerar-folha-dia15.py</code> a partir de <code>folha-dia15-escolhas.json</code>, sobre a conta da <code>folha-cronometro-v3</code> (12/12, 13h41: 31 slides, 21:15). Se a ordem dos slides mudar no Canva, a base do script precisa ser refeita.</p>
 </body></html>"""
 
 

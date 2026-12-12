@@ -3,9 +3,9 @@
   "_opcoes": {
     "jeito_cesariana": ["A", "B", "C"],
     "cortes": ["animacao-nodulectomia", "slides-3-4-apontados", "slide-16-uma-frase", "animacao-castracao", "slides-5-8-uma-frase"],
-    "extras": ["gatito", "site", "katita-30-dias", "animacao-quimio", "argos"],
+    "extras": ["site", "katita-30-dias", "animacao-quimio", "argos"],
     "termos": ["fluidoterapia", "grade", "condilos", "ulna", "melanoma", "sarcoma", "acesso", "colar", "parvovirose"],
-    "marcos_ensaio": "os 6 tempos ◆ (fim dos slides 10, 13, 19, 24, 25 e 30), como \"m:ss\"; null nos que não houve",
+    "marcos_ensaio": "os 6 tempos ◆ (fim dos slides 10, 13, 19, 24, 25 e 31), como \"m:ss\"; null nos que não houve",
     "ajuste_por_slide": "segundos a mais (+) ou a menos (−) num slide, por exemplo o custo real de um link 3D: {\"17\": 10}"
   },
   "ensaio_usado": null,

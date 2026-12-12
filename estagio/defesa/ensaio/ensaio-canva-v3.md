@@ -6,6 +6,8 @@
 >
 > **Atualização de 07/12, 16h41:** a v3 no Canva agora tem **30 slides** (entrou o slide 25, "Cesariana de emergência", e o slide das dificuldades virou uma lista de três itens). O que mudou, as notas do apresentador para colar e a conta nova (cerca de 20 min) estão em [`notas-apresentador-v3.md`](notas-apresentador-v3.md). ~~A numeração abaixo é a de 29 slides: do 25 em diante, some 1.~~
 
+> **Atualização de 12/12, 13h41:** a v3 no Canva agora tem **31 slides** (salva em 12/12 às 13h13): entrou o slide 30, o Gatito com quatro fotos e o "Obrigado!!", e a colagem passou a 31. Por isso a tabela abaixo ganhou uma linha (0:45, a estimativa que já valia para o Gatito) e o total passou a **21 min 15 s**; a parte de 1 a 29 não mudou. O Gatito saiu da conta como "acréscimo no slide 26". Ver `correcoes-na-tela-v3` e o registro de 12/12 em `MELHORIAS.md`.
+
 > **Atualização de 08/12, 10h41:** esta folha agora segue os **30 slides** da v3 (conferida no Canva às 10h41, sem mudança desde 07/12): a tabela bate com a `folha-cronometro-v3.pdf`, o slide 25 (cesariana) tem os três jeitos de passar por ele, o 26 (dificuldades) mostra o que o material tem para os três itens, e os seguintes foram renumerados. As falas dos outros slides não foram reescritas.
 >
 > **Atualização de 08/12, 22h41:** os termos técnicos que esta fala usa sem explicar (para a professora Talita) estão listados, com uma frase simples proposta para cada um, em [`termos-para-a-banca.md`](termos-para-a-banca.md). As falas abaixo não foram mudadas.
@@ -53,7 +55,8 @@
 | 27 | Considerações finais | 50 | — | 0:35 | 19:59 | |
 | 28 | Dúvidas e perguntas? | — * | — | 0:08 | 20:07 | |
 | 29 | Agradecimentos | — * | — | 0:13 | 20:20 | |
-| 30 | Colagem | — | 10 s na colagem | 0:10 | **20:30** ◆ | |
+| 30 | O Gatito · Obrigado!! (slide novo de 12/12) | a fala é sua | — | 0:45 (estimativa) | 21:05 | |
+| 31 | Colagem | — | 10 s na colagem | 0:10 | **21:15** ◆ | |
 
 **◆ = marco**: olhe o cronômetro nesse slide e anote.
 
