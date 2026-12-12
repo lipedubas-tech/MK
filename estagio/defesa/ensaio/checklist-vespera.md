@@ -257,3 +257,5 @@ Lido no Canva (somente leitura): a v3 foi salva hoje às 13h13 com **31 slides**
 - As folhas dos termos, de emergência e *Se o link não abrir* não dependem dessa mudança.
 
 > **12/12, 16h41:** a v3 foi salva de novo às 13h42, sem mudança no texto. As notas do apresentador continuam as de 07/12. Em `notas-apresentador-v3.md`, seção 4: a tabela de onde está cada figura (1 a 46), as notas que falam de fotos conferidas com as legendas (a do slide 13 continua a primeira a colar; a do 17 ganhou uma troca mínima) e uma proposta de nota para o slide 30, só com o tempo, as deixas e os fatos do seu material. Nada para imprimir.
+
+> **12/12, 19h41:** as notas para colar no Canva estão num arquivo só, em ordem de slide e com o botão de copiar do GitHub: `notas-para-colar-v3.md` (cerca de 10 minutos, no domingo; a ordem de prioridade está no topo). A v3 foi salva às 16h42, sem mudança no texto nem nas notas. Achado: as notas que ficam como estão (19, 20, 22 e 23) prometem cerca de 1 min 40 s a mais do que a folha do cronômetro. Nada para imprimir.

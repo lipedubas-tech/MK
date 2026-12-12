@@ -207,3 +207,9 @@ A fala é sua: este bloco **não** a escreve. Só põe na nota o tempo, as deixa
 **Duas perguntas que só você responde:**
 - Hoje a ordem é 28 "Dúvidas e perguntas?", 29 Agradecimentos, 30 Gatito com "Obrigado!!", 31 colagem. A banca vai entender o 28 como o momento das perguntas e interromper ali? Se a ideia é falar do Gatito antes das perguntas, talvez o 28 vá para o fim. **[decisão sua]**
 - Quer avisar a banca antes, como na cesariana ("ele morreu no fim do estágio")? **[decisão sua]**
+
+## 5. Atualização de 12/12/2026, 19h41
+
+O texto final de cada proposta desta folha, sem as explicações e com o tempo da folha do cronômetro, está em
+[`notas-para-colar-v3.md`](notas-para-colar-v3.md), em ordem de slide e por prioridade. Use aquele arquivo para colar no Canva;
+este continua sendo o registro do porquê de cada troca.

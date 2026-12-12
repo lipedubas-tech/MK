@@ -94,6 +94,9 @@ uma entrada no fim deste arquivo (nunca apaga as anteriores).
   - *11/12 22h41: a conta dos tempos pronta para o ensaio de sábado (`ensaio/tempos-do-ensaio.html`, também numa página privada no claude.ai, para o celular): com os 6 ◆, mostra o trecho lento ou rápido, projeta o total e, com o tempo máximo, quantos itens da lista de corte resolvem. Falta: os tempos reais dos ensaios e o tempo da Fran.*
   - *12/12 7h41: as folhas que vão ao ensaio de sábado conferidas entre si (marcos, cortes, tempos dos termos, perguntas da banca de mentira, abas, páginas): nenhum número em desacordo; pode levar as impressas (`ensaio/conferencia-respostas-ensaio.md`, parte 9). Falta: os tempos reais dos ensaios.*
   - *12/12 10h41: a folha do cronômetro do dia 15 pronta para receber as escolhas depois dos ensaios (`ensaio/gerar-folha-dia15.py` + `folha-dia15-escolhas.json` → `folha-cronometro-dia15.html` e `.pdf`, uma página): coluna "Se atrasar aqui" em cada ◆, cortes, acréscimos, termos, jeito da cesariana e ritmo do ensaio. Hoje sai como RASCUNHO. O mapa do que muda em cada arquivo quando os dados chegarem: `ensaio/depois-do-ensaio.md`. Falta: os tempos reais dos ensaios e as escolhas.*
+  - *12/12 13h41: a v3 relida com 31 slides (o Gatito no 30); conta do tempo (21:15), folhas e correções na tela atualizadas.*
+  - *12/12 16h41: as notas propostas conferidas com as legendas "Figura N"; proposta de nota para o slide 30 (Gatito).*
+  - *12/12 19h41: as notas prontas para colar no Canva num arquivo só, em ordem de slide e por prioridade, com opções lado a lado onde a escolha é sua (`ensaio/notas-para-colar-v3.md`). Achado: as notas que ficam (19, 20, 22, 23) prometem cerca de 1 min 40 s a mais que a folha. Falta: os tempos reais dos ensaios e as escolhas.*
 - [ ] **Montar os slides definitivos (depois do coelho, do site e do filhote, decisão de 26/11).** Um bloco por execução, em PR em rascunho, seguindo o roteiro e o protótipo. Não começar antes de o Felipe liberar.
 
 ## Registro das execuções
@@ -1604,3 +1607,22 @@ Sem commit novo no branch principal desde as 13h41 (o último é o merge do PR l
 **PR:** lipedubas-tech/MK#168 (só `estagio/defesa/`, juntado).
 
 **Próxima sugestão (19h41):** se os tempos do ensaio ou as escolhas chegarem, preencher o JSON, gerar a folha do dia e fazer as mudanças de `depois-do-ensaio.md`. Se não, juntar num arquivo só, em ordem de slide, **as notas prontas para colar** (o texto final de cada proposta, sem as explicações), para você colar no Canva em 10 minutos no domingo; as que dependem de decisão sua ficam com as opções lado a lado.
+
+### 12/12/2026 — 19h41
+
+Sem commit novo no branch principal desde as 16h41 (o último é o merge do PR lipedubas-tech/MK#168). Os PRs abertos são os mesmos (#1, #125, #127, #129). Nenhum e-mail novo seu, e os tempos do ensaio ainda não chegaram. No Canva (somente leitura), a v3 foi salva às 16h42, mas o texto dos 31 slides e as notas do apresentador são os mesmos (as notas continuam as de 07/12; 30 e 31 sem nota). Esta execução fez a sugestão anterior.
+
+**Feito (só em `estagio/defesa/ensaio/`):**
+- **`notas-para-colar-v3.md` (novo):** o texto final de cada nota proposta, em ordem de slide, cada uma num bloco com o botão de copiar do GitHub, sem as explicações, já com os ajustes das conferências de 10/12 e o tempo da folha do cronômetro. No topo, a ordem de prioridade (13 primeiro; depois 10, 11 e 24; depois 17, 29 e 30; depois 1, 4, 25 e 27; por último 21 e 26). Onde a escolha é sua, as opções estão lado a lado: o horário do slide 4, duas ou três sessões no 24, a eutanásia no 21 ou no 26, a cola do 26. As notas que são suas (25, 27) ficam e só ganham linhas no fim; o 30 só tem o tempo e as deixas.
+- **Achado:** as notas que ficam como estão terminam com um "Tempo:" mais longo que a folha do cronômetro: 19 (1:15 × 1:01), 20 (1:00 × 0:37), 22 (1:00 × 0:38) e 23 (1:35 × 0:53), cerca de 1 min 40 s a mais. Se no ensaio você leu as notas do Canva, é daí que vem a diferença. Os tempos não foram mudados: a medida certa é a do ensaio.
+- **`notas-apresentador-v3.md`** (seção 5) e **`checklist-vespera.md`:** uma nota apontando para o arquivo novo. Nada para imprimir.
+- Nada foi alterado no Canva, nas folhas de papel, nas animações, nos vídeos, no código ou nas informações puras.
+
+**Perguntas para o Felipe:**
+- Os tempos do ensaio de hoje (os 6 ◆, uma foto da folha basta). No ensaio, você leu as notas do Canva ou a folha da fala?
+- Slide 24: foram duas ou três sessões da cadela de 17 anos? Slide 4: 9h às 18h, ou 8h às 18h?
+- Continuam abertas: o tempo máximo (Fran), o jeito da cesariana e os cortes, a ordem do fim (28 antes do Gatito?), as Figuras 7 a 10 e 13 com "Fonte: O autor", a legenda do 27, o link do slide 13 com o botão da etapa 3, regravar o vídeo da Katita, os três gatinhos e o filhote com parvo, a origem do modelo 3D do cão, a autorização das fotos, 02/11 ou 20/11 (as 216 h), "Dra." e a banca, fechar o PR #129 e juntar o #127.
+
+**PR:** (preenchido no commit seguinte)
+
+**Próxima sugestão (22h41):** se os tempos do ensaio chegarem, preencher o JSON, gerar a folha do dia e fazer as mudanças de `depois-do-ensaio.md` (e trocar o "Tempo:" das notas 19 a 23 pelos reais em `notas-para-colar-v3.md`). Se não, uma versão de uma página das notas para colar, para imprimir ou abrir no celular ao lado do Canva no domingo, ou reler a v3 no Canva para ver se alguma nota foi colada.
