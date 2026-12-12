@@ -242,3 +242,5 @@ As folhas de papel foram aparecendo em atualizações separadas (09/12, 10/12 e 
 - **`ensaio/tempos-do-ensaio.html`** (abre no navegador, sem internet; também publicada como página privada no claude.ai, para abrir no celular): depois do ensaio de sábado, digite os 6 tempos ◆ da folha do cronômetro. A página mostra a diferença de cada trecho em relação ao previsto (verde até ±30 s; amarelo de 30 s a 1 min; vermelho acima de 1 min a mais; azul mais de 30 s a menos), projeta o total se o ensaio parou no meio e, com o tempo máximo da defesa, diz quantos itens da lista de corte da folha resolvem, na ordem da folha. O domingo tem a sua coluna.
 - O tempo máximo fica em branco até a Fran confirmar. A reserva de 1 min é sugestão; mude se quiser.
 - Não precisa imprimir.
+
+**Atualização de 12/12, 7h41 (manhã do ensaio):** as folhas que você leva hoje (roteiro, cronômetro, termos, emergência frente e verso, *Se o link não abrir*) foram conferidas entre si e com a página `tempos-do-ensaio.html`: nenhum número em desacordo. Pode usar as que já imprimiu. Detalhes em `conferencia-respostas-ensaio.md`, parte 9.
