@@ -244,3 +244,5 @@ As folhas de papel foram aparecendo em atualizações separadas (09/12, 10/12 e 
 - Não precisa imprimir.
 
 **Atualização de 12/12, 7h41 (manhã do ensaio):** as folhas que você leva hoje (roteiro, cronômetro, termos, emergência frente e verso, *Se o link não abrir*) foram conferidas entre si e com a página `tempos-do-ensaio.html`: nenhum número em desacordo. Pode usar as que já imprimiu. Detalhes em `conferencia-respostas-ensaio.md`, parte 9.
+
+**Atualização de 12/12, 10h41:** a cópia limpa do cronômetro para o dia 15 agora é uma folha própria, `folha-cronometro-dia15.pdf`, gerada a partir das escolhas que você fizer depois dos ensaios (`depois-do-ensaio.md`). Ela tem, em cada ◆, o horário de atraso e o que tirar dali para a frente. Hoje ela sai marcada **RASCUNHO**: não imprima até as escolhas chegarem. Se nada chegar até segunda, imprima a `folha-cronometro-v3.pdf` limpa, como estava previsto.

@@ -93,6 +93,7 @@ uma entrada no fim deste arquivo (nunca apaga as anteriores).
   - *11/12 19h41: o `roteiro-ensaio-12-12` e o `checklist-vespera` conferidos entre si: uma tabela só com as 7 folhas (o que imprimir hoje, quantas cópias, quando usar) e o que levar no sábado e no dia 15; o roteiro refeito em uma página (Katita da etapa 3, verso da emergência, ordem das abas no domingo); três números velhos corrigidos (fala do 13, 48 → 51 s; links 3D, 2:35 → 2:39; slide 30 da colagem). Falta: os tempos reais dos ensaios.*
   - *11/12 22h41: a conta dos tempos pronta para o ensaio de sábado (`ensaio/tempos-do-ensaio.html`, também numa página privada no claude.ai, para o celular): com os 6 ◆, mostra o trecho lento ou rápido, projeta o total e, com o tempo máximo, quantos itens da lista de corte resolvem. Falta: os tempos reais dos ensaios e o tempo da Fran.*
   - *12/12 7h41: as folhas que vão ao ensaio de sábado conferidas entre si (marcos, cortes, tempos dos termos, perguntas da banca de mentira, abas, páginas): nenhum número em desacordo; pode levar as impressas (`ensaio/conferencia-respostas-ensaio.md`, parte 9). Falta: os tempos reais dos ensaios.*
+  - *12/12 10h41: a folha do cronômetro do dia 15 pronta para receber as escolhas depois dos ensaios (`ensaio/gerar-folha-dia15.py` + `folha-dia15-escolhas.json` → `folha-cronometro-dia15.html` e `.pdf`, uma página): coluna "Se atrasar aqui" em cada ◆, cortes, acréscimos, termos, jeito da cesariana e ritmo do ensaio. Hoje sai como RASCUNHO. O mapa do que muda em cada arquivo quando os dados chegarem: `ensaio/depois-do-ensaio.md`. Falta: os tempos reais dos ensaios e as escolhas.*
 - [ ] **Montar os slides definitivos (depois do coelho, do site e do filhote, decisão de 26/11).** Um bloco por execução, em PR em rascunho, seguindo o roteiro e o protótipo. Não começar antes de o Felipe liberar.
 
 ## Registro das execuções
@@ -1536,3 +1537,24 @@ Sem commit novo no branch principal desde as 22h41 (o último é o merge do PR l
 **PR:** lipedubas-tech/MK#165 (só `estagio/defesa/`, juntado).
 
 **Próxima sugestão (10h41):** se os tempos do ensaio ou as respostas da Cláudia e da Fran chegarem, registrá-los e refazer a conta. Se não, preparar a folha "o que mudar depois do ensaio" para a cópia limpa do cronômetro de segunda: os campos que dependem do ensaio (cortes escolhidos, jeito da cesariana, frases dos termos que entraram), para a versão final sair em uma execução só quando os dados chegarem.
+
+### 12/12/2026 — 10h41
+
+Sem commit novo no branch principal desde as 7h41 (o último é o merge do PR lipedubas-tech/MK#165). Os PRs abertos são os mesmos (#1, #125, #127, #129). Nenhum e-mail novo seu, e as respostas da Cláudia e da Fran ainda não chegaram, então esta execução fez a sugestão anterior: preparar a versão final das folhas para sair numa execução só quando os dados do ensaio chegarem.
+
+**Feito:**
+- **`ensaio/gerar-folha-dia15.py` e `ensaio/folha-dia15-escolhas.json`:** você (ou a próxima execução) preenche as escolhas no JSON e o script gera **`ensaio/folha-cronometro-dia15.html` e `.pdf`**, a cópia limpa do dia 15, em uma página. Diferente da folha dos ensaios, ela tem em cada ◆ a coluna **"Se atrasar aqui"**: o horário em que você está mais de 1 min atrasado e o que tirar dali para a frente (primeiro os acréscimos, depois a lista de corte da v3). Aplica o jeito da cesariana, os cortes, os acréscimos (Gatito, Site, "30 dias depois", animação da quimio, Argos), as frases dos termos e o custo real dos links; com os 6 tempos ◆, ajusta cada trecho ao seu ritmo; com o tempo da Fran, diz se cabe.
+- Hoje o JSON está vazio, então a folha sai com a faixa **RASCUNHO** e repete a conta da v3 (20:30, conferida). Testada também com escolhas de exemplo (fora do repositório): a conta fecha à mão e continua em uma página.
+- **`ensaio/depois-do-ensaio.md`:** a tabela de cada dado que só você tem (tempos, tempo máximo, jeito da cesariana, cortes, extras, termos, mãos levantadas, ✗ da banca de mentira) e os arquivos que mudam com ele; e os 4 passos da próxima execução.
+- **`ensaio/checklist-vespera.md`:** uma nota. Se nada chegar até segunda, imprima a `folha-cronometro-v3.pdf` limpa, como estava.
+- Nada foi alterado no Canva, nos slides, nas folhas de papel que você leva hoje, nas animações, nos vídeos, no código fora de `estagio/defesa/` ou nas informações puras.
+
+**Perguntas para o Felipe:**
+- Depois do ensaio: os 6 tempos ◆ (uma foto da folha basta), quanto custou cada link, os ✗ e ~ da banca de mentira e as palavras que fizeram a mão subir. Ensaiou já com as frases dos termos ou com o Gatito? (muda a conta do ritmo)
+- O jeito da cesariana (A, B ou C), os cortes e o que entra se sobrar: decida depois de ver os tempos.
+- O tempo máximo da defesa (com a Fran).
+- Continuam abertas: o link do slide 13 (chatgpt.site) com o botão da etapa 3, regravar o vídeo da Katita, os três gatinhos e o filhote com parvo, a origem do modelo 3D do cão, a autorização das fotos, 02/11 ou 20/11 (as 216 h), a terceira sessão da cadela de 17 anos, a fonte dos slides 6 a 8, a legenda do 27, "Dra." e a banca, juntar os PRs #127 e #129.
+
+**PR:** (preenchido após abrir)
+
+**Próxima sugestão (13h41):** se os tempos do ensaio ou as escolhas chegarem, preencher o JSON, gerar a folha do dia e fazer as mudanças de `depois-do-ensaio.md`. Se não, reler a v3 no Canva (somente leitura) para ver se alguma das 8 correções na tela foi feita, e conferir se a ordem dos slides continua a mesma da base do script.
