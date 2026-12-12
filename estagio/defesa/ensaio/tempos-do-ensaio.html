@@ -1,0 +1,195 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Tempos do ensaio: onde a fala cresceu e o que cortar</title>
+<meta name="claude:search" content="Calculadora de ensaio de apresentação: a pessoa digita os tempos de seis marcos anotados com o cronômetro e a página compara com o tempo previsto de cada trecho. Mostra em cores os trechos lentos ou rápidos e, dado um tempo máximo, indica quantos itens de uma lista de cortes resolvem. Tabela simples em fundo claro.">
+<style>
+  :root { --tinta:#1b1b1b; --suave:#5a5a5a; --linha:#d6d2c8; --papel:#fbfaf6; --amarelo:#fff1c9; --verde:#dff1e2; --vermelho:#fbdcd6; --azul:#e3ecf7; }
+  * { box-sizing: border-box; }
+  body { margin:0; background:var(--papel); color:var(--tinta); font:15px/1.45 "DejaVu Sans", system-ui, Arial, sans-serif; }
+  main { max-width: 860px; margin: 0 auto; padding: 22px 14px 40px; }
+  h1 { font-size: 22px; margin: 0 0 4px; }
+  .sub { color: var(--suave); margin: 0 0 16px; font-size: 13.5px; }
+  h2 { font-size: 16px; margin: 22px 0 8px; border-bottom: 1.5px solid var(--tinta); padding-bottom: 3px; }
+  .cfg { display:flex; flex-wrap:wrap; gap:10px 18px; align-items:end; background:#fff; border:1px solid var(--linha); border-radius:8px; padding:12px; }
+  .cfg label { display:flex; flex-direction:column; font-size:12.5px; color:var(--suave); gap:3px; }
+  input { font: inherit; font-variant-numeric: tabular-nums; padding: 5px 7px; border:1px solid #aaa; border-radius:5px; width: 86px; background:#fff; }
+  input:focus { outline: 2px solid #3a6fb0; border-color:#3a6fb0; }
+  table { width:100%; border-collapse:collapse; background:#fff; border:1px solid var(--linha); border-radius:8px; overflow:hidden; }
+  th, td { padding: 6px 8px; border-bottom:1px solid var(--linha); text-align:left; vertical-align:middle; }
+  th { background:#f0ede5; font-size:12.5px; }
+  td.num, th.num { text-align:right; font-variant-numeric: tabular-nums; white-space:nowrap; }
+  td small { color: var(--suave); }
+  .ok { background: var(--verde); } .atencao { background: var(--amarelo); } .alto { background: var(--vermelho); } .rapido { background: var(--azul); }
+  .veredito { font-size: 17px; font-weight: bold; padding: 12px 14px; border-radius: 8px; border:1px solid var(--linha); background:#fff; margin-top: 10px; }
+  .veredito small { display:block; font-weight:normal; font-size:13.5px; color: var(--suave); margin-top:4px; }
+  ol.cortes { margin: 8px 0 0; padding-left: 22px; }
+  ol.cortes li { margin: 3px 0; }
+  ol.cortes li.usar { font-weight: bold; }
+  ol.cortes li.nao { color: #999; }
+  .nota { font-size: 12.5px; color: var(--suave); margin-top: 8px; }
+  .tag { display:inline-block; font-size:11.5px; padding:1px 6px; border-radius:10px; margin-left:4px; border:1px solid var(--linha); }
+  button { font: inherit; font-size: 13px; padding: 5px 10px; border:1px solid #888; border-radius:5px; background:#fff; cursor:pointer; }
+  @media (max-width: 600px) { .esconde-cel { display:none; } table input { width: 50px; padding:4px 3px; } table { font-size: 13px; } th, td { padding: 5px 4px; } }
+  @media print { body { background:#fff; font-size: 11px; } main { padding: 0; } button { display:none; } }
+</style>
+</head>
+<body>
+<main>
+<h1>Tempos do ensaio: onde a fala cresceu e o que cortar</h1>
+<p class="sub">Digite os tempos ◆ que você anotou na <b>folha do cronômetro</b> (o tempo do cronômetro ao chegar ao fim do slide, como <b>9:15</b>). A página compara com o previsto, mostra o trecho que ficou lento ou rápido e, se passar do limite, diz quais itens da lista de corte da folha resolvem, na ordem da folha. Funciona sem internet. Os tempos ficam guardados só neste navegador.</p>
+
+<div class="cfg">
+  <label>Tempo máximo da defesa<input id="limite" placeholder="ex.: 25:00"></label>
+  <label>Reserva para imprevistos<input id="reserva" value="1:00"></label>
+  <label>Comparar o ensaio de
+    <select id="qual" style="font:inherit;padding:5px;border-radius:5px;border:1px solid #aaa;background:#fff">
+      <option value="a">12/12 (sábado)</option><option value="b">13/12 (domingo)</option>
+    </select></label>
+  <button id="limpar" type="button">Apagar os tempos</button>
+</div>
+<p class="nota">O tempo máximo ainda não foi confirmado com a Fran (a conta antiga falava em 25–30 min). Enquanto não vier, deixe em branco: a página mostra só o ritmo. A reserva é uma sugestão (perguntas que se alongam, um link que demora); mude se quiser.</p>
+
+<h2>1. Os seis ◆</h2>
+<table>
+  <thead><tr><th>Trecho</th><th class="num esconde-cel">Previsto</th><th class="num">◆ previsto</th><th class="num">12/12</th><th class="num">13/12</th><th class="num">Diferença</th></tr></thead>
+  <tbody id="linhas"></tbody>
+  <tfoot><tr><td colspan="6" id="total" style="font-weight:bold"></td></tr></tfoot>
+</table>
+<p class="nota">Cores: <span class="tag ok">até ±30 s</span> <span class="tag atencao">30 s a 1 min</span> <span class="tag alto">mais de 1 min a mais</span> <span class="tag rapido">mais de 30 s a menos</span>. A regra da folha: mais de 1 min num trecho é onde a fala cresceu. Se faltar um ◆ no meio, o trecho seguinte é medido desde o último ◆ anotado. Se o ensaio parou antes do fim, a página projeta o resto no seu ritmo.</p>
+
+<h2>2. O veredito</h2>
+<div id="veredito" class="veredito">Digite pelo menos um ◆.</div>
+
+<h2>3. A lista de corte da folha, na ordem</h2>
+<ol class="cortes" id="cortes"></ol>
+<p class="nota">A ordem é a da folha do cronômetro (de 08/12). Não corte a Katita nem a esporotricose. Se sobrar tempo, o que pode entrar fica a seu critério: as frases da folha dos termos (+ 1:07), o Gatito no slide 26 (+ 0:45), o “30 dias depois” da Katita (+ 0:30), a animação da quimio (+ 1:00), o Argos (+ 0:13).</p>
+
+<p class="nota">Previsto da folha do cronômetro, recontado em 11/12 às 16h41 (total 20:30, cesariana contada, sem o Gatito). Se a ordem dos slides mudar no Canva, esta página precisa ser refeita junto com a folha.</p>
+</main>
+
+<script>
+const TRECHOS = [
+  { nome: "Parte 1: capa a atividades", slides: "1 a 10", ate: 316 },
+  { nome: "Seleção, primeiro dia e Katita", slides: "11 a 13", ate: 541 },
+  { nome: "Criocirurgia a esporotricose", slides: "14 a 19", ate: 874 },
+  { nome: "Fecaloma a cadela de 17 anos", slides: "20 a 24", ate: 1068 },
+  { nome: "Cesariana", slides: "25", um: true, ate: 1120 },
+  { nome: "Dificuldades ao fim", slides: "26 a 30", ate: 1230 },
+];
+const CORTES = [
+  { txt: "Animação da nodulectomia (fica só o slide 18)", s: 40, trecho: 2 },
+  { txt: "Slides 3 e 4 só apontados: “os dados estão aqui”", s: 30, trecho: 0 },
+  { txt: "Slide 16 numa frase: “seringa, e não bolsa”", s: 20, trecho: 2 },
+  { txt: "Cesariana no jeito B (uma frase) em vez de contar", s: 37, trecho: 4 },
+  { txt: "Animação da castração (fica só o slide 17)", s: 50, trecho: 2 },
+  { txt: "Slides 5 a 8 numa frase só", s: 60, trecho: 0 },
+];
+const $ = id => document.getElementById(id);
+function ler(t) {
+  if (!t) return null; t = String(t).trim().replace(",", ":").replace(".", ":").replace("h", ":");
+  if (!t) return null;
+  const p = t.split(":").map(x => x.trim());
+  if (p.some(x => x === "" || isNaN(+x))) return NaN;
+  if (p.length === 1) return Math.round(+p[0] * 60);
+  if (p.length === 2) return (+p[0]) * 60 + (+p[1]);
+  if (p.length === 3) return (+p[0]) * 3600 + (+p[1]) * 60 + (+p[2]);
+  return NaN;
+}
+function fmt(s, sinal) {
+  const neg = s < 0; s = Math.round(Math.abs(s));
+  const r = Math.floor(s / 60) + ":" + String(s % 60).padStart(2, "0");
+  return sinal ? (neg ? "− " : "+ ") + r : (neg ? "− " : "") + r;
+}
+const guarda = {
+  get(k) { try { return localStorage.getItem("tempos-ensaio-" + k); } catch (e) { return null; } },
+  set(k, v) { try { localStorage.setItem("tempos-ensaio-" + k, v); } catch (e) {} },
+};
+function montar() {
+  const tb = $("linhas"); let ant = 0;
+  TRECHOS.forEach((t, i) => {
+    const tr = document.createElement("tr");
+    tr.innerHTML = `<td>${t.nome}<br><small>${t.um ? "slide" : "slides"} ${t.slides}</small></td>
+      <td class="num esconde-cel">${fmt(t.ate - ant)}</td><td class="num">◆ ${fmt(t.ate)}</td>
+      <td class="num"><input data-e="a" data-i="${i}" inputmode="decimal" aria-label="◆ do trecho ${t.slides} em 12/12"></td>
+      <td class="num"><input data-e="b" data-i="${i}" inputmode="decimal" aria-label="◆ do trecho ${t.slides} em 13/12"></td>
+      <td class="num" id="d${i}"></td>`;
+    tb.appendChild(tr); ant = t.ate;
+  });
+  document.querySelectorAll("input").forEach(inp => {
+    const k = inp.id || inp.dataset.e + inp.dataset.i;
+    const v = guarda.get(k); if (v !== null) inp.value = v;
+    inp.addEventListener("input", () => { guarda.set(k, inp.value); calc(); });
+  });
+  const q = guarda.get("qual"); if (q) $("qual").value = q;
+  $("qual").addEventListener("change", () => { guarda.set("qual", $("qual").value); calc(); });
+  $("limpar").addEventListener("click", () => {
+    const bt = $("limpar");
+    if (!bt.dataset.armado) { bt.dataset.armado = "1"; bt.textContent = "Clique de novo para apagar"; setTimeout(() => { delete bt.dataset.armado; bt.textContent = "Apagar os tempos"; }, 4000); return; }
+    delete bt.dataset.armado; bt.textContent = "Apagar os tempos";
+    document.querySelectorAll("input[data-e]").forEach(inp => { inp.value = ""; guarda.set(inp.dataset.e + inp.dataset.i, ""); });
+    calc();
+  });
+}
+function calc() {
+  const e = $("qual").value;
+  const vals = TRECHOS.map((t, i) => ler(document.querySelector(`input[data-e="${e}"][data-i="${i}"]`).value));
+  let ultimoReal = 0, ultimoPrev = 0, ultimoIdx = -1, erro = false, fora = false;
+  TRECHOS.forEach((t, i) => {
+    const cel = $("d" + i); cel.className = "num"; cel.textContent = "";
+    const v = vals[i];
+    if (v === null) return;
+    if (isNaN(v)) { cel.textContent = "tempo inválido"; cel.className = "num alto"; erro = true; return; }
+    if (v <= ultimoReal) { cel.textContent = "menor que o ◆ anterior"; cel.className = "num alto"; erro = true; return; }
+    const d = (v - ultimoReal) - (t.ate - ultimoPrev);
+    cel.textContent = fmt(d, true);
+    cel.className = "num " + (d > 60 ? "alto" : d > 30 ? "atencao" : d < -30 ? "rapido" : "ok");
+    if (d > 60) fora = true;
+    ultimoReal = v; ultimoPrev = t.ate; ultimoIdx = i;
+  });
+  const total = 1230;
+  const ver = $("veredito"), lista = $("cortes");
+  const limite = ler($("limite").value), reserva = ler($("reserva").value) || 0;
+  let projetado = null, txtTotal = "";
+  if (ultimoIdx >= 0) {
+    const ritmo = ultimoReal / ultimoPrev;
+    projetado = ultimoIdx === TRECHOS.length - 1 ? ultimoReal : Math.round(ultimoReal + (total - ultimoPrev) * ritmo);
+    txtTotal = ultimoIdx === TRECHOS.length - 1
+      ? `Total do ensaio: ${fmt(ultimoReal)} (previsto 20:30; ${fmt(ultimoReal - total, true)}).`
+      : `Até o slide ${TRECHOS[ultimoIdx].slides.split(" ").pop()}: ${fmt(ultimoReal)} (previsto ${fmt(ultimoPrev)}). No mesmo ritmo, o total ficaria em cerca de ${fmt(projetado)}.`;
+  }
+  $("total").textContent = txtTotal || "Total previsto: 20:30 (cesariana contada, sem o Gatito).";
+  // lista de corte
+  let falta = 0;
+  if (projetado !== null && limite && !isNaN(limite)) falta = projetado - (limite - reserva);
+  lista.innerHTML = ""; let acum = 0, usados = 0;
+  CORTES.forEach(c => {
+    const li = document.createElement("li");
+    const usar = falta > 0 && acum < falta;
+    if (usar) { acum += c.s; usados++; }
+    li.className = falta > 0 ? (usar ? "usar" : "nao") : "";
+    const lento = $("d" + c.trecho).classList.contains("alto") || $("d" + c.trecho).classList.contains("atencao");
+    li.innerHTML = `${c.txt} <b>− ${fmt(c.s)}</b> <small>(${TRECHOS[c.trecho].um ? "slide" : "slides"} ${TRECHOS[c.trecho].slides}${lento ? ", trecho que ficou lento" : ""})</small>`;
+    lista.appendChild(li);
+  });
+  if (erro) { ver.innerHTML = "Confira os tempos marcados em vermelho na tabela."; return; }
+  if (projetado === null) { ver.innerHTML = "Digite pelo menos um ◆."; return; }
+  if (!limite || isNaN(limite)) {
+    ver.innerHTML = `${txtTotal}<small>Sem o tempo máximo da defesa, só dá para ver o ritmo. ${fora ? "Há trecho com mais de 1 min a mais: a fala cresceu ali (veja a tabela)." : "Nenhum trecho passou de 1 min a mais."}</small>`;
+    return;
+  }
+  const alvo = limite - reserva;
+  if (falta <= 0) {
+    ver.innerHTML = `Cabe: sobram cerca de ${fmt(-falta)} antes do alvo de ${fmt(alvo)}.<small>Alvo = tempo máximo ${fmt(limite)} − reserva ${fmt(reserva)}. Nenhum corte necessário. O que entra na folga é escolha sua (veja a nota abaixo da lista).</small>`;
+  } else if (acum >= falta) {
+    ver.innerHTML = `Passa do alvo em ${fmt(falta)}: os ${usados} primeiros cortes da lista resolvem (− ${fmt(acum)}).<small>Alvo = tempo máximo ${fmt(limite)} − reserva ${fmt(reserva)}. Com esses cortes, o total fica em cerca de ${fmt(projetado - acum)}. Os cortes valem para o ritmo do ensaio; se a fala cresceu num trecho (vermelho na tabela), encurtar a fala ali pode bastar.</small>`;
+  } else {
+    ver.innerHTML = `Passa do alvo em ${fmt(falta)}, e a lista inteira corta só ${fmt(acum)}.<small>Faltam cerca de ${fmt(falta - acum)}. É preciso encurtar a fala nos trechos em vermelho ou decidir outro corte; essa decisão é sua.</small>`;
+  }
+}
+montar(); calc();
+</script>
+</body>
+</html>

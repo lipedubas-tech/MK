@@ -91,6 +91,7 @@ uma entrada no fim deste arquivo (nunca apaga as anteriores).
   - *11/12 13h41: o plano B retestado só com o que a v3 usa (`plano-b/teste-offline.md`): as 3 versões do computador abrem sem internet e os 4 vídeos estão inteiros. Achado: a Katita toca sem parar e a fala narra o parafuso (etapa 4), que o plano "2, 3, 5 e 6" pulava; proposta: etapa 3 até o fim da 6, cerca de 51 s (folha `se-o-link-nao-abrir` e fala do 13). A v3 relida no Canva: as 8 correções na tela continuam por fazer. Falta: os tempos reais dos ensaios.*
   - *11/12 16h41: as folhas de papel com o slide 13 em 51 s (2:34; os marcos ◆ passam a 9:01, 14:34, 17:48, 18:40 e 20:30) no cronômetro, no roteiro do ensaio e na fala; a nota proposta para o Canva no slide 13 corrigida ("etapas 3 a 6"); e a ordem das abas do dia 15 numa linha (checklist e folha `se-o-link-nao-abrir`). Falta: os tempos reais dos ensaios.*
   - *11/12 19h41: o `roteiro-ensaio-12-12` e o `checklist-vespera` conferidos entre si: uma tabela só com as 7 folhas (o que imprimir hoje, quantas cópias, quando usar) e o que levar no sábado e no dia 15; o roteiro refeito em uma página (Katita da etapa 3, verso da emergência, ordem das abas no domingo); três números velhos corrigidos (fala do 13, 48 → 51 s; links 3D, 2:35 → 2:39; slide 30 da colagem). Falta: os tempos reais dos ensaios.*
+  - *11/12 22h41: a conta dos tempos pronta para o ensaio de sábado (`ensaio/tempos-do-ensaio.html`, também numa página privada no claude.ai, para o celular): com os 6 ◆, mostra o trecho lento ou rápido, projeta o total e, com o tempo máximo, quantos itens da lista de corte resolvem. Falta: os tempos reais dos ensaios e o tempo da Fran.*
 - [ ] **Montar os slides definitivos (depois do coelho, do site e do filhote, decisão de 26/11).** Um bloco por execução, em PR em rascunho, seguindo o roteiro e o protótipo. Não começar antes de o Felipe liberar.
 
 ## Registro das execuções
@@ -1495,3 +1496,23 @@ Sem commit novo no branch principal desde as 16h41 (o último é o merge do PR l
 **PR:** lipedubas-tech/MK#163 (só `estagio/defesa/`, juntado).
 
 **Próxima sugestão (22h41):** se a Cláudia ou a Fran responderem, registrar as confirmações e atualizar as folhas. Se não, preparar a chegada dos tempos do ensaio (o bloco 4 do roteiro já diz o que anotar): uma tabela pronta em `ensaio/` que, com os 6 tempos ◆ do sábado, mostra onde a fala ficou lenta ou rápida em relação ao previsto e qual item da lista de corte aplicar.
+
+### 11/12/2026 — 22h41
+
+Sem commit novo no branch principal desde as 19h41 (o último é o merge do PR lipedubas-tech/MK#163). Os PRs abertos são os mesmos (#1, #125, #127, #129). Nenhum e-mail novo seu, e as respostas da Cláudia e da Fran ainda não chegaram, então esta execução fez a sugestão anterior: preparar a chegada dos tempos do ensaio.
+
+**Feito:**
+- **`ensaio/tempos-do-ensaio.html`**, uma página que abre no navegador sem internet. Você digita os 6 tempos ◆ da folha do cronômetro (sábado e domingo em colunas separadas) e ela mostra, para cada trecho (slides 1–10, 11–13, 14–19, 20–24, 25, 26–30), a diferença em relação ao previsto, em cores (a regra da folha: mais de 1 min a mais é onde a fala cresceu). Se o ensaio parou antes do fim, projeta o total no seu ritmo. Com o tempo máximo da defesa e uma reserva (1 min sugerido, editável), diz se cabe, quantos itens da lista de corte da folha resolvem, na ordem da folha, e marca os cortes que caem num trecho que ficou lento. Se a lista inteira não bastar, diz quanto falta e deixa a decisão com você. A folga não é preenchida: o que entra (termos, Gatito, "30 dias depois", quimio, Argos) é escolha sua.
+- Os marcos e os cortes são os da folha do cronômetro de 11/12, 16h41 (5:16, 9:01, 14:34, 17:48, 18:40, 20:30; cortes somando 3:57, o que dá os 16 min 30 s da folha). Testada com tempos de exemplo (cabe, passa e a lista resolve, passa e não resolve, ensaio parado no slide 19), no computador e na largura de um celular, sem erros; os tempos ficam guardados no navegador.
+- **Também publicada como página privada no claude.ai** (só você vê; https://claude.ai/artifact/Met38KQBP2LV2BqQwaq7ws), para usar no celular logo depois do ensaio.
+- **`ensaio/checklist-vespera.md`:** uma nota sobre a página. Não precisa imprimir.
+- Nada foi alterado no Canva, nos slides, nas folhas de papel, nas animações, nos vídeos, no código ou nas informações puras.
+
+**Perguntas para o Felipe:**
+- O tempo máximo da defesa (com a Fran) é o número que a página precisa para dizer o que cortar. Já tem?
+- Quem faz a banca de mentira no sábado? Depois do ensaio, mande uma foto da folha do cronômetro (ou digite os ◆ na página).
+- Continuam abertas: o link do slide 13 (chatgpt.site) com o botão da etapa 3, regravar o vídeo da Katita, os três gatinhos e o filhote com parvo, a origem do modelo 3D do cão, a autorização das fotos, 02/11 ou 20/11 (as 216 h), a terceira sessão da cadela de 17 anos, a fonte dos slides 6 a 8, a legenda do 27, "Dra." e a banca, as frases dos termos, juntar os PRs #127 e #129.
+
+**PR:** lipedubas-tech/MK#PRNUM (só `estagio/defesa/`, juntado).
+
+**Próxima sugestão (12/12, 7h41, dia do primeiro ensaio):** se a Cláudia ou a Fran responderem, registrar as confirmações e atualizar as folhas. Se não, uma leitura final, de manhã, do que você leva para o ensaio (roteiro, cronômetro, termos, emergência frente e verso, *Se o link não abrir*): conferir que os números batem entre as cinco folhas e que nenhuma tem pendência velha. Se os tempos do sábado chegarem, refazer a conta com eles.
