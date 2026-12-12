@@ -1558,3 +1558,30 @@ Sem commit novo no branch principal desde as 7h41 (o último é o merge do PR li
 **PR:** lipedubas-tech/MK#166 (só `estagio/defesa/`, juntado).
 
 **Próxima sugestão (13h41):** se os tempos do ensaio ou as escolhas chegarem, preencher o JSON, gerar a folha do dia e fazer as mudanças de `depois-do-ensaio.md`. Se não, reler a v3 no Canva (somente leitura) para ver se alguma das 8 correções na tela foi feita, e conferir se a ordem dos slides continua a mesma da base do script.
+
+### 12/12/2026 — 13h41
+
+Sem commit novo no branch principal desde as 10h41 (o último é o merge do PR lipedubas-tech/MK#166). Os PRs abertos são os mesmos (#1, #125, #127, #129). Nenhum e-mail novo seu, e as respostas da Cláudia e da Fran ainda não chegaram. Esta execução fez a sugestão anterior (reler a v3 no Canva, somente leitura) e **achou a v3 mudada: você a salvou hoje às 13h13**.
+
+**O que mudou no Canva:**
+- **31 slides:** entrou o **slide 30, o Gatito** (quatro fotos, "Figura 45 – O Gatito no gatil" e o "Obrigado!!"), e a **colagem passou a 31**. O slide 30 não tem nota do apresentador. A ordem de 1 a 29 é a mesma.
+- **Legendas "Figura 1" a "Figura 46"** com "Fonte" em todas as imagens (numeradas em sequência, conferido).
+- **Slide 12:** a foto do São Francisco de Assis. **Slide 13:** os dois raios-X (26/10 antes, 29/10 depois).
+- **Slide 27:** "Figura 44 – Ulisses e Argos, de Briton Riviere (1885)" e "Fonte: RIVIERE, Briton. Ulisses e Argos. 1885." Mudou o formato; o nome continua sem acento e o ano é o mesmo.
+- Das 8 correções na tela, **nenhuma foi resolvida** (capa com "[a confirmar]" e "Dra.", fontes dos slides 6 a 8, "27/11" e "três sessões" nos slides 11 e 24, "À Minha mãe").
+
+**Feito (só em `estagio/defesa/ensaio/`):**
+- **A conta do tempo com 31 slides.** O Gatito, que era um acréscimo de 0:45 no slide 26, virou o slide 30 com os mesmos 0:45 (estimativa; a fala é sua). Total: **21:15**; os cinco primeiros ◆ não mudam, o último passa a "fim do slide 31, 21:15"; cortando tudo, cerca de 17 min 15 s. Refeitos: `folha-cronometro-v3.html` e `.pdf`, `roteiro-ensaio-12-12.html` e `.pdf`, `tempos-do-ensaio.html` (testada, sem erros), `gerar-folha-dia15.py` e `folha-dia15-escolhas.json` ("gatito" saiu dos extras) e a `folha-cronometro-dia15` (rascunho, 21:15). Tabela de `ensaio-canva-v3.md` com a linha nova.
+- **`correcoes-na-tela-v3.html` e `.pdf`:** a releitura de hoje, 31 slides, o 27 no formato novo, uma linha nova opcional (slide 26, "Acompanhar a rotina intensa," com vírgula solta) e o slide 30 sem nota.
+- **`checklist-vespera.md`, `depois-do-ensaio.md`, `perguntas-da-professora-talita.md`:** notas (o São Francisco agora está no slide 12, então a pergunta da professora Talita fica mais provável; a resposta preparada continua valendo).
+- Todos os PDFs conferidos em uma página. Nada foi alterado no Canva, nas animações, nos vídeos, no código fora de `estagio/defesa/` ou nas informações puras.
+
+**Perguntas para o Felipe:**
+- O slide do Gatito ficou depois dos agradecimentos, com o "Obrigado!!". Quanto tempo você fala nele? (a conta usa 0:45) O PR #129 (slide do Gatito com seis fotos) pode ser fechado, já que o slide entrou do seu jeito?
+- As notas do slide 7 dizem que as três fotos (recepção, espera e pesagem, pet shop) são da Yasmin; a folha só apontava a de espera e pesagem. As três ficam com "Fonte: O autor"?
+- Se já imprimiu a folha do cronômetro: só o último ◆ muda (20:30 → 21:15).
+- Continuam abertas: os tempos do ensaio de hoje, o tempo máximo (Fran), o jeito da cesariana e os cortes, o link do slide 13 com o botão da etapa 3, regravar o vídeo da Katita, os três gatinhos e o filhote com parvo, a origem do modelo 3D do cão, a autorização das fotos, 02/11 ou 20/11 (as 216 h), a terceira sessão da cadela de 17 anos, a fonte dos slides 6 a 8, a legenda do 27, "Dra." e a banca, juntar os PRs #127 e #129.
+
+**PR:** (a preencher)
+
+**Próxima sugestão (16h41):** se os tempos do ensaio ou as escolhas chegarem, preencher o JSON, gerar a folha do dia e fazer as mudanças de `depois-do-ensaio.md`. Se não, rever as notas propostas em `notas-apresentador-v3.md` à luz das legendas "Figura N" (a fala pode citar a figura?) e preparar uma nota curta para o slide 30, só com o tempo e a deixa (sem escrever a sua fala).

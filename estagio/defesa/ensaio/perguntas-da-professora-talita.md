@@ -48,3 +48,5 @@
 
 - A frase do slide 27 ("por que essa imagem?") é sua. Quer que ela entre na folha de emergência quando você decidir?
 - Você sabe o sobrenome da professora Talita e quem mais está na banca? (pergunta antiga do simulado)
+
+> **Atualização de 12/12/2026, às 13h41.** A frase "São Francisco não está na v3" deixou de valer: desde 12/12 o **slide 12 (O primeiro dia)** mostra a foto "Figura 22 – São Francisco de Assis, na clínica". Com a professora Talita na banca, a pergunta sobre ele fica mais provável; a resposta preparada acima continua a mesma.

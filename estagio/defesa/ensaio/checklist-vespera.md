@@ -246,3 +246,12 @@ As folhas de papel foram aparecendo em atualizações separadas (09/12, 10/12 e 
 **Atualização de 12/12, 7h41 (manhã do ensaio):** as folhas que você leva hoje (roteiro, cronômetro, termos, emergência frente e verso, *Se o link não abrir*) foram conferidas entre si e com a página `tempos-do-ensaio.html`: nenhum número em desacordo. Pode usar as que já imprimiu. Detalhes em `conferencia-respostas-ensaio.md`, parte 9.
 
 **Atualização de 12/12, 10h41:** a cópia limpa do cronômetro para o dia 15 agora é uma folha própria, `folha-cronometro-dia15.pdf`, gerada a partir das escolhas que você fizer depois dos ensaios (`depois-do-ensaio.md`). Ela tem, em cada ◆, o horário de atraso e o que tirar dali para a frente. Hoje ela sai marcada **RASCUNHO**: não imprima até as escolhas chegarem. Se nada chegar até segunda, imprima a `folha-cronometro-v3.pdf` limpa, como estava previsto.
+
+## Atualização de 12/12/2026, às 13h41: a v3 passou a 31 slides
+
+Lido no Canva (somente leitura): a v3 foi salva hoje às 13h13 com **31 slides**. Entrou o **slide 30, o Gatito** (quatro fotos, "Figura 45 – O Gatito no gatil" e o "Obrigado!!"), e a **colagem passou a 31**. Também apareceram legendas "Figura 1" a "Figura 46" com "Fonte" em todas as imagens, a foto do **São Francisco** no slide 12 e os **dois raios-X** (antes e depois) no slide 13. A ordem de 1 a 29 não mudou, e os links continuam os mesmos quatro.
+
+- **O que foi refeito:** `folha-cronometro-v3` (31 linhas; total **21:15**, com 0:45 estimados para o Gatito; o 6º ◆ agora é o fim do slide 31), `roteiro-ensaio-12-12` (o marco final), `tempos-do-ensaio.html`, `gerar-folha-dia15.py` e a folha do dia 15 (rascunho), `correcoes-na-tela-v3` e a tabela de `ensaio-canva-v3.md`. Os PDFs continuam em uma página.
+- **Se você já imprimiu a folha do cronômetro:** some 0:45 só no último ◆ (20:30 → 21:15) e anote o Gatito entre o 29 e a colagem. Os outros cinco ◆ não mudam.
+- **Na seção "Privacidade":** a colagem agora é o **slide 31**. As fotos do Gatito mostram o seu rosto; nenhuma tem tutor ou tela.
+- As folhas dos termos, de emergência e *Se o link não abrir* não dependem dessa mudança.
