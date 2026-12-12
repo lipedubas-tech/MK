@@ -236,3 +236,9 @@ As folhas de papel foram aparecendo em atualizações separadas (09/12, 10/12 e 
 **Para levar:**
 - **Sábado:** roteiro, cronômetro, as 2 folhas dos termos, o rascunho da emergência, o verso já respondido, *Se o link não abrir*, caneta e celular para o cronômetro.
 - **Terça, 15/12:** cronômetro limpo, emergência (frente e verso) no bolso, *Se o link não abrir* ao lado do computador, o pendrive (PDF e PPTX da v3, as pastas e os 4 vídeos, ver "Material" acima), água.
+
+## Atualização de 11/12/2026, às 22h41: a conta dos tempos depois do ensaio
+
+- **`ensaio/tempos-do-ensaio.html`** (abre no navegador, sem internet; também publicada como página privada no claude.ai, para abrir no celular): depois do ensaio de sábado, digite os 6 tempos ◆ da folha do cronômetro. A página mostra a diferença de cada trecho em relação ao previsto (verde até ±30 s; amarelo de 30 s a 1 min; vermelho acima de 1 min a mais; azul mais de 30 s a menos), projeta o total se o ensaio parou no meio e, com o tempo máximo da defesa, diz quantos itens da lista de corte da folha resolvem, na ordem da folha. O domingo tem a sua coluna.
+- O tempo máximo fica em branco até a Fran confirmar. A reserva de 1 min é sugestão; mude se quiser.
+- Não precisa imprimir.
