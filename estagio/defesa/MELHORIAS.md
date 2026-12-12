@@ -1582,6 +1582,6 @@ Sem commit novo no branch principal desde as 10h41 (o último é o merge do PR l
 - Se já imprimiu a folha do cronômetro: só o último ◆ muda (20:30 → 21:15).
 - Continuam abertas: os tempos do ensaio de hoje, o tempo máximo (Fran), o jeito da cesariana e os cortes, o link do slide 13 com o botão da etapa 3, regravar o vídeo da Katita, os três gatinhos e o filhote com parvo, a origem do modelo 3D do cão, a autorização das fotos, 02/11 ou 20/11 (as 216 h), a terceira sessão da cadela de 17 anos, a fonte dos slides 6 a 8, a legenda do 27, "Dra." e a banca, juntar os PRs #127 e #129.
 
-**PR:** (a preencher)
+**PR:** lipedubas-tech/MK#167 (só `estagio/defesa/`, juntado).
 
 **Próxima sugestão (16h41):** se os tempos do ensaio ou as escolhas chegarem, preencher o JSON, gerar a folha do dia e fazer as mudanças de `depois-do-ensaio.md`. Se não, rever as notas propostas em `notas-apresentador-v3.md` à luz das legendas "Figura N" (a fala pode citar a figura?) e preparar uma nota curta para o slide 30, só com o tempo e a deixa (sem escrever a sua fala).
