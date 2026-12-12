@@ -266,3 +266,33 @@ frente tem pergunta no simulado. O que faltava era o outro lado: perguntas do si
 **Arquivo novo:** `ensaio/respostas-de-emergencia-verso.html` e `.pdf` (uma página A4, conferida em tons de
 cinza), para imprimir no verso da folha de emergência. A frente não mudou. Nada clínico novo: as respostas são
 do simulado e do diário, e o que não está registrado ficou **[a confirmar]** ou cai na frase 3 da frente.
+
+## Parte 9 — as folhas do ensaio conferidas entre si, na manhã do ensaio (12/12/2026, 7h41)
+
+Leitura final do que o Felipe leva ao ensaio de hoje: roteiro, cronômetro, termos, emergência (frente e verso) e
+*Se o link não abrir*, mais a página `tempos-do-ensaio.html`. Os PDFs foram lidos como texto e comparados com os
+HTMLs (cada par saiu do mesmo commit: os PDFs são os da versão mais nova). **Resultado: nenhum número em
+desacordo e nenhuma folha precisa ser refeita.** Pode imprimir e levar as do branch principal como estão.
+
+| O que foi conferido | Onde aparece | Confere? |
+|---|---|---|
+| Os 30 tempos do cronômetro somados de novo | cronômetro (coluna "Acumulado") | sim: 5:16, 9:01, 14:34, 17:48, 18:40, 20:30 |
+| Os 6 marcos ◆ | cronômetro, roteiro (bloco 2), `tempos-do-ensaio.html` (316, 541, 874, 1068, 1120 e 1230 s), `ensaio-canva-v3.md` | sim, nos quatro |
+| A lista de corte (40 + 30 + 20 + 37 + 50 + 60 s = 3:57 → cerca de 16 min 30 s) | cronômetro, `tempos-do-ensaio.html` | sim, mesma ordem e mesmos valores |
+| Cesariana: jeito A 0:52, B 0:15 (corte de 0:37) | cronômetro (slide 25 e lista de corte) | sim |
+| Slide 13: etapa 3 até o fim da 6, cerca de 51 s; 15 s para o link travado | cronômetro, roteiro (bloco 2), *Se o link não abrir* | sim |
+| Slide 18: 27 s de animação + 15 s = 1:06 no slide | cronômetro, `ensaio-canva-v3.md`, *Se o link não abrir* (cenas 3, 5 e 7) | sim |
+| Frases dos termos: 9 linhas = 67 s; mínimo (fluidoterapia, côndilos, parvovirose) = 24 s | folha dos termos, cronômetro ("+ 1:07"), roteiro (bloco 1) | sim |
+| As 6 perguntas da banca de mentira (slides 10, 13, 19, 25, 26 e 27) | roteiro (bloco 3) e folha de emergência (frente) | todas têm linha na frente |
+| As sessões da cadela de 17 anos (o diário registra 29/10 e 25/11) | termos (slide 10), emergência (slide 24) | sim |
+| A ordem das abas do dia 15 | roteiro (domingo), *Se o link não abrir* (rodapé), `checklist-vespera.md` | sim |
+| As 8 páginas para imprimir | `checklist-vespera.md` (tabela de 11/12) | sim: 2 + 2 + 1 + 1 + 1 + 1 |
+| Três fatos clínicos das folhas, de volta ao diário | Katita "mais de 4 horas" e parafuso intercondilar; três fetos mumificados (17/11); o Gatito, alta para o gatil e parada em 03/12 | sim, como registrados |
+
+**Uma diferença pequena, que não muda nada:** no rodapé de *Se o link não abrir*, o corte do slide 18 com a saída 3
+aparece como "cerca de −25 s"; a conta dá −27 s (66 s do slide menos 42 s da animação, mais os 15 s da fala de
+saída). Está dentro do "cerca de" e não justifica reimprimir.
+
+**Pendências que continuam nas folhas, de propósito** (não são velhas: esperam resposta): o tempo da defesa (Fran);
+os **[a confirmar]** da emergência; os vídeos do plano B no PR #127; o ano da pintura do slide 27. Se alguma resposta
+chegar antes de segunda, risque à mão ou peça a folha nova.
