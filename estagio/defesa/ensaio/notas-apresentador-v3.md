@@ -151,3 +151,59 @@ A conta da folha `ensaio-canva-v3.md` (cerca de 19 min) muda assim:
 **Total novo: cerca de 20 min** (com a cesariana contada e sem o Gatito) ou **cerca de 21 min** (com os dois). Continua cabendo em 25–30 min. Se o tempo for de 20 min, use a lista de corte da folha do ensaio.
 
 **Marco novo para o cronômetro:** no slide 25 (cesariana), anote o tempo. Pela conta, cerca de 18 min 20 s.
+
+## 4. Atualização de 12/12/2026, 16h41: as legendas "Figura N" e o slide 30
+
+> Lido no Canva (somente leitura, nada foi alterado): a v3 foi salva de novo às **13h42** de 12/12, depois da leitura das 13h41. O texto dos 31 slides é o mesmo daquela leitura. **As notas do apresentador continuam as de 07/12**: nenhuma das propostas acima foi colada, e os slides 30 (Gatito) e 31 (colagem) não têm nota.
+
+### Onde está cada figura
+
+Para quando a banca disser "na Figura 23…" ou quando você quiser achar uma foto rápido:
+
+| Slide | Figuras | Slide | Figuras |
+|---|---|---|---|
+| 2 Histórico | 1 (fachada) | 16 Quimio: a aplicação | 29 |
+| 5 Consultas e exames | 2 a 4 | 17 Castrações | 30 (sutura), 31 (a gata depois, 17/11) |
+| 6 Cirurgia e cuidados | 5 a 7 | 18 Nodulectomia | 32 a 35 |
+| 7 Recepção e apoio | 8 a 10 | 19 Esporotricose | 36 (os dois gatos) |
+| 8 Ambientes clínicos | 11 a 13 | 20 Fecaloma | 37 |
+| 9 Equipamentos | 14 a 19 | 21 Filhotes | 38 |
+| 10 Atividades | 20 | 22 Parvovirose | 39 |
+| 11 Seleção de casos | 21 | 23 Coelho | 40 |
+| 12 O primeiro dia | 22 (São Francisco) | 24 Cadela de 17 anos | 41 |
+| 13 Katita | 23 (26/10, em cima), 24 (29/10, embaixo) | 25 Cesariana | 42 |
+| 14 Criocirurgia | 25, 26 | 26 Dificuldades | 43 |
+| 15 Quimioterapia | 27, 28 | 27 Considerações finais | 44 (Argos) |
+| | | 30 Gatito | 45 |
+| | | 31 Colagem | 46 |
+
+As 46 estão numeradas em sequência, sem pular nem repetir (conferido no texto do Canva).
+
+**A fala precisa citar a figura?** Não é obrigatório, e citar todas custa tempo (são 46). Sugestão: não dizer o número na fala; apontar para a imagem ("aqui em cima", "nesta foto") e usar a tabela acima só se a banca citar uma figura. **[decisão sua]**
+
+### As notas que falam de fotos: batem com as legendas?
+
+- **12 (O primeiro dia):** a nota atual ("De propósito, sem foto de animal morto") continua certa; a foto agora é o São Francisco (Figura 22). Se a professora Talita perguntar, a resposta preparada está em `perguntas-da-professora-talita.md`.
+- **13 (Katita):** a proposta da seção 2 ("No raio-X de cima, de 26/10… Embaixo, o raio-X depois da cirurgia, de 29/10") **bate** com a tela: Figura 23 em cima, Figura 24 embaixo. A nota atual ("Este é o desenho de como o osso rachou") continua errada: é a primeira a colar.
+- **17 (Castrações):** a nota atual diz "A foto mostra a etapa da sutura", mas agora são duas. Troca mínima, se quiser: "Em cima, a sutura; embaixo, a gata depois da cirurgia, no mesmo dia."
+- **18 (Nodulectomia):** a nota ("a retirada em uma peça e o fechamento da pele") bate com as Figuras 33 e 35. Sem mudança.
+- **19 (Esporotricose):** a Figura 36 junta os dois gatos; a nota fala dos dois. Sem mudança.
+- **9, 14, 15, 16, 20 a 24, 26:** as notas não dependem da ordem das fotos. Sem mudança.
+- **27:** a legenda nova ("Ulisses e Argos, de Briton Riviere (1885)") continua com as duas dúvidas da conferência de 07/12: o acento (Rivière) e a data (1873 ou 1885, nenhuma confirmada por um acervo). **[decisão sua]**
+- **6 a 8:** as Figuras 7, 8 a 10 e 13 dizem "Fonte: O autor, 2026", mas as notas dizem que são da defesa da Yasmin (2025). Continua a pergunta das 13h41. **[decisão sua]**
+
+### Proposta de nota para o slide 30 (o Gatito)
+
+A fala é sua: este bloco **não** a escreve. Só põe na nota o tempo, as deixas e os fatos do seu próprio material, para você não precisar lembrar de nada além da história.
+
+> [Slide 30. A fala é minha.]
+> Entra depois dos agradecimentos (slide 29). Tempo na conta: cerca de 45 s (estimativa; trocar pelo tempo do ensaio).
+> Do meu material, se eu quiser usar: gato de rua branco, do Gatil dos resgatados; internado em 29/10, o meu segundo dia; eu punha a mão debaixo do vidro da baia e ele vinha se esfregar; teve alta e voltou ao gatil; fui visitá-lo umas três vezes, e na primeira ele me reconheceu; voltou em 03/12 com parada cardíaca e não resistiu.
+> Se perguntarem a causa: "Isso eu não sei; a equipe não chegou a me explicar." [a confirmar com a Cláudia]
+> Saída: "Obrigado!" e passar para o 31 (colagem).
+
+**Privacidade:** as quatro fotos são do gatil e só mostram o seu rosto. A foto 08 de `fotos/gatito/`, que mostra parte do rosto de uma moça, **não** está no slide. As do último dia (09 e 10) também não.
+
+**Duas perguntas que só você responde:**
+- Hoje a ordem é 28 "Dúvidas e perguntas?", 29 Agradecimentos, 30 Gatito com "Obrigado!!", 31 colagem. A banca vai entender o 28 como o momento das perguntas e interromper ali? Se a ideia é falar do Gatito antes das perguntas, talvez o 28 vá para o fim. **[decisão sua]**
+- Quer avisar a banca antes, como na cesariana ("ele morreu no fim do estágio")? **[decisão sua]**

@@ -1585,3 +1585,22 @@ Sem commit novo no branch principal desde as 10h41 (o último é o merge do PR l
 **PR:** lipedubas-tech/MK#167 (só `estagio/defesa/`, juntado).
 
 **Próxima sugestão (16h41):** se os tempos do ensaio ou as escolhas chegarem, preencher o JSON, gerar a folha do dia e fazer as mudanças de `depois-do-ensaio.md`. Se não, rever as notas propostas em `notas-apresentador-v3.md` à luz das legendas "Figura N" (a fala pode citar a figura?) e preparar uma nota curta para o slide 30, só com o tempo e a deixa (sem escrever a sua fala).
+
+### 12/12/2026 — 16h41
+
+Sem commit novo no branch principal desde as 13h41 (o último é o merge do PR lipedubas-tech/MK#167). Os PRs abertos são os mesmos (#1, #125, #127, #129). Nenhum e-mail novo seu, e os tempos do ensaio ainda não chegaram. No Canva (somente leitura), a v3 foi salva de novo às 13h42, mas o texto dos 31 slides é o mesmo da leitura das 13h41 e as notas do apresentador continuam as de 07/12. Esta execução fez a sugestão anterior.
+
+**Feito (só em `estagio/defesa/ensaio/`):**
+- **`notas-apresentador-v3.md`, seção 4 (nova):** a tabela de onde está cada figura (1 a 46, por slide; conferido que estão em sequência); as notas que falam de fotos conferidas com as legendas novas (a proposta do slide 13 bate com a tela, Figura 23 em cima e 24 embaixo; a nota atual do 17 fala de "a foto" e agora são duas, com uma troca mínima; 12, 18 e 19 sem mudança); a sugestão de não dizer o número da figura na fala **[decisão sua]**; e uma **proposta de nota para o slide 30 (Gatito)** só com o tempo (0:45), as deixas e os fatos do seu próprio texto de 03/12, sem escrever a sua fala.
+- **Privacidade do slide 30 conferida:** as quatro fotos são do gatil e só mostram o seu rosto; a foto 08 (com parte do rosto de uma moça) e as do último dia não estão no slide.
+- **`ensaio/checklist-vespera.md`:** uma nota. Nada para imprimir.
+- Nada foi alterado no Canva, nas folhas de papel, nas animações, nos vídeos, no código ou nas informações puras.
+
+**Perguntas para o Felipe:**
+- Os tempos do ensaio de hoje (os 6 ◆, uma foto da folha basta), os ✗ da banca de mentira e as palavras que fizeram a mão subir.
+- A ordem do fim: 28 "Dúvidas e perguntas?", 29 Agradecimentos, 30 Gatito com "Obrigado!!", 31 colagem. A banca pode começar a perguntar já no 28. Quer o 28 no fim? E avisa a banca antes de falar do Gatito?
+- Continuam abertas: o tempo máximo (Fran), o jeito da cesariana e os cortes, as Figuras 7 a 10 e 13 com "Fonte: O autor" (são da Yasmin), a legenda do 27 (Rivière, 1873 ou 1885), o link do slide 13 com o botão da etapa 3, regravar o vídeo da Katita, os três gatinhos e o filhote com parvo, a origem do modelo 3D do cão, a autorização das fotos, 02/11 ou 20/11 (as 216 h), a terceira sessão da cadela de 17 anos, "Dra." e a banca, fechar o PR #129 e juntar o #127.
+
+**PR:** lipedubas-tech/MK#168 (só `estagio/defesa/`, juntado).
+
+**Próxima sugestão (19h41):** se os tempos do ensaio ou as escolhas chegarem, preencher o JSON, gerar a folha do dia e fazer as mudanças de `depois-do-ensaio.md`. Se não, juntar num arquivo só, em ordem de slide, **as notas prontas para colar** (o texto final de cada proposta, sem as explicações), para você colar no Canva em 10 minutos no domingo; as que dependem de decisão sua ficam com as opções lado a lado.
