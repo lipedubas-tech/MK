@@ -1663,6 +1663,6 @@ Sem commit novo no branch principal desde as 22h41 (o último é o merge do PR l
 - Slide 24: duas ou três sessões? Slide 4: 9h ou 8h? O tempo máximo e a banca (Fran)?
 - Continuam abertas: a ordem do fim (28 antes do Gatito?), a fonte das Figuras 7 a 10 e 13, a legenda do 27, regravar o vídeo da Katita, a autorização das fotos, fechar o PR #129 e juntar o #127.
 
-**PR:** lipedubas-tech/MK#PRNUM (só `estagio/defesa/`, juntado).
+**PR:** lipedubas-tech/MK#171 (só `estagio/defesa/`, juntado).
 
 **Próxima sugestão (10h41):** se os tempos ou as escolhas chegarem, preencher o JSON, gerar a folha do dia e fazer as mudanças de `depois-do-ensaio.md`. Se não, reler a v3 no Canva para ver se as correções ou as notas entraram (e marcar o que já foi em `correcoes-na-tela-v3` e `notas-para-colar-v3.md`), e deixar pronta a folha de emergência final de segunda (conferir que as saídas seguras e a v3 de 31 slides batem com ela).
