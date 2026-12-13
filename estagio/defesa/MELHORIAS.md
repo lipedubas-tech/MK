@@ -1666,3 +1666,26 @@ Sem commit novo no branch principal desde as 22h41 (o último é o merge do PR l
 **PR:** lipedubas-tech/MK#171 (só `estagio/defesa/`, juntado).
 
 **Próxima sugestão (10h41):** se os tempos ou as escolhas chegarem, preencher o JSON, gerar a folha do dia e fazer as mudanças de `depois-do-ensaio.md`. Se não, reler a v3 no Canva para ver se as correções ou as notas entraram (e marcar o que já foi em `correcoes-na-tela-v3` e `notas-para-colar-v3.md`), e deixar pronta a folha de emergência final de segunda (conferir que as saídas seguras e a v3 de 31 slides batem com ela).
+
+### 13/12/2026 — 10h41
+
+Sem commit novo no branch principal desde as 7h41 (o último é o merge do PR lipedubas-tech/MK#171). Os PRs abertos são os mesmos (#1, #125, #127, #129). Nenhum e-mail novo seu, e os tempos do ensaio de sábado não chegaram. No Canva (somente leitura, 10h41), a v3 tem 31 slides e o texto na tela e as notas do apresentador são os mesmos de 12/12 (notas de 07/12; 30 e 31 sem nota): **nenhuma das 8 correções na tela e nenhuma nota proposta entrou ainda**, então nada foi marcado como feito em `correcoes-na-tela-v3` nem em `notas-para-colar-v3.md`. Esta execução fez a segunda parte da sugestão anterior: conferir as folhas de emergência com a v3 de 31 slides.
+
+**Feito (só em `estagio/defesa/ensaio/`):**
+- **`respostas-de-emergencia.html` e `.pdf` (frente):** "30 slides" passou a 31; a pergunta "E o Gatito? Do que ele morreu?" saiu do slide 26 e foi para o **30**, onde o Gatito está agora (mesma resposta). Rodapé com a data da conferência. Uma página, conferida em imagem.
+- **`respostas-de-emergencia-verso.html` e `.pdf`:** linha nova do **slide 12**, "Por que São Francisco?" (professora Talita), com a resposta curta que já estava em `perguntas-da-professora-talita.md` (só fatos com fonte; nada novo). Ficou no verso porque na frente passava de uma página. Uma página, conferida em imagem.
+- **`se-o-link-nao-abrir`:** conferida sem mudança. Os links da v3 são os mesmos (13 site de fora do GitHub; 17 e 18 htmlpreview no commit 44875d5, que tem os dois trechos `#castracao` e `#nodulectomia`; 26 Site). As três versões do computador (`katita-offline.html`, `osh-3d.html`, `animacao-nodulectomia/index.html`) estão no branch principal; os três vídeos do plano B continuam **só no PR #127**.
+- **`checklist-vespera.md`:** uma nota. Nada para reimprimir obrigatoriamente.
+- Nada foi alterado no Canva, nas animações, nos vídeos, no código ou nas informações puras.
+
+**Achado para você decidir:** a linha "Essas fotos da clínica são suas?" (slides 2, 6–8) responde "espera, banho e tosa e sala de cirurgia são da Yasmin", mas a nota do slide 7 diz que as três fotos dele são dela, e a nota do slide 2 diz o mesmo da fachada; na tela, todas dizem "Fonte: O autor". Não mudei a resposta: depende da sua escolha da fonte (pergunta já aberta). **[decisão sua]**
+
+**Perguntas para o Felipe:**
+- O ensaio de sábado aconteceu? Se sim, os 6 tempos ◆ (uma foto da folha basta). Mande até as 19h de hoje para a folha do dia 15 sair a tempo.
+- As escolhas para a folha do dia 15: o jeito da cesariana, os cortes, os acréscimos, os termos.
+- As fotos da Yasmin: quais exatamente (fachada, recepção, espera, pet shop, banho e tosa, sala de cirurgia) e que fonte na tela?
+- Continuam abertas: slide 24 (duas ou três sessões), slide 4 (9h ou 8h), o tempo máximo e a banca (Fran), a ordem do fim (28 antes do Gatito?), a legenda do 27, regravar o vídeo da Katita, a autorização das fotos, fechar o PR #129 e juntar o #127 (para os vídeos irem ao pendrive a partir do branch principal).
+
+**PR:** lipedubas-tech/MK#172 (só `estagio/defesa/`, juntado).
+
+**Próxima sugestão (13h41):** se os tempos ou as escolhas chegarem, preencher o JSON, gerar a folha do dia e fazer as mudanças de `depois-do-ensaio.md`. Se não, reler a v3 no Canva (marcar o que entrou) e montar a lista final do pendrive de segunda com os caminhos exatos de cada arquivo (versões do computador, vídeos do PR #127, PDFs das três folhas), conferindo que cada um abre direto do disco.
