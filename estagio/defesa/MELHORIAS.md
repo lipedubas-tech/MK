@@ -1728,6 +1728,6 @@ Sem commit novo no branch principal desde as 13h41 (o último é o merge do PR l
 - Slide 24: duas ou três sessões, e até 25 ou 27/11? Slide 4: 9h ou 8h? O tempo máximo e a banca (Fran)?
 - Continuam abertas: as fotos da Yasmin e a fonte na tela, a ordem do fim, a legenda do 27, regravar o vídeo da Katita, a autorização das fotos, o vídeo do Gatito no pendrive, os PRs #127 e #129.
 
-**PR:** (preenchido depois do push)
+**PR:** lipedubas-tech/MK#174 (só `estagio/defesa/`, juntado).
 
 **Próxima sugestão (19h41):** se os tempos ou as escolhas chegarem, preencher o JSON, gerar a folha do dia e fazer as mudanças de `depois-do-ensaio.md`. Se não, reler a v3 no Canva (marcar o que entrou) e deixar a folha do dia 15 em versão "sem ensaio": com as escolhas seguras por padrão (cesariana no jeito A, sem cortes, só os 3 termos do mínimo), marcada como provisória, para ele ter uma folha pronta na segunda mesmo sem responder.
