@@ -99,6 +99,7 @@ uma entrada no fim deste arquivo (nunca apaga as anteriores).
   - *12/12 19h41: as notas prontas para colar no Canva num arquivo só, em ordem de slide e por prioridade, com opções lado a lado onde a escolha é sua (`ensaio/notas-para-colar-v3.md`). Achado: as notas que ficam (19, 20, 22, 23) prometem cerca de 1 min 40 s a mais que a folha. Falta: os tempos reais dos ensaios e as escolhas.*
   - *12/12 22h41: as notas para colar em versão de celular e papel (`ensaio/notas-para-colar-v3.html` e `.pdf`, 4 páginas: a lista com caixas na 1ª, os blocos conferidos um a um nas outras). Falta: os tempos reais dos ensaios.*
   - *13/12 7h41: domingo e segunda numa página (`ensaio/plano-13-e-14-12.html` e `.pdf`): caminho A ou B conforme o ensaio de sábado, o que corrigir no Canva antes de ensaiar, o que mandar até as 19h e a véspera em ordem. Falta: os tempos reais dos ensaios.*
+  - *13/12 16h41: as folhas de papel conferidas com a v3 de 31 slides (`ensaio/conferencia-respostas-ensaio.md`, parte 10): as quatro do dia 15 conferem; três números velhos de 30 slides corrigidos (cabeçalho dos termos e do roteiro, "cortando tudo" na fala, conta dos termos). Falta: os tempos reais dos ensaios.*
 - [ ] **Montar os slides definitivos (depois do coelho, do site e do filhote, decisão de 26/11).** Um bloco por execução, em PR em rascunho, seguindo o roteiro e o protótipo. Não começar antes de o Felipe liberar.
 
 ## Registro das execuções
@@ -1711,3 +1712,22 @@ Sem commit novo no branch principal desde as 10h41 (o último é o merge do PR l
 **PR:** lipedubas-tech/MK#173 (só `estagio/defesa/`, juntado).
 
 **Próxima sugestão (16h41):** se os tempos ou as escolhas chegarem, preencher o JSON, gerar a folha do dia e fazer as mudanças de `depois-do-ensaio.md`. Se não, reler a v3 no Canva (marcar o que entrou em `correcoes-na-tela-v3` e `notas-para-colar-v3.md`) e fazer uma revisão final de coerência entre as quatro folhas de papel (emergência frente e verso, *Se o link não abrir*, cronômetro) e a v3: mesmos números de slide, mesmos tempos, mesmos nomes.
+
+### 13/12/2026 — 16h41
+
+Sem commit novo no branch principal desde as 13h41 (o último é o merge do PR lipedubas-tech/MK#173). Os PRs abertos são os mesmos (#1, #125, #127, #129). Nenhum e-mail novo seu, e os tempos do ensaio de sábado não chegaram. No Canva (somente leitura, 16h41), a v3 foi salva às 13h42, mas o texto dos 31 slides e as notas do apresentador são os mesmos de 12/12 (notas de 07/12; 30 e 31 sem nota): nenhuma correção na tela nem nota proposta entrou, então nada foi marcado como feito. Esta execução fez a segunda parte da sugestão anterior: a revisão final de coerência entre as folhas de papel e a v3.
+
+**Feito (só em `estagio/defesa/ensaio/`):**
+- **`conferencia-respostas-ensaio.md`, parte 10 (nova):** as quatro folhas do dia 15 (emergência frente e verso, *Se o link não abrir*, cronômetro) conferidas com a v3 de 31 slides: os 31 tempos somados de novo (21:15), os 6 marcos iguais em quatro lugares, os títulos e números de slide, os 4 links, os cortes, e três fatos de volta ao diário. **Nenhuma das quatro precisa ser reimpressa.**
+- **Três números velhos, da conta de 30 slides, corrigidos ou anotados:** o cabeçalho de `folha-termos-v3` e o de `roteiro-ensaio-12-12` ("30 slides" → 31; o roteiro, "20 min" → 21; PDFs refeitos, uma página cada, conferidos em imagem); em `ensaio-canva-v3.md`, uma nota com o "cortando tudo" certo (cerca de 17 min 15 s, não 16 min 30 s); em `termos-para-a-banca.md`, uma nota com a conta com as frases (cerca de 22 min 22 s, não 21 min 34 s).
+- Nada foi alterado no Canva, nas folhas do dia 15, nas animações, nos vídeos, no código ou nas informações puras.
+
+**Perguntas para o Felipe:**
+- O ensaio de sábado (ou o de hoje) aconteceu? Os 6 tempos ◆ (uma foto da folha basta). Mande até as 19h para a folha do dia 15 sair a tempo.
+- As escolhas para a folha do dia 15: o jeito da cesariana, os cortes, os acréscimos, os termos.
+- Slide 24: duas ou três sessões, e até 25 ou 27/11? Slide 4: 9h ou 8h? O tempo máximo e a banca (Fran)?
+- Continuam abertas: as fotos da Yasmin e a fonte na tela, a ordem do fim, a legenda do 27, regravar o vídeo da Katita, a autorização das fotos, o vídeo do Gatito no pendrive, os PRs #127 e #129.
+
+**PR:** lipedubas-tech/MK#174 (só `estagio/defesa/`, juntado).
+
+**Próxima sugestão (19h41):** se os tempos ou as escolhas chegarem, preencher o JSON, gerar a folha do dia e fazer as mudanças de `depois-do-ensaio.md`. Se não, reler a v3 no Canva (marcar o que entrou) e deixar a folha do dia 15 em versão "sem ensaio": com as escolhas seguras por padrão (cesariana no jeito A, sem cortes, só os 3 termos do mínimo), marcada como provisória, para ele ter uma folha pronta na segunda mesmo sem responder.
