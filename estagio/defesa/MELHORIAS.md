@@ -100,6 +100,7 @@ uma entrada no fim deste arquivo (nunca apaga as anteriores).
   - *12/12 22h41: as notas para colar em versão de celular e papel (`ensaio/notas-para-colar-v3.html` e `.pdf`, 4 páginas: a lista com caixas na 1ª, os blocos conferidos um a um nas outras). Falta: os tempos reais dos ensaios.*
   - *13/12 7h41: domingo e segunda numa página (`ensaio/plano-13-e-14-12.html` e `.pdf`): caminho A ou B conforme o ensaio de sábado, o que corrigir no Canva antes de ensaiar, o que mandar até as 19h e a véspera em ordem. Falta: os tempos reais dos ensaios.*
   - *13/12 16h41: as folhas de papel conferidas com a v3 de 31 slides (`ensaio/conferencia-respostas-ensaio.md`, parte 10): as quatro do dia 15 conferem; três números velhos de 30 slides corrigidos (cabeçalho dos termos e do roteiro, "cortando tudo" na fala, conta dos termos). Falta: os tempos reais dos ensaios.*
+  - *13/12 19h41: a folha do cronômetro do dia 15 em versão de reserva, "sem ensaio" (`ensaio/folha-cronometro-dia15-sem-ensaio.html` e `.pdf`, uma página, PROVISÓRIA): padrão seguro onde não há escolha sua (cesariana A, sem cortes, sem acréscimos, 3 termos do mínimo), total 21:39. Achado: o PDF mandado à Fran às 18h33 é a v3 de 18h21, ainda com as correções na tela por fazer. Falta: os tempos reais dos ensaios e as escolhas.*
 - [ ] **Montar os slides definitivos (depois do coelho, do site e do filhote, decisão de 26/11).** Um bloco por execução, em PR em rascunho, seguindo o roteiro e o protótipo. Não começar antes de o Felipe liberar.
 
 ## Registro das execuções
@@ -1731,3 +1732,23 @@ Sem commit novo no branch principal desde as 13h41 (o último é o merge do PR l
 **PR:** lipedubas-tech/MK#174 (só `estagio/defesa/`, juntado).
 
 **Próxima sugestão (19h41):** se os tempos ou as escolhas chegarem, preencher o JSON, gerar a folha do dia e fazer as mudanças de `depois-do-ensaio.md`. Se não, reler a v3 no Canva (marcar o que entrou) e deixar a folha do dia 15 em versão "sem ensaio": com as escolhas seguras por padrão (cesariana no jeito A, sem cortes, só os 3 termos do mínimo), marcada como provisória, para ele ter uma folha pronta na segunda mesmo sem responder.
+
+### 13/12/2026 — 19h41
+
+Sem commit novo no branch principal desde as 16h41 (o último é o merge do PR lipedubas-tech/MK#174). Os PRs abertos são os mesmos (#1, #125, #127, #129). Os tempos do ensaio e as escolhas não chegaram. **Novo:** às 18h33 você mandou à Fran o e-mail "Materiais da defesa de estágio", com o PDF da v3 e os três links 3D (13, 17 e 18; os mesmos da v3 e de `se-o-link-nao-abrir`). O PDF (18 MB) passa do limite de download daqui, então a conferência foi feita no Canva (somente leitura): a v3 foi salva às 18h21, tem 31 slides e o texto da tela e das notas é o mesmo de 12/12. Nenhuma correção de `correcoes-na-tela-v3` entrou, então a cópia da Fran tem "Banca: [a confirmar]" em laranja na capa, "Profa. Dra.", "Fonte: O autor" nas fotos da Yasmin, "três sessões" no 24, "Riviere" sem acento e "À Minha mãe e meu padrasto". Esta execução fez a sugestão anterior: a folha do dia 15 em versão "sem ensaio".
+
+**Feito (só em `estagio/defesa/ensaio/`):**
+- **`gerar-folha-dia15-sem-ensaio.py` (novo):** usa o cálculo de `gerar-folha-dia15.py` sem alterá-lo e preenche só o que está `null` no JSON com o padrão seguro já sugerido nas folhas: cesariana no jeito A, nenhum corte feito antes, nenhum acréscimo e só os 3 termos do mínimo da `folha-termos-v3` (fluidoterapia, côndilos, parvovirose). O que você escolher vale por cima.
+- **`folha-cronometro-dia15-sem-ensaio.html` e `.pdf` (novos):** uma página A4, marcada **PROVISÓRIA** (diz o que é padrão e o que ainda falta: os tempos do ensaio e o tempo máximo). Total 21:39 (21:15 + 0:24 dos termos, conferido à mão; Katita 2:45 = 2:34 + 0:11). Os ◆ ficam em 5:19, 9:15, 14:48, 18:12, 19:04 e 21:39, com a coluna "Se atrasar aqui" em cada um. Conferida em imagem.
+- **`checklist-vespera.md` e `depois-do-ensaio.md`:** uma nota cada: se nada chegar até segunda, imprimir esta no lugar da `folha-cronometro-v3` limpa; e o achado do PDF da Fran.
+- Nada foi alterado no Canva, na folha do dia, no JSON, nas animações, nos vídeos ou nas informações puras.
+
+**Perguntas para o Felipe:**
+- Os ensaios de sábado e domingo aconteceram? Os 6 tempos ◆ (uma foto da folha basta) e as escolhas (cesariana, cortes, acréscimos, termos). Sem eles, a folha provisória serve para o dia.
+- Vai corrigir o Canva antes do dia 15 (capa com "[a confirmar]", fonte das fotos da Yasmin, slide 24, Rivière, slide 29)? Se sim, quer mandar o PDF novo à Fran, para a cópia dela ser igual à projetada?
+- A Fran respondeu com a banca ou o tempo máximo?
+- Continuam abertas: slide 4 (9h ou 8h), a ordem do fim, a legenda do 27, regravar o vídeo da Katita, a autorização das fotos, o vídeo do Gatito no pendrive, os PRs #127 e #129.
+
+**PR:** (número a seguir).
+
+**Próxima sugestão (22h41):** se os tempos ou as escolhas chegarem, preencher o JSON e gerar a folha do dia. Se não, reler a v3 no Canva (marcar o que entrou em `correcoes-na-tela-v3`) e deixar pronta uma mensagem curta, para ele copiar, mandando à Fran o PDF corrigido caso ele corrija a tela; e conferir que o `plano-13-e-14-12` aponta para a folha provisória.

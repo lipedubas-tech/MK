@@ -44,3 +44,5 @@ Testada com escolhas de exemplo (ensaio 1 min 20 s acima da conta, 20 min de lim
 A cópia do dia sai **na segunda, 14/12**, junto com a folha de emergência final (`checklist-vespera.md`, "As folhas de papel").
 
 > **12/12, 13h41:** a v3 passou a 31 slides (o Gatito no 30, a colagem no 31). O script e o JSON já seguem a ordem nova: o 6º tempo ◆ é o **fim do slide 31**, a base soma **21:15** e o "gatito" saiu da lista de extras (agora é um slide da base, com 0:45 estimados; se o ensaio mostrar outro tempo, use `ajuste_por_slide`, por exemplo `{"30": -15}`).
+
+> **13/12, 19h41:** existe também a versão de reserva, `gerar-folha-dia15-sem-ensaio.py` → `folha-cronometro-dia15-sem-ensaio.html` e `.pdf`. Ela importa o cálculo deste script sem alterá-lo, preenche só os campos `null` com o padrão seguro (cesariana A, sem cortes, sem acréscimos, termos fluidoterapia, côndilos e parvovirose) e sai marcada PROVISÓRIA, sem a faixa de rascunho. Total 21:39 (21:15 + 0:24 dos termos). Quando os dados chegarem, rode as duas: a do dia passa a valer.
