@@ -1643,6 +1643,6 @@ Sem commit novo no branch principal desde as 19h41 (o último é o merge do PR l
 - Slide 24: foram duas ou três sessões da cadela de 17 anos? Slide 4: 9h às 18h, ou 8h às 18h?
 - Continuam abertas: o tempo máximo (Fran), o jeito da cesariana e os cortes, a ordem do fim (28 antes do Gatito?), as Figuras 7 a 10 e 13 com "Fonte: O autor", a legenda do 27, o link do slide 13 com o botão da etapa 3, regravar o vídeo da Katita, os três gatinhos e o filhote com parvo, a origem do modelo 3D do cão, a autorização das fotos, 02/11 ou 20/11 (as 216 h), "Dra." e a banca, fechar o PR #129 e juntar o #127.
 
-**PR:** (preenchido abaixo)
+**PR:** lipedubas-tech/MK#170 (só `estagio/defesa/`, juntado).
 
 **Próxima sugestão (13/12, 7h41):** se os tempos do ensaio chegarem, preencher o JSON, gerar a folha do dia e fazer as mudanças de `depois-do-ensaio.md` (e trocar o "Tempo:" das notas 19 a 23). Se não, reler a v3 no Canva para ver se alguma nota foi colada (e marcar no `notas-para-colar-v3.md` o que já foi), e preparar o ensaio de domingo (13/12) a partir do roteiro de 12/12, com o que muda se o de sábado não tiver acontecido.
