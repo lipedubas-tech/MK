@@ -1686,6 +1686,6 @@ Sem commit novo no branch principal desde as 7h41 (o último é o merge do PR li
 - As fotos da Yasmin: quais exatamente (fachada, recepção, espera, pet shop, banho e tosa, sala de cirurgia) e que fonte na tela?
 - Continuam abertas: slide 24 (duas ou três sessões), slide 4 (9h ou 8h), o tempo máximo e a banca (Fran), a ordem do fim (28 antes do Gatito?), a legenda do 27, regravar o vídeo da Katita, a autorização das fotos, fechar o PR #129 e juntar o #127 (para os vídeos irem ao pendrive a partir do branch principal).
 
-**PR:** (preenchido depois do merge)
+**PR:** lipedubas-tech/MK#172 (só `estagio/defesa/`, juntado).
 
 **Próxima sugestão (13h41):** se os tempos ou as escolhas chegarem, preencher o JSON, gerar a folha do dia e fazer as mudanças de `depois-do-ensaio.md`. Se não, reler a v3 no Canva (marcar o que entrou) e montar a lista final do pendrive de segunda com os caminhos exatos de cada arquivo (versões do computador, vídeos do PR #127, PDFs das três folhas), conferindo que cada um abre direto do disco.
