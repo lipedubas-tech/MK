@@ -1689,3 +1689,25 @@ Sem commit novo no branch principal desde as 7h41 (o último é o merge do PR li
 **PR:** lipedubas-tech/MK#172 (só `estagio/defesa/`, juntado).
 
 **Próxima sugestão (13h41):** se os tempos ou as escolhas chegarem, preencher o JSON, gerar a folha do dia e fazer as mudanças de `depois-do-ensaio.md`. Se não, reler a v3 no Canva (marcar o que entrou) e montar a lista final do pendrive de segunda com os caminhos exatos de cada arquivo (versões do computador, vídeos do PR #127, PDFs das três folhas), conferindo que cada um abre direto do disco.
+
+### 13/12/2026 — 13h41
+
+Sem commit novo no branch principal desde as 10h41 (o último é o merge do PR lipedubas-tech/MK#172). Os PRs abertos são os mesmos (#1, #125, #127, #129). Nenhum e-mail novo seu, e os tempos do ensaio de sábado não chegaram. No Canva (somente leitura), a v3 tem 31 slides e as notas do apresentador são as mesmas (de 07/12; 30 e 31 sem nota): nenhuma nota proposta entrou ainda. Esta execução fez a segunda parte da sugestão anterior: a lista final do pendrive.
+
+**Feito (só em `estagio/defesa/ensaio/`):**
+- **`pendrive.md` (novo):** a pasta `DEFESA-15-12/` com 11 arquivos em três subpastas (animações, vídeos, folhas), o caminho de origem, o tamanho, a duração e um link de download de cada um (os vídeos direto dos branches dos PRs #127 e #129, sem precisar juntá-los), mais o PDF e o PPTX do Canva na raiz, a conferência de 2 min no computador da sala e o que não vai.
+- **Testado:** a pasta foi montada isolada, sem nada do repositório ao lado, e aberta **sem internet**: Katita (também a aba "2. A cirurgia"), castração e nodulectomia mostraram o modelo 3D, com 0 pedidos à internet, 0 arquivos faltando e 0 erros; os 4 vídeos têm a duração certa (1:26, 1:59, 1:58, 0:05). Cerca de 31 MB.
+- **Achado:** o checklist antigo mandava copiar a pasta `estagio/` inteira (224 MB). Isso só era preciso para a linha do tempo e o corpo do estágio, que não estão na v3.
+- **`montar-pendrive.sh` (novo):** monta a mesma pasta a partir do repositório; conferido que gera exatamente os mesmos arquivos.
+- **`checklist-vespera.md`:** uma nota apontando para a lista nova.
+- Nada foi alterado no Canva, nas folhas de papel, nas animações, nos vídeos, no código fora de `estagio/defesa/` ou nas informações puras.
+
+**Perguntas para o Felipe:**
+- O ensaio de sábado aconteceu? Se sim, os 6 tempos ◆ (uma foto da folha basta). Mande até as 19h de hoje para a folha do dia 15 sair a tempo.
+- As escolhas para a folha do dia 15: o jeito da cesariana, os cortes, os acréscimos, os termos.
+- O vídeo do Gatito vai no pendrive (o slide 30 usa ele)? E vai juntar os PRs #127 e #129 ou deixar como estão? (Os links do pendrive funcionam dos dois jeitos até você mexer neles.)
+- Continuam abertas: as fotos da Yasmin e a fonte na tela, slide 24 (duas ou três sessões), slide 4 (9h ou 8h), o tempo máximo e a banca (Fran), a ordem do fim (28 antes do Gatito?), a legenda do 27, regravar o vídeo da Katita, a autorização das fotos.
+
+**PR:** lipedubas-tech/MK#173 (só `estagio/defesa/`, juntado).
+
+**Próxima sugestão (16h41):** se os tempos ou as escolhas chegarem, preencher o JSON, gerar a folha do dia e fazer as mudanças de `depois-do-ensaio.md`. Se não, reler a v3 no Canva (marcar o que entrou em `correcoes-na-tela-v3` e `notas-para-colar-v3.md`) e fazer uma revisão final de coerência entre as quatro folhas de papel (emergência frente e verso, *Se o link não abrir*, cronômetro) e a v3: mesmos números de slide, mesmos tempos, mesmos nomes.
