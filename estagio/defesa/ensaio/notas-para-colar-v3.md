@@ -9,6 +9,10 @@
 > 31 slides, salva pela última vez hoje, às 16h42. O texto na tela é o mesmo da leitura das 13h41, e **as notas
 > continuam as de 07/12** (os slides 30 e 31 seguem sem nota).
 
+> **12/12, 22h41:** a versão para imprimir ou abrir no celular está em `notas-para-colar-v3.html` e `.pdf`
+> (4 páginas: na 1ª, a lista do que colar, em ordem de prioridade, com caixas para marcar; nas outras, os mesmos
+> blocos deste arquivo, conferidos um a um). Se mudar um bloco aqui, rode `python3 gerar-notas-para-colar.py`.
+
 ## Como usar (cerca de 10 minutos, no domingo)
 
 1. No Canva, abra o slide, clique em **Notas**, apague o texto antigo e cole o bloco do slide.
