@@ -97,6 +97,7 @@ uma entrada no fim deste arquivo (nunca apaga as anteriores).
   - *12/12 13h41: a v3 relida com 31 slides (o Gatito no 30); conta do tempo (21:15), folhas e correções na tela atualizadas.*
   - *12/12 16h41: as notas propostas conferidas com as legendas "Figura N"; proposta de nota para o slide 30 (Gatito).*
   - *12/12 19h41: as notas prontas para colar no Canva num arquivo só, em ordem de slide e por prioridade, com opções lado a lado onde a escolha é sua (`ensaio/notas-para-colar-v3.md`). Achado: as notas que ficam (19, 20, 22, 23) prometem cerca de 1 min 40 s a mais que a folha. Falta: os tempos reais dos ensaios e as escolhas.*
+  - *12/12 22h41: as notas para colar em versão de celular e papel (`ensaio/notas-para-colar-v3.html` e `.pdf`, 4 páginas: a lista com caixas na 1ª, os blocos conferidos um a um nas outras). Falta: os tempos reais dos ensaios.*
 - [ ] **Montar os slides definitivos (depois do coelho, do site e do filhote, decisão de 26/11).** Um bloco por execução, em PR em rascunho, seguindo o roteiro e o protótipo. Não começar antes de o Felipe liberar.
 
 ## Registro das execuções
@@ -1626,3 +1627,22 @@ Sem commit novo no branch principal desde as 16h41 (o último é o merge do PR l
 **PR:** lipedubas-tech/MK#169 (só `estagio/defesa/`, juntado).
 
 **Próxima sugestão (22h41):** se os tempos do ensaio chegarem, preencher o JSON, gerar a folha do dia e fazer as mudanças de `depois-do-ensaio.md` (e trocar o "Tempo:" das notas 19 a 23 pelos reais em `notas-para-colar-v3.md`). Se não, uma versão de uma página das notas para colar, para imprimir ou abrir no celular ao lado do Canva no domingo, ou reler a v3 no Canva para ver se alguma nota foi colada.
+
+### 12/12/2026 — 22h41
+
+Sem commit novo no branch principal desde as 19h41 (o último é o merge do PR lipedubas-tech/MK#169). Os PRs abertos são os mesmos (#1, #125, #127, #129). Nenhum e-mail novo seu, e os tempos do ensaio ainda não chegaram. No Canva (somente leitura), a v3 foi salva às 19h42, mas o texto dos 31 slides e as notas do apresentador são os mesmos (as notas continuam as de 07/12; 30 e 31 sem nota): nenhuma nota proposta foi colada. Esta execução fez a sugestão anterior.
+
+**Feito (só em `estagio/defesa/ensaio/`):**
+- **`notas-para-colar-v3.html` e `.pdf` (novos, 4 páginas A4):** para abrir no celular ao lado do Canva no domingo, ou imprimir só a página 1. Na **página 1**, a lista do que colar em ordem de prioridade (13; 10, 11, 24; 17, 29, 30; 1, 4, 25, 27; 21, 26; 31 opcional), com caixa para marcar, o tempo de cada slide, onde a escolha A/B é sua e os slides que não mudam. Nas **páginas 2 a 4**, os 16 blocos de texto, conferidos um a um iguais aos de `notas-para-colar-v3.md`; nos slides 21 e 26, a opção sem bloco aparece como "não mexer na nota atual".
+- **`gerar-notas-para-colar.py` (novo):** gera a página e o PDF a partir do `.md`; se um bloco mudar, basta rodar de novo.
+- **`notas-para-colar-v3.md`** e **`checklist-vespera.md`:** uma nota apontando para a versão nova (opcional; não é uma das três folhas da defesa).
+- PDF conferido página por página. Nada foi alterado no Canva, nas folhas de papel, nas animações, nos vídeos, no código fora de `estagio/defesa/` ou nas informações puras.
+
+**Perguntas para o Felipe:**
+- Os tempos do ensaio de hoje (os 6 ◆, uma foto da folha basta). No ensaio, você leu as notas do Canva ou a folha da fala?
+- Slide 24: foram duas ou três sessões da cadela de 17 anos? Slide 4: 9h às 18h, ou 8h às 18h?
+- Continuam abertas: o tempo máximo (Fran), o jeito da cesariana e os cortes, a ordem do fim (28 antes do Gatito?), as Figuras 7 a 10 e 13 com "Fonte: O autor", a legenda do 27, o link do slide 13 com o botão da etapa 3, regravar o vídeo da Katita, os três gatinhos e o filhote com parvo, a origem do modelo 3D do cão, a autorização das fotos, 02/11 ou 20/11 (as 216 h), "Dra." e a banca, fechar o PR #129 e juntar o #127.
+
+**PR:** (preenchido abaixo)
+
+**Próxima sugestão (13/12, 7h41):** se os tempos do ensaio chegarem, preencher o JSON, gerar a folha do dia e fazer as mudanças de `depois-do-ensaio.md` (e trocar o "Tempo:" das notas 19 a 23). Se não, reler a v3 no Canva para ver se alguma nota foi colada (e marcar no `notas-para-colar-v3.md` o que já foi), e preparar o ensaio de domingo (13/12) a partir do roteiro de 12/12, com o que muda se o de sábado não tiver acontecido.
