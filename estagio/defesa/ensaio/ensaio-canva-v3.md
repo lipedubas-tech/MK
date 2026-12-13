@@ -265,6 +265,8 @@ Na ordem de quem sai primeiro, sem tocar nos casos que você marcou como centrai
 
 Cortando tudo, a defesa cai para cerca de 16 min 30 s (a mesma conta da folha do cronômetro). **Não corte a Katita nem a esporotricose.**
 
+*(13/12, 16h41: com o slide 30 do Gatito, a v3 de 31 slides soma 21 min 15 s; cortando tudo, cerca de **17 min 15 s**, como já diz a folha do cronômetro.)*
+
 ## Depois do ensaio
 
 1. Preencha a coluna "Seu tempo" nos marcos (◆).

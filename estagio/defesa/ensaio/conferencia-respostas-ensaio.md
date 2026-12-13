@@ -296,3 +296,27 @@ saída). Está dentro do "cerca de" e não justifica reimprimir.
 **Pendências que continuam nas folhas, de propósito** (não são velhas: esperam resposta): o tempo da defesa (Fran);
 os **[a confirmar]** da emergência; os vídeos do plano B no PR #127; o ano da pintura do slide 27. Se alguma resposta
 chegar antes de segunda, risque à mão ou peça a folha nova.
+
+## Parte 10 — as folhas de papel conferidas com a v3 de 31 slides (13/12/2026, 16h41)
+
+A Parte 9 conferiu as folhas entre si com a v3 de 30 slides. Desde 12/12, 13h41, a v3 tem 31 (o Gatito no 30, a
+colagem no 31). Esta parte relê a v3 no Canva (somente leitura, 16h41: texto e notas iguais aos de 12/12; salva às
+13h42, sem mudança de conteúdo) e confere com ela as quatro folhas do dia 15 (emergência frente e verso, *Se o link
+não abrir*, cronômetro) e as duas do ensaio (termos e roteiro).
+
+| O que foi conferido | Onde aparece | Confere? |
+|---|---|---|
+| Os 31 tempos do cronômetro somados de novo | cronômetro (coluna "Acumulado") | sim: 5:16, 9:01, 14:34, 17:48, 18:40, 21:15 (1 275 s) |
+| Os 6 marcos ◆ | cronômetro, `folha-cronometro-dia15`, `tempos-do-ensaio.html` (316 … 1 275 s), roteiro (bloco 2) | sim, nos quatro |
+| "Cortando tudo" (21:15 − 3:57 = 17:18) | cronômetro ("cerca de 17 min 15 s") | sim; **`ensaio-canva-v3.md` ainda dizia 16 min 30 s** (nota acrescentada) |
+| Com as frases dos termos (21:15 + 1:07) | `termos-para-a-banca.md` | **dizia 21 min 34 s, conta de 30 slides** (nota acrescentada: cerca de 22 min 22 s) |
+| Número de slides no cabeçalho | todas as folhas | **termos e roteiro diziam "30 slides"** (corrigido; o roteiro continua em uma página) |
+| Títulos dos slides 1 a 31 | cronômetro × tela da v3 | sim (28 "Dúvidas e perguntas?", 29 Agradecimentos, 30 Gatito e "Obrigado!!", 31 colagem) |
+| Números de slide das respostas (2, 3, 4, 9–27, 30) | emergência frente e verso × tela da v3 | sim; o Gatito está no 30 nas duas |
+| Os 4 links da v3 (13 site externo; 17 e 18 htmlpreview no commit 44875d5; 26 Site) | *Se o link não abrir*, `pendrive.md` | sim, iguais aos da tela |
+| Cortes da saída 3 (−40, −30, −25 s) × cortes do cronômetro (animação inteira: −50 e −40 s) | *Se o link não abrir* × cronômetro | sim: a saída 3 troca a animação por uma fala de 15 a 25 s; o corte do cronômetro tira tudo |
+| Fatos das respostas de volta ao diário | coelho bem no retorno de 30/11; Gatito com alta para o gatil e parada em 03/12; cadela da axila bem em 04/12 | sim, como registrados |
+| Divergências da tela que esperam resposta | slide 24 ("três sessões", "até 27/11"), 11, 4 (9h), 27 (1885), 29 ("À Minha mãe"), capa ("Banca: [a confirmar]") | continuam todas em `correcoes-na-tela-v3`; nenhuma entrou ainda |
+
+**Resultado:** nenhuma das quatro folhas do dia 15 precisa ser reimpressa. As da Parte 9 já impressas continuam valendo;
+só o cabeçalho da folha dos termos e o do roteiro mudaram (de "30 slides" para 31), sem mudar nenhuma linha usada.
