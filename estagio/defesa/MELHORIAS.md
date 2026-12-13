@@ -1708,6 +1708,6 @@ Sem commit novo no branch principal desde as 10h41 (o último é o merge do PR l
 - O vídeo do Gatito vai no pendrive (o slide 30 usa ele)? E vai juntar os PRs #127 e #129 ou deixar como estão? (Os links do pendrive funcionam dos dois jeitos até você mexer neles.)
 - Continuam abertas: as fotos da Yasmin e a fonte na tela, slide 24 (duas ou três sessões), slide 4 (9h ou 8h), o tempo máximo e a banca (Fran), a ordem do fim (28 antes do Gatito?), a legenda do 27, regravar o vídeo da Katita, a autorização das fotos.
 
-**PR:** (a preencher)
+**PR:** lipedubas-tech/MK#173 (só `estagio/defesa/`, juntado).
 
 **Próxima sugestão (16h41):** se os tempos ou as escolhas chegarem, preencher o JSON, gerar a folha do dia e fazer as mudanças de `depois-do-ensaio.md`. Se não, reler a v3 no Canva (marcar o que entrou em `correcoes-na-tela-v3` e `notas-para-colar-v3.md`) e fazer uma revisão final de coerência entre as quatro folhas de papel (emergência frente e verso, *Se o link não abrir*, cronômetro) e a v3: mesmos números de slide, mesmos tempos, mesmos nomes.
