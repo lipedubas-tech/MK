@@ -102,6 +102,7 @@ uma entrada no fim deste arquivo (nunca apaga as anteriores).
   - *13/12 16h41: as folhas de papel conferidas com a v3 de 31 slides (`ensaio/conferencia-respostas-ensaio.md`, parte 10): as quatro do dia 15 conferem; três números velhos de 30 slides corrigidos (cabeçalho dos termos e do roteiro, "cortando tudo" na fala, conta dos termos). Falta: os tempos reais dos ensaios.*
   - *13/12 19h41: a folha do cronômetro do dia 15 em versão de reserva, "sem ensaio" (`ensaio/folha-cronometro-dia15-sem-ensaio.html` e `.pdf`, uma página, PROVISÓRIA): padrão seguro onde não há escolha sua (cesariana A, sem cortes, sem acréscimos, 3 termos do mínimo), total 21:39. Achado: o PDF mandado à Fran às 18h33 é a v3 de 18h21, ainda com as correções na tela por fazer. Falta: os tempos reais dos ensaios e as escolhas.*
   - *13/12 22h41: a mensagem para a Fran com o PDF corrigido, pronta para copiar (`ensaio/mensagem-para-a-fran.md`), e a página da segunda (`plano-13-e-14-12`) apontando para a folha provisória, o pendrive novo e esse envio; o `montar-pendrive.sh` copia também a folha provisória. Falta: os tempos reais dos ensaios e as escolhas.*
+  - *14/12 7h41: a conferência final da véspera (`ensaio/conferencia-vespera-14-12.md`): Canva igual a 12/12; links 17, 18 e Site com os arquivos no GitHub; pendrive remontado e testado sem internet; a lista de hoje em ordem. Falta: os tempos reais dos ensaios, as correções no Canva e o teste dos links na sala.*
 - [ ] **Montar os slides definitivos (depois do coelho, do site e do filhote, decisão de 26/11).** Um bloco por execução, em PR em rascunho, seguindo o roteiro e o protótipo. Não começar antes de o Felipe liberar.
 
 ## Registro das execuções
@@ -1774,3 +1775,24 @@ Sem commit novo no branch principal desde as 19h41 (o último é o merge do PR l
 **PR:** lipedubas-tech/MK#176 (só `estagio/defesa/`).
 
 **Próxima sugestão (segunda, 14/12, 7h41):** se os tempos ou as escolhas chegarem, preencher o JSON e gerar a folha do dia. Se não, reler a v3 no Canva (marcar em `correcoes-na-tela-v3` o que entrou) e fazer a conferência final da véspera: os links dos slides 13, 17 e 18 e o Site abrem agora (teste de rede daqui), e o pendrive montado de novo com as folhas da manhã.
+
+### 14/12/2026 — 7h41 (véspera da defesa)
+
+Sem commit novo no branch principal desde as 22h41 (o último é o merge do PR lipedubas-tech/MK#176). Os PRs abertos são os mesmos (#1, #125, #127, #129). Nenhum e-mail novo seu: os tempos do ensaio e as escolhas não chegaram, e a Fran não respondeu no fio de domingo. No Canva (somente leitura, 7h41), a v3 foi salva às 3h30 de hoje, mas o texto dos 31 slides e as notas são os mesmos de 12/12. Esta execução fez a sugestão anterior: a conferência final da véspera.
+
+**Feito (só em `estagio/defesa/ensaio/`):**
+- **`conferencia-vespera-14-12.md` (novo):** o estado de tudo numa página, com a lista do que fazer hoje em ordem (corrigir a tela, baixar PDF e PPTX depois, Fran, pendrive, links na sala, imprimir, tempos até as 19h).
+- **Links:** `modelos-3d.html` no commit fixo `44875d5` existe no GitHub (200) e a castração mostrou a gata; a nodulectomia segue em "Carregando" daqui (cdnjs bloqueado, igual a 07/12 e 08/12); o arquivo do Site existe no branch principal, que é o "HEAD" do link, e não muda desde 30/11. Katita (chatgpt.site), htmlpreview e raw.githack continuam bloqueados daqui: só testáveis na sala.
+- **Pendrive:** o `montar-pendrive.sh` rodado de novo: Katita, castração e nodulectomia abriram **sem internet**, com 0 pedidos à rede e 0 erros (conferido em imagem); vídeos 1:26, 1:59, 1:58 e 0:05; as 5 folhas com uma página cada.
+- **`checklist-vespera.md`:** uma nota apontando para a conferência.
+- Nada foi alterado no Canva, nas folhas do dia 15, nas animações, nos vídeos, no site ou nas informações puras.
+
+**Perguntas para o Felipe:**
+- Os ensaios aconteceram? Os 6 tempos ◆ e as escolhas (cesariana, cortes, acréscimos, termos), até as 19h. Sem eles, a folha provisória serve para amanhã.
+- Vai corrigir a tela do Canva hoje (capa com "[a confirmar]" e "Dra.", fonte das fotos da Yasmin, slide 24, Rivière, slide 29)? Se sim, manda o PDF novo à Fran?
+- A Fran respondeu com a banca ou o tempo máximo?
+- Os links funcionaram na rede da sala (13, 17, 18 e Site)?
+
+**PR:** (preenchido abaixo)
+
+**Próxima sugestão (10h41):** se os tempos ou as escolhas chegarem, preencher o JSON, gerar a folha do dia e refazer o pendrive. Se não, reler o Canva e, se a tela tiver sido corrigida, marcar em `correcoes-na-tela-v3` e conferir as folhas de papel contra a tela nova; se nada mudou, não criar trabalho novo: só reconferir e avisar.
