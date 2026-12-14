@@ -103,6 +103,7 @@ uma entrada no fim deste arquivo (nunca apaga as anteriores).
   - *13/12 19h41: a folha do cronômetro do dia 15 em versão de reserva, "sem ensaio" (`ensaio/folha-cronometro-dia15-sem-ensaio.html` e `.pdf`, uma página, PROVISÓRIA): padrão seguro onde não há escolha sua (cesariana A, sem cortes, sem acréscimos, 3 termos do mínimo), total 21:39. Achado: o PDF mandado à Fran às 18h33 é a v3 de 18h21, ainda com as correções na tela por fazer. Falta: os tempos reais dos ensaios e as escolhas.*
   - *13/12 22h41: a mensagem para a Fran com o PDF corrigido, pronta para copiar (`ensaio/mensagem-para-a-fran.md`), e a página da segunda (`plano-13-e-14-12`) apontando para a folha provisória, o pendrive novo e esse envio; o `montar-pendrive.sh` copia também a folha provisória. Falta: os tempos reais dos ensaios e as escolhas.*
   - *14/12 7h41: a conferência final da véspera (`ensaio/conferencia-vespera-14-12.md`): Canva igual a 12/12; links 17, 18 e Site com os arquivos no GitHub; pendrive remontado e testado sem internet; a lista de hoje em ordem. Falta: os tempos reais dos ensaios, as correções no Canva e o teste dos links na sala.*
+  - *14/12 10h41: reconferência: o Canva, os links e os branches dos vídeos iguais às 7h41; nada chegou por e-mail. Nenhum arquivo novo (`conferencia-vespera-14-12.md`, seção 5).*
 - [ ] **Montar os slides definitivos (depois do coelho, do site e do filhote, decisão de 26/11).** Um bloco por execução, em PR em rascunho, seguindo o roteiro e o protótipo. Não começar antes de o Felipe liberar.
 
 ## Registro das execuções
@@ -1796,3 +1797,20 @@ Sem commit novo no branch principal desde as 22h41 (o último é o merge do PR l
 **PR:** lipedubas-tech/MK#177 (só `estagio/defesa/`, juntado).
 
 **Próxima sugestão (10h41):** se os tempos ou as escolhas chegarem, preencher o JSON, gerar a folha do dia e refazer o pendrive. Se não, reler o Canva e, se a tela tiver sido corrigida, marcar em `correcoes-na-tela-v3` e conferir as folhas de papel contra a tela nova; se nada mudou, não criar trabalho novo: só reconferir e avisar.
+
+### 14/12/2026 — 10h41 (véspera da defesa)
+
+Sem commit novo no branch principal desde as 7h41 (o último é o merge do PR lipedubas-tech/MK#177). Os PRs abertos são os mesmos (#1, #125, #127, #129). Nenhum e-mail novo seu nem da Fran. No Canva (somente leitura), a v3 foi salva às 7h42, mas a tela e as notas são as mesmas. Como sugerido na execução anterior, **nada mudou, então não foi criado trabalho novo**: só a reconferência.
+
+**Feito (só em `estagio/defesa/`):**
+- **`ensaio/conferencia-vespera-14-12.md`, seção 5 (nova):** o Canva igual (as 8 correções na tela ainda por fazer); os arquivos dos links 17, 18 e Site continuam no GitHub; os branches dos PRs #127 e #129 (vídeos do pendrive) continuam lá; a folha do dia 15 segue a provisória (21:39).
+- Nada foi alterado no Canva, nas folhas, nas animações, nos vídeos, no site ou nas informações puras.
+
+**Perguntas para o Felipe:**
+- Vai corrigir a tela do Canva hoje? A capa ainda mostra "Banca: [a confirmar]". Depois, baixar PDF e PPTX e, se quiser, mandar o PDF novo à Fran (`mensagem-para-a-fran.md`).
+- Os tempos do ensaio e as escolhas, até as 19h, se quiser a folha do dia com os seus números.
+- A Fran respondeu com a banca ou o tempo máximo? Os links funcionaram na rede da sala?
+
+**PR:** (preenchido abaixo)
+
+**Próxima sugestão (13h41):** a mesma regra: se chegar algo (tempos, escolhas, tela corrigida), fazer o que `depois-do-ensaio.md` manda e conferir as folhas contra a tela nova; se não, só reconferir e registrar, sem trabalho novo.
