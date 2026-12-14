@@ -1793,6 +1793,6 @@ Sem commit novo no branch principal desde as 22h41 (o último é o merge do PR l
 - A Fran respondeu com a banca ou o tempo máximo?
 - Os links funcionaram na rede da sala (13, 17, 18 e Site)?
 
-**PR:** (preenchido abaixo)
+**PR:** lipedubas-tech/MK#177 (só `estagio/defesa/`, juntado).
 
 **Próxima sugestão (10h41):** se os tempos ou as escolhas chegarem, preencher o JSON, gerar a folha do dia e refazer o pendrive. Se não, reler o Canva e, se a tela tiver sido corrigida, marcar em `correcoes-na-tela-v3` e conferir as folhas de papel contra a tela nova; se nada mudou, não criar trabalho novo: só reconferir e avisar.
