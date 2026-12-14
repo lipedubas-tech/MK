@@ -45,3 +45,10 @@ Os sites do meio do caminho (htmlpreview, raw.githack, chatgpt.site, cdnjs) cont
 5. [ ] Na rede que vai usar: abrir os links 13, 17, 18 e o Site; no Site, clicar uma vez em "Itens a confirmar".
 6. [ ] Imprimir: emergência (frente e verso), *Se o link não abrir* e a folha do cronômetro (a provisória, se os tempos não chegarem).
 7. [ ] Se quiser a folha do dia com os seus tempos: mande os 6 ◆ e as escolhas até as 19h.
+
+## 5. Reconferência das 10h41
+
+- **Canva (somente leitura):** a v3 foi salva às 7h42, mas o texto dos 31 slides e as notas são os mesmos das 7h41. As 8 correções de `correcoes-na-tela-v3` continuam por fazer: "Banca: [a confirmar]" e "Profa. Dra." na capa, "Fonte: O autor, 2026." nos slides 6 a 8, "três sessões" no 24, "Riviere" no 27, "À Minha mãe" no 29.
+- **Links:** os arquivos por trás dos slides 17, 18 e "Site" continuam no GitHub (`modelos-3d.html` no commit `44875d5`; `site-mundo-animal/site/index.html` no branch principal, sem mudança). Os branches dos PRs #127 e #129, de onde saem os vídeos do pendrive, continuam lá.
+- **E-mail:** nenhuma mensagem sua nem da Fran desde a manhã. Os tempos do ensaio e as escolhas não chegaram, então a folha do dia 15 continua sendo a **provisória** (`folha-cronometro-dia15-sem-ensaio.pdf`, 21:39).
+- Nada novo foi criado: a lista da seção 4 continua valendo, na mesma ordem.
