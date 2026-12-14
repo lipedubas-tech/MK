@@ -1845,6 +1845,6 @@ Sem commit novo no branch principal desde as 13h41 (o último é o merge do PR l
 - Os tempos do ensaio e as escolhas, até as 19h, se quiser a folha do dia com os seus números.
 - A Fran respondeu com a banca ou o tempo máximo? Os links funcionaram na rede da sala?
 
-**PR:** (ver abaixo).
+**PR:** lipedubas-tech/MK#180 (só `estagio/defesa/`, juntado).
 
 **Próxima sugestão (19h41):** a mesma regra: se chegar algo (tempos, escolhas, tela corrigida), fazer o que `depois-do-ensaio.md` manda e conferir as folhas contra a tela nova; se não, só reconferir e registrar, sem trabalho novo. A das 22h41 é a última antes da defesa.
