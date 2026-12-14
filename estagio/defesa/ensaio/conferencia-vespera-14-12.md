@@ -52,3 +52,10 @@ Os sites do meio do caminho (htmlpreview, raw.githack, chatgpt.site, cdnjs) cont
 - **Links:** os arquivos por trás dos slides 17, 18 e "Site" continuam no GitHub (`modelos-3d.html` no commit `44875d5`; `site-mundo-animal/site/index.html` no branch principal, sem mudança). Os branches dos PRs #127 e #129, de onde saem os vídeos do pendrive, continuam lá.
 - **E-mail:** nenhuma mensagem sua nem da Fran desde a manhã. Os tempos do ensaio e as escolhas não chegaram, então a folha do dia 15 continua sendo a **provisória** (`folha-cronometro-dia15-sem-ensaio.pdf`, 21:39).
 - Nada novo foi criado: a lista da seção 4 continua valendo, na mesma ordem.
+
+## 6. Reconferência das 13h41
+
+- **Canva (somente leitura):** a v3 foi salva às 10h42, mas a capa e os slides 24, 27 e 29 têm o mesmo texto da manhã: "Banca: [a confirmar]" e "Profa. Dra." na capa, "três sessões" no 24, "Riviere" no 27, "À Minha mãe" no 29. As 8 correções de `correcoes-na-tela-v3` continuam por fazer.
+- **Links:** `modelos-3d.html` no commit `44875d5` e o arquivo do Site no branch principal continuam no GitHub, sem mudança. Os branches dos PRs #127 e #129 também continuam lá.
+- **E-mail:** nenhuma mensagem sua nem da Fran desde a manhã. A folha do dia 15 continua sendo a **provisória** (`folha-cronometro-dia15-sem-ensaio.pdf`, 21:39).
+- Nada novo foi criado: a lista da seção 4 continua valendo. Se for corrigir a tela, o melhor é fazer isso agora à tarde, para dar tempo de baixar o PDF e o PPTX, montar o pendrive e, se quiser, mandar o PDF novo à Fran.
