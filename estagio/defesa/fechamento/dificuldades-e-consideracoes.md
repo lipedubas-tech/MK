@@ -20,6 +20,8 @@ O slide atual tem 3 dificuldades. Abaixo estão 5 candidatas, todas tiradas do d
 | 4 | **Aprender a lidar com o dó** | 19/11: na eutanásia de uma cachorra que ainda andava, o esforço para largar o dó, lembrando a frase da Fran | **Não, é nova** |
 | 5 | **Gatos, que eu não conhecia** | Você nunca tinha tido gato e sentia apatia por eles; no dia 02 já se envolvia com o gato de rua da baia (cuidar dos filhotes de 19/11 não está no diário: **confirme**) | **Não, é nova** (é mais crescimento que dificuldade) |
 
+> **Decisão do Felipe (03/12): a história do Gatito entra nas dificuldades encontradas, contada por ele.** O Gatito é o gato de rua da dificuldade 5. Ele teve alta, reconheceu o Felipe no gatil, voltou em 03/12 com parada cardíaca e morreu. O slide com as fotos e o vídeo está em `homenagem-gatito/` (PR #129). O texto é do Felipe: as execuções agendadas não o escrevem.
+
 **Sugestão de frase para o título do slide:** "O mais difícil não foi a técnica: foi a morte, o tempo e as pessoas." **[ajuste]**
 
 **Fala (cerca de 40 s):**
