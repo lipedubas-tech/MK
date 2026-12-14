@@ -20,7 +20,7 @@ for v in katita-3d castracao-3d nodulectomia-3d; do
 done
 git show "origin/$GAT:estagio/defesa/homenagem-gatito/video-gatito-recorte.mp4" > "$P/2-videos/gatito.mp4"
 
-for f in respostas-de-emergencia respostas-de-emergencia-verso se-o-link-nao-abrir folha-cronometro-dia15; do
+for f in respostas-de-emergencia respostas-de-emergencia-verso se-o-link-nao-abrir folha-cronometro-dia15 folha-cronometro-dia15-sem-ensaio; do
   cp "estagio/defesa/ensaio/$f.pdf" "$P/3-folhas/"
 done
 
