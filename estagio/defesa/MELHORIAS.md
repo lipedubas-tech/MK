@@ -1831,3 +1831,20 @@ Sem commit novo no branch principal desde as 10h41 (o último é o merge do PR l
 **PR:** lipedubas-tech/MK#179 (só `estagio/defesa/`, juntado).
 
 **Próxima sugestão (16h41):** a mesma regra: se chegar algo (tempos, escolhas, tela corrigida), fazer o que `depois-do-ensaio.md` manda e conferir as folhas contra a tela nova; se não, só reconferir e registrar, sem trabalho novo.
+
+### 14/12/2026 — 16h41 (véspera da defesa)
+
+Sem commit novo no branch principal desde as 13h41 (o último é o merge do PR lipedubas-tech/MK#179). Os PRs abertos são os mesmos (#1, #125, #127, #129). Nenhum e-mail novo seu nem da Fran. No Canva (somente leitura), a v3 foi salva às 13h42, mas a capa e os slides 6, 24, 27 e 29 estão iguais. Seguindo a regra, **nada mudou, então não foi criado trabalho novo**: só a reconferência.
+
+**Feito (só em `estagio/defesa/`):**
+- **`ensaio/conferencia-vespera-14-12.md`, seção 7 (nova):** o Canva igual (as 8 correções na tela ainda por fazer); `modelos-3d.html` no commit `44875d5`, o arquivo do Site e os branches dos PRs #127 e #129 continuam no GitHub; a folha do dia 15 segue a provisória (21:39); uma nota de que, se a tela não for corrigida, a v3 funciona como está e os passos 2 a 6 da lista valem de qualquer jeito.
+- Nada foi alterado no Canva, nas folhas, nas animações, nos vídeos, no site ou nas informações puras.
+
+**Perguntas para o Felipe:**
+- Vai corrigir a tela do Canva hoje? A capa ainda mostra "Banca: [a confirmar]". Depois, baixar PDF e PPTX e montar o pendrive.
+- Os tempos do ensaio e as escolhas, até as 19h, se quiser a folha do dia com os seus números.
+- A Fran respondeu com a banca ou o tempo máximo? Os links funcionaram na rede da sala?
+
+**PR:** lipedubas-tech/MK#180 (só `estagio/defesa/`, juntado).
+
+**Próxima sugestão (19h41):** a mesma regra: se chegar algo (tempos, escolhas, tela corrigida), fazer o que `depois-do-ensaio.md` manda e conferir as folhas contra a tela nova; se não, só reconferir e registrar, sem trabalho novo. A das 22h41 é a última antes da defesa.
