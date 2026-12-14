@@ -59,3 +59,10 @@ Os sites do meio do caminho (htmlpreview, raw.githack, chatgpt.site, cdnjs) cont
 - **Links:** `modelos-3d.html` no commit `44875d5` e o arquivo do Site no branch principal continuam no GitHub, sem mudança. Os branches dos PRs #127 e #129 também continuam lá.
 - **E-mail:** nenhuma mensagem sua nem da Fran desde a manhã. A folha do dia 15 continua sendo a **provisória** (`folha-cronometro-dia15-sem-ensaio.pdf`, 21:39).
 - Nada novo foi criado: a lista da seção 4 continua valendo. Se for corrigir a tela, o melhor é fazer isso agora à tarde, para dar tempo de baixar o PDF e o PPTX, montar o pendrive e, se quiser, mandar o PDF novo à Fran.
+
+## 7. Reconferência das 16h41
+
+- **Canva (somente leitura):** a v3 foi salva às 13h42 (logo depois da leitura da execução anterior), mas a capa e os slides 6, 24, 27 e 29 têm o mesmo texto da manhã: "Banca: [a confirmar]" e "Profa. Dra." na capa, "Fonte: O autor, 2026." nas fotos da Yasmin, "três sessões" no 24, "Riviere" no 27, "À Minha mãe" no 29. As 8 correções de `correcoes-na-tela-v3` continuam por fazer.
+- **Links:** `estagio/defesa/modelos-3d.html` no commit `44875d5` continua no GitHub (conferido pela API); o arquivo do Site continua no branch principal. Os branches dos PRs #127 e #129 também continuam lá.
+- **E-mail:** nenhuma mensagem sua nem da Fran hoje. A folha do dia 15 continua sendo a **provisória** (`folha-cronometro-dia15-sem-ensaio.pdf`, 21:39).
+- Nada novo foi criado. Faltam poucas horas: se não for corrigir a tela, a v3 como está funciona (a única marca que aparece para a banca é "[a confirmar]" na capa; dá para dizer o nome da banca em voz alta). Os passos 2 a 6 da seção 4 (baixar PDF e PPTX, pendrive, testar os links na sala, imprimir) valem com ou sem correção.
