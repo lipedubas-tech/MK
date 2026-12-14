@@ -101,6 +101,7 @@ uma entrada no fim deste arquivo (nunca apaga as anteriores).
   - *13/12 7h41: domingo e segunda numa página (`ensaio/plano-13-e-14-12.html` e `.pdf`): caminho A ou B conforme o ensaio de sábado, o que corrigir no Canva antes de ensaiar, o que mandar até as 19h e a véspera em ordem. Falta: os tempos reais dos ensaios.*
   - *13/12 16h41: as folhas de papel conferidas com a v3 de 31 slides (`ensaio/conferencia-respostas-ensaio.md`, parte 10): as quatro do dia 15 conferem; três números velhos de 30 slides corrigidos (cabeçalho dos termos e do roteiro, "cortando tudo" na fala, conta dos termos). Falta: os tempos reais dos ensaios.*
   - *13/12 19h41: a folha do cronômetro do dia 15 em versão de reserva, "sem ensaio" (`ensaio/folha-cronometro-dia15-sem-ensaio.html` e `.pdf`, uma página, PROVISÓRIA): padrão seguro onde não há escolha sua (cesariana A, sem cortes, sem acréscimos, 3 termos do mínimo), total 21:39. Achado: o PDF mandado à Fran às 18h33 é a v3 de 18h21, ainda com as correções na tela por fazer. Falta: os tempos reais dos ensaios e as escolhas.*
+  - *13/12 22h41: a mensagem para a Fran com o PDF corrigido, pronta para copiar (`ensaio/mensagem-para-a-fran.md`), e a página da segunda (`plano-13-e-14-12`) apontando para a folha provisória, o pendrive novo e esse envio; o `montar-pendrive.sh` copia também a folha provisória. Falta: os tempos reais dos ensaios e as escolhas.*
 - [ ] **Montar os slides definitivos (depois do coelho, do site e do filhote, decisão de 26/11).** Um bloco por execução, em PR em rascunho, seguindo o roteiro e o protótipo. Não começar antes de o Felipe liberar.
 
 ## Registro das execuções
@@ -1752,3 +1753,24 @@ Sem commit novo no branch principal desde as 16h41 (o último é o merge do PR l
 **PR:** lipedubas-tech/MK#175 (só `estagio/defesa/`, juntado).
 
 **Próxima sugestão (22h41):** se os tempos ou as escolhas chegarem, preencher o JSON e gerar a folha do dia. Se não, reler a v3 no Canva (marcar o que entrou em `correcoes-na-tela-v3`) e deixar pronta uma mensagem curta, para ele copiar, mandando à Fran o PDF corrigido caso ele corrija a tela; e conferir que o `plano-13-e-14-12` aponta para a folha provisória.
+
+### 13/12/2026 — 22h41
+
+Sem commit novo no branch principal desde as 19h41 (o último é o merge do PR lipedubas-tech/MK#175). Os PRs abertos são os mesmos (#1, #125, #127, #129). Nenhum e-mail novo seu: os tempos do ensaio e as escolhas não chegaram. No Canva (somente leitura, 22h41), a v3 foi salva às 19h57, mas o texto dos 31 slides e as notas são os mesmos de 12/12: nenhuma correção de `correcoes-na-tela-v3` entrou, e a cópia mandada à Fran às 18h33 continua igual à tela. Esta execução fez a sugestão anterior.
+
+**Feito (só em `estagio/defesa/ensaio/`):**
+- **`mensagem-para-a-fran.md` (novo):** dois textos curtos no seu tom do e-mail de domingo, para responder no mesmo fio com o PDF corrigido (A: só correções de texto; B: se mudar a ordem ou o número de slides), uma tabela de quando mandar e quando não precisa, uma linha opcional pedindo o tempo máximo e a banca, e os cuidados (tamanho do anexo, conferir a capa e as 31 páginas). **Nada foi enviado à Fran.**
+- **`plano-13-e-14-12.html` e `.pdf`:** a segunda-feira corrigida: imprimir a `folha-cronometro-dia15-sem-ensaio.pdf` se nada chegar (antes dizia a `folha-cronometro-v3` limpa); o pendrive é a pasta `DEFESA-15-12/` de `pendrive.md` (antes mandava copiar a `estagio/` inteira); um passo novo, mandar o PDF novo à Fran se corrigir a tela. Continua em uma página (conferida em imagem).
+- **`pendrive.md` e `montar-pendrive.sh`:** a folha provisória entrou em `3-folhas/`; o script foi rodado de novo e gera os 12 arquivos.
+- **`checklist-vespera.md`:** uma nota com o que mudou.
+- Nada foi alterado no Canva, nas folhas do dia 15, nas animações, nos vídeos ou nas informações puras.
+
+**Perguntas para o Felipe:**
+- Os ensaios aconteceram? Os 6 tempos ◆ e as escolhas (cesariana, cortes, acréscimos, termos). Sem eles, a folha provisória serve para o dia.
+- Vai corrigir o Canva na segunda (capa com "[a confirmar]", fonte das fotos da Yasmin, slide 24, Rivière, slide 29)? Se sim, quer mandar o PDF novo à Fran?
+- A Fran respondeu com a banca ou o tempo máximo?
+- Continuam abertas: slide 4 (9h ou 8h), a ordem do fim, a legenda do 27, regravar o vídeo da Katita, a autorização das fotos, o vídeo do Gatito no pendrive, os PRs #127 e #129.
+
+**PR:** (preenchido no commit seguinte)
+
+**Próxima sugestão (segunda, 14/12, 7h41):** se os tempos ou as escolhas chegarem, preencher o JSON e gerar a folha do dia. Se não, reler a v3 no Canva (marcar em `correcoes-na-tela-v3` o que entrou) e fazer a conferência final da véspera: os links dos slides 13, 17 e 18 e o Site abrem agora (teste de rede daqui), e o pendrive montado de novo com as folhas da manhã.

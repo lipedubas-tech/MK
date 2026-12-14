@@ -37,6 +37,7 @@ Os três primeiros estão **só no PR #127** e o do Gatito **só no PR #129**: o
 | `respostas-de-emergencia-verso.pdf` | [abrir](https://github.com/lipedubas-tech/MK/raw/claude/cirurgia-katita-rbgcmx/estagio/defesa/ensaio/respostas-de-emergencia-verso.pdf) | verso |
 | `se-o-link-nao-abrir.pdf` | [abrir](https://github.com/lipedubas-tech/MK/raw/claude/cirurgia-katita-rbgcmx/estagio/defesa/ensaio/se-o-link-nao-abrir.pdf) | |
 | `folha-cronometro-dia15.pdf` | [abrir](https://github.com/lipedubas-tech/MK/raw/claude/cirurgia-katita-rbgcmx/estagio/defesa/ensaio/folha-cronometro-dia15.pdf) | **baixe por último, na segunda**: ela é gerada de novo quando chegarem os tempos do ensaio e as suas escolhas |
+| `folha-cronometro-dia15-sem-ensaio.pdf` | [abrir](https://github.com/lipedubas-tech/MK/raw/claude/cirurgia-katita-rbgcmx/estagio/defesa/ensaio/folha-cronometro-dia15-sem-ensaio.pdf) | *(13/12, 22h41)* a versão PROVISÓRIA, com o padrão seguro: é a que vale se os tempos e as escolhas não chegarem até segunda |
 
 ### Na raiz da pasta: a v3 do Canva (só você pode baixar)
 
