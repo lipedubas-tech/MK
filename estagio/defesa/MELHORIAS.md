@@ -1771,6 +1771,6 @@ Sem commit novo no branch principal desde as 19h41 (o último é o merge do PR l
 - A Fran respondeu com a banca ou o tempo máximo?
 - Continuam abertas: slide 4 (9h ou 8h), a ordem do fim, a legenda do 27, regravar o vídeo da Katita, a autorização das fotos, o vídeo do Gatito no pendrive, os PRs #127 e #129.
 
-**PR:** (preenchido no commit seguinte)
+**PR:** lipedubas-tech/MK#176 (só `estagio/defesa/`).
 
 **Próxima sugestão (segunda, 14/12, 7h41):** se os tempos ou as escolhas chegarem, preencher o JSON e gerar a folha do dia. Se não, reler a v3 no Canva (marcar em `correcoes-na-tela-v3` o que entrou) e fazer a conferência final da véspera: os links dos slides 13, 17 e 18 e o Site abrem agora (teste de rede daqui), e o pendrive montado de novo com as folhas da manhã.
