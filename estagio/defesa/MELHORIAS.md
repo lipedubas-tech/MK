@@ -1848,3 +1848,19 @@ Sem commit novo no branch principal desde as 13h41 (o último é o merge do PR l
 **PR:** lipedubas-tech/MK#180 (só `estagio/defesa/`, juntado).
 
 **Próxima sugestão (19h41):** a mesma regra: se chegar algo (tempos, escolhas, tela corrigida), fazer o que `depois-do-ensaio.md` manda e conferir as folhas contra a tela nova; se não, só reconferir e registrar, sem trabalho novo. A das 22h41 é a última antes da defesa.
+
+### 14/12/2026 — 19h41 (véspera da defesa)
+
+Sem commit novo no branch principal desde as 16h41 (o último é o merge do PR lipedubas-tech/MK#180). Os PRs abertos são os mesmos (#1, #125, #127, #129). Nenhum e-mail novo seu nem da Fran. No Canva (somente leitura), a v3 foi salva às 18h22, mas a capa e os slides 6, 24, 27 e 29 estão iguais. Seguindo a regra, **nada mudou, então não foi criado trabalho novo**: só a reconferência.
+
+**Feito (só em `estagio/defesa/`):**
+- **`ensaio/conferencia-vespera-14-12.md`, seção 8 (nova):** o Canva igual (as 8 correções na tela ainda por fazer); `modelos-3d.html` no commit `44875d5`, o Site e os branches dos PRs #127 e #129 continuam no GitHub; passou das 19h sem os tempos, então a folha de amanhã é a provisória (21:39); o mínimo para esta noite (baixar PDF e PPTX, pendrive, imprimir a folha, dizer a banca em voz alta se a capa ficar com "[a confirmar]").
+- Nada foi alterado no Canva, nas folhas, nas animações, nos vídeos, no site ou nas informações puras.
+
+**Perguntas para o Felipe:**
+- Vai corrigir a capa do Canva ainda hoje ("Banca: [a confirmar]")? Depois, baixar PDF e PPTX e montar o pendrive.
+- A Fran respondeu com a banca ou o tempo máximo? Os links funcionaram na rede da sala?
+
+**PR:** lipedubas-tech/MK#181 (só `estagio/defesa/`).
+
+**Próxima sugestão (22h41, a última antes da defesa):** a mesma regra: se chegar algo (tempos, escolhas, tela corrigida), conferir as folhas contra a tela nova; se não, só reconferir e registrar.
