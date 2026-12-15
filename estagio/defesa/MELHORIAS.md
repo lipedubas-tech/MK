@@ -1893,6 +1893,6 @@ Sem commit novo no branch principal desde as 22h41 de ontem (o último é o merg
 - Como foi, quem estava na banca, e se quer registrar algo (diário só por acréscimo).
 - A tarefa agendada deve continuar depois de hoje (por exemplo, para o relatório final ou o site) ou parar?
 
-**PR:** ver abaixo (só `estagio/defesa/`, juntado).
+**PR:** lipedubas-tech/MK#183 (só `estagio/defesa/`, juntado).
 
 **Próxima sugestão (10h41):** a mesma regra: se o Felipe trouxer notícias da defesa, registrar como acréscimo; se não, não criar trabalho novo (uma linha de registro basta).
