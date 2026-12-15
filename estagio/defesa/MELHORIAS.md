@@ -1929,6 +1929,6 @@ Sem novidade: nenhum commit novo no branch principal desde as 10h41 (o último �
 
 **Perguntas para o Felipe (depois da defesa):** como foi, quem estava na banca, se quer registrar algo (diário só por acréscimo) e se a tarefa agendada deve continuar ou parar.
 
-**PR:** ver o número no commit seguinte (só `estagio/defesa/`, juntado).
+**PR:** lipedubas-tech/MK#185 (só `estagio/defesa/`, juntado).
 
 **Próxima sugestão (16h41):** a mesma regra: se chegarem notícias da defesa, registrar como acréscimo; se não, uma linha de registro.
