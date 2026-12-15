@@ -1880,3 +1880,19 @@ Sem commit novo no branch principal desde as 19h41 (o último é o merge do PR l
 **PR:** lipedubas-tech/MK#182 (só `estagio/defesa/`, juntado).
 
 **Próxima sugestão (15/12, 7h41, dia da defesa):** só uma reconferência curta de manhã, sem trabalho novo. Depois da defesa, se o Felipe trouxer notícias, registrar como acréscimo e perguntar se a tarefa agendada deve continuar ou parar.
+
+### 15/12/2026 — 7h41 (dia da defesa)
+
+Sem commit novo no branch principal desde as 22h41 de ontem (o último é o merge do PR lipedubas-tech/MK#182). Os PRs abertos são os mesmos (#1, #125, #127, #129). Nenhum e-mail novo seu nem da Fran. No Canva (somente leitura), a v3 foi salva de madrugada, mas a capa e os slides 6, 24, 27 e 29 estão iguais. Seguindo a regra, **só uma reconferência curta, sem trabalho novo**.
+
+**Feito (só em `estagio/defesa/`):**
+- **`ensaio/conferencia-vespera-14-12.md`, seção 10 (nova):** o estado da manhã (Canva, repositório, e-mail) e a lista curta do que fazer antes de sair.
+- Nada foi alterado no Canva, nas folhas, nas animações, nos vídeos, no site ou nas informações puras.
+
+**Perguntas para o Felipe (depois da defesa):**
+- Como foi, quem estava na banca, e se quer registrar algo (diário só por acréscimo).
+- A tarefa agendada deve continuar depois de hoje (por exemplo, para o relatório final ou o site) ou parar?
+
+**PR:** lipedubas-tech/MK#183 (só `estagio/defesa/`, juntado).
+
+**Próxima sugestão (10h41):** a mesma regra: se o Felipe trouxer notícias da defesa, registrar como acréscimo; se não, não criar trabalho novo (uma linha de registro basta).
