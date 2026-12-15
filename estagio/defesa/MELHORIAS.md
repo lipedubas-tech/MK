@@ -1864,3 +1864,19 @@ Sem commit novo no branch principal desde as 16h41 (o último é o merge do PR l
 **PR:** lipedubas-tech/MK#181 (só `estagio/defesa/`).
 
 **Próxima sugestão (22h41, a última antes da defesa):** a mesma regra: se chegar algo (tempos, escolhas, tela corrigida), conferir as folhas contra a tela nova; se não, só reconferir e registrar.
+
+### 14/12/2026 — 22h41 (véspera da defesa, última execução antes dela)
+
+Sem commit novo no branch principal desde as 19h41 (o último é o merge do PR lipedubas-tech/MK#181). Os PRs abertos são os mesmos (#1, #125, #127, #129). Nenhum e-mail novo seu nem da Fran. No Canva (somente leitura), a v3 foi salva às 19h57, mas a capa e os slides 6, 24, 27 e 29 estão iguais. Seguindo a regra, **nada mudou, então não foi criado trabalho novo**: só a reconferência.
+
+**Feito (só em `estagio/defesa/`):**
+- **`ensaio/conferencia-vespera-14-12.md`, seção 9 (nova):** o Canva igual (as 8 correções na tela ainda por fazer); repositório e e-mail sem novidade; a folha de amanhã é a provisória (21:39); o que fazer amanhã de manhã antes de sair (PDF e PPTX no pendrive, folhas impressas, links na rede da sala, banca dita em voz alta se a capa ficar com "[a confirmar]").
+- Nada foi alterado no Canva, nas folhas, nas animações, nos vídeos, no site ou nas informações puras.
+
+**Perguntas para o Felipe:**
+- Já baixou da v3 o PDF e o PPTX para o pendrive? Se não, fazer amanhã cedo.
+- Depois da defesa: como foi, quem estava na banca e se quer registrar algo (diário só por acréscimo).
+
+**PR:** lipedubas-tech/MK#182 (só `estagio/defesa/`, juntado).
+
+**Próxima sugestão (15/12, 7h41, dia da defesa):** só uma reconferência curta de manhã, sem trabalho novo. Depois da defesa, se o Felipe trouxer notícias, registrar como acréscimo e perguntar se a tarefa agendada deve continuar ou parar.

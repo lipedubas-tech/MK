@@ -73,3 +73,10 @@ Os sites do meio do caminho (htmlpreview, raw.githack, chatgpt.site, cdnjs) cont
 - **Links:** `estagio/defesa/modelos-3d.html` no commit `44875d5` continua no GitHub (conferido pela API); `site-prototipo/index.html` continua no branch principal. Os branches dos PRs #127 (`5166418`) e #129 (`7506016`) também continuam lá.
 - **E-mail:** nenhuma mensagem sua nem da Fran hoje. Passou das 19h sem os tempos do ensaio: a folha de amanhã fica sendo a **provisória** (`folha-cronometro-dia15-sem-ensaio.pdf`, 21:39).
 - Nada novo foi criado. Para esta noite, o mínimo da seção 4: baixar da v3 o PDF e o PPTX (do jeito que estiverem), rodar o pendrive, imprimir a folha provisória e dormir cedo. Se a capa ficar com "[a confirmar]", dizer o nome da banca em voz alta na abertura.
+
+## 9. Reconferência das 22h41 (a última antes da defesa)
+
+- **Canva (somente leitura):** a v3 foi salva às 19h57, mas a capa e os slides 6, 24, 27 e 29 têm o mesmo texto da manhã: "Banca: [a confirmar]" e "Profa. Dra." na capa, "Fonte: O autor, 2026." nas fotos da Yasmin, "três sessões" no 24, "Riviere" no 27, "À Minha mãe" no 29. As 8 correções de `correcoes-na-tela-v3` continuam por fazer.
+- **Repositório:** nenhum commit novo seu desde as 19h41; os PRs abertos são os mesmos (#1, #125, #127, #129).
+- **E-mail:** nenhuma mensagem sua nem da Fran hoje. A folha de amanhã é a **provisória** (`folha-cronometro-dia15-sem-ensaio.pdf`, 21:39).
+- Nada novo foi criado. **Amanhã de manhã, antes de sair:** se ainda não baixou, baixar da v3 o PDF e o PPTX do jeito que estiverem e pôr no pendrive; levar a folha de emergência e a provisória; abrir os links 13, 17, 18 e o Site na rede da sala antes de começar. Se a capa continuar com "[a confirmar]", dizer o nome da banca em voz alta na abertura.
