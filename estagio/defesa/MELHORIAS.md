@@ -458,6 +458,8 @@ uma entrada no fim deste arquivo (nunca apaga as anteriores).
 **Perguntas para o Felipe:**
 - Você cuidou dos filhotes de 19/11? Se sim, a frase "saí cuidando de três" pode voltar, e vale acrescentar isso ao diário.
 
+**PR:** lipedubas-tech/MK#184 (só `estagio/defesa/`, juntado).
+
 **Próxima sugestão (13h41):** continuar a revisão de coerência no simulado e no protótipo (as falas das notas contra o diário), ou um ensaio cronometrado em texto, com a fala completa da defesa bloco a bloco.
 
 **Envio:** o WhatsApp continua sem a chave do CallMeBot nesta sessão, então o resumo foi pelo Gmail.
@@ -1036,6 +1038,8 @@ Sem commit novo no branch principal desde as 7h41 (o último é o merge do PR li
 
 **PR:** lipedubas-tech/MK#142 (só `estagio/defesa/`, juntado).
 
+**PR:** lipedubas-tech/MK#184 (só `estagio/defesa/`, juntado).
+
 **Próxima sugestão (13h41):** se a Cláudia responder, registrar as confirmações. Se não, conferir o `checklist-vespera.md` com a v3 de 30 slides (os links dos slides 13, 17, 18 e o "Site" do 26) e testar de novo cada link sem cache, anotando o tempo de carregamento.
 
 ### 08/12/2026 — 13h41
@@ -1167,6 +1171,8 @@ Sem commit novo no branch principal desde as 7h41 (o último é o merge do PR li
 - Continuam abertas: por que Argos fecha a defesa, a banca completa, a clínica já viu o site?, o CSS da Tamiris (35), o slide 25 (34), a legenda da pintura (33), a OSH da cesariana (31), as sessões da cadela de 17 anos (32), o tempo da defesa com a Fran, e juntar os PRs #127 e #129.
 
 **PR:** lipedubas-tech/MK#148 (só `estagio/defesa/`, juntado).
+
+**PR:** lipedubas-tech/MK#184 (só `estagio/defesa/`, juntado).
 
 **Próxima sugestão (13h41):** se a Cláudia responder, registrar as confirmações. Se não, ler a v3 no Canva (somente leitura) e conferir se o texto proposto em `notas-apresentador-v3.md` (07/12) já foi colado nas notas dos slides 13, 21 e 24; o que faltar entra no checklist da véspera.
 
@@ -1308,6 +1314,8 @@ Sem commit novo no branch principal desde as 7h41 (o último é o merge do PR li
 
 **PR:** lipedubas-tech/MK#154 (só `estagio/defesa/`, juntado).
 
+**PR:** lipedubas-tech/MK#184 (só `estagio/defesa/`, juntado).
+
 **Próxima sugestão (13h41):** se a Cláudia responder, registrar as confirmações. Se não, conferir com o diário a fala dos slides 26 a 30 (dificuldades, considerações finais, Argos e agradecimentos), fechando a conferência da fala inteira.
 
 ### 10/12/2026 — 13h41
@@ -1446,6 +1454,8 @@ Sem commit novo no branch principal desde as 7h41 (o último é o merge do PR li
 
 **PR:** lipedubas-tech/MK#160 (só `estagio/defesa/`, juntado).
 
+**PR:** lipedubas-tech/MK#184 (só `estagio/defesa/`, juntado).
+
 **Próxima sugestão (13h41):** se a Cláudia ou a Fran responderem, registrar as confirmações e atualizar as folhas. Se não, conferir a folha `correcoes-na-tela-v3` com a v3 no Canva (somente leitura) para ver se alguma correção já foi feita, e repassar o `teste-offline.md` do plano B com as peças que a v3 realmente usa (só os três links 3D e os vídeos do PR #127), para a véspera testar só o que importa.
 
 ### 11/12/2026 — 13h41
@@ -1566,6 +1576,8 @@ Sem commit novo no branch principal desde as 7h41 (o último é o merge do PR li
 - Continuam abertas: o link do slide 13 (chatgpt.site) com o botão da etapa 3, regravar o vídeo da Katita, os três gatinhos e o filhote com parvo, a origem do modelo 3D do cão, a autorização das fotos, 02/11 ou 20/11 (as 216 h), a terceira sessão da cadela de 17 anos, a fonte dos slides 6 a 8, a legenda do 27, "Dra." e a banca, juntar os PRs #127 e #129.
 
 **PR:** lipedubas-tech/MK#166 (só `estagio/defesa/`, juntado).
+
+**PR:** lipedubas-tech/MK#184 (só `estagio/defesa/`, juntado).
 
 **Próxima sugestão (13h41):** se os tempos do ensaio ou as escolhas chegarem, preencher o JSON, gerar a folha do dia e fazer as mudanças de `depois-do-ensaio.md`. Se não, reler a v3 no Canva (somente leitura) para ver se alguma das 8 correções na tela foi feita, e conferir se a ordem dos slides continua a mesma da base do script.
 
@@ -1693,6 +1705,8 @@ Sem commit novo no branch principal desde as 7h41 (o último é o merge do PR li
 
 **PR:** lipedubas-tech/MK#172 (só `estagio/defesa/`, juntado).
 
+**PR:** lipedubas-tech/MK#184 (só `estagio/defesa/`, juntado).
+
 **Próxima sugestão (13h41):** se os tempos ou as escolhas chegarem, preencher o JSON, gerar a folha do dia e fazer as mudanças de `depois-do-ensaio.md`. Se não, reler a v3 no Canva (marcar o que entrou) e montar a lista final do pendrive de segunda com os caminhos exatos de cada arquivo (versões do computador, vídeos do PR #127, PDFs das três folhas), conferindo que cada um abre direto do disco.
 
 ### 13/12/2026 — 13h41
@@ -1813,6 +1827,8 @@ Sem commit novo no branch principal desde as 7h41 (o último é o merge do PR li
 
 **PR:** lipedubas-tech/MK#178 (só `estagio/defesa/`, juntado).
 
+**PR:** lipedubas-tech/MK#184 (só `estagio/defesa/`, juntado).
+
 **Próxima sugestão (13h41):** a mesma regra: se chegar algo (tempos, escolhas, tela corrigida), fazer o que `depois-do-ensaio.md` manda e conferir as folhas contra a tela nova; se não, só reconferir e registrar, sem trabalho novo.
 
 ### 14/12/2026 — 13h41 (véspera da defesa)
@@ -1902,5 +1918,7 @@ Sem commit novo no branch principal desde as 22h41 de ontem (o último é o merg
 Sem novidade: nenhum commit novo no branch principal desde as 7h41 (o último é o merge do PR lipedubas-tech/MK#183), os PRs abertos são os mesmos (#1, #125, #127, #129) e não chegou e-mail seu nem da Fran. Seguindo a regra, **nenhum trabalho novo**: só este registro. Nada foi alterado fora deste arquivo.
 
 **Perguntas para o Felipe (depois da defesa):** como foi, quem estava na banca, se quer registrar algo (diário só por acréscimo) e se a tarefa agendada deve continuar ou parar.
+
+**PR:** lipedubas-tech/MK#184 (só `estagio/defesa/`, juntado).
 
 **Próxima sugestão (13h41):** a mesma regra: se chegarem notícias da defesa, registrar como acréscimo; se não, uma linha de registro.
